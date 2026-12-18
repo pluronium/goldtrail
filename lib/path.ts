@@ -1,3 +1,4 @@
+import miningSamples from './gathers.json'
 import atlas from './locations.json'
 import hunts from './hunts.json'
 import widths from './widths.json'
@@ -18,32 +19,43 @@ export function mapFor(id:string,key:string){
  const track=(hunts.maps as unknown as Record<string,Pick<Layer,'loop'|'mobs'>>)[key]
  return track?{...zone,...track}:zone
 }
-export function survey(id:string,herbs:Gather[],ore:Gather[],key=id){
+export function survey(id:string,herbs:Gather[],key=id){
  const area=mapFor(id,key)
  const scale=widths[id as keyof typeof widths]/100
  const yards=area.loop.reduce((d,[x,y],i)=>{
   const [a,b]=area.loop[(i+1)%area.loop.length]
   return d+gap(x,y,a,b)*scale
  },0)
- function nodes(kind:'ore'|'herbs',goods:Gather[]){
+ function nodes(kind:'ore'|'herbs'){
   // Nearby alternative spawns share a stop. Split the opportunity across resource types.
-  const stops:{pt:Pin,offset:number,ids:Set<number>}[]=[]
+  const stops:{pt:Pin,offset:number,alternatives:Map<string,Gather[]>}[]=[]
   const candidates=area[kind].map(pt=>({pt,offset:distanceToTrack(pt,area.loop)}))
     .filter(({offset})=>offset<=corridor[kind]).sort((a,b)=>a.offset-b.offset)
   for(const {pt,offset} of candidates){
-   const item=goods.find(([,name])=>pt[2].includes(name.replace(/ Ore$/,'')))
-   if(!item)continue
+   const sample=miningSamples[pt[2] as keyof typeof miningSamples]
+   const herb=herbs.find(([,name])=>pt[2]===name)
+   const loot=kind==='ore'?sample?.loot as Gather[]:herb?[herb]:undefined
+   if(!loot)continue
    let stop=stops.find(s=>scale*gap(s.pt[0],s.pt[1],pt[0],pt[1])<30)
-   if(!stop){stop={pt,offset:offset*scale,ids:new Set<number>()};stops.push(stop)}
-   stop.ids.add(item[0])
+   if(!stop){stop={pt,offset:offset*scale,alternatives:new Map()};stops.push(stop)}
+   stop.alternatives.set(pt[2],loot)
   }
   const counts:Record<number,number>={}
+  const yields=new Map<number,Gather>()
   let detour=0
   for(const s of stops){
    detour+=s.offset*2
-   for(const id of s.ids)counts[id]=(counts[id]||0)+1/s.ids.size
+   // A vein gives several items in one stop. Weight alternative vein types
+   // once, then average each item's yield over its eligible sites.
+   const weight=1/s.alternatives.size
+   for(const loot of s.alternatives.values())for(const [id,name,units] of loot){
+    counts[id]=(counts[id]||0)+weight
+    const sum=yields.get(id)?.[2]||0
+    yields.set(id,[id,name,sum+units*weight])
+   }
   }
-  return {count:stops.length,counts,detour:detour/(stops.length||1)}
+  const resources=[...yields.values()].map(([id,name,sum]):Gather=>[id,name,sum/counts[id]])
+  return {resources,count:stops.length,counts,detour:detour/(stops.length||1)}
  }
- return {yards,Herbalism:nodes('herbs',herbs),Mining:nodes('ore',ore)}
+ return {yards,Herbalism:nodes('herbs'),Mining:nodes('ore')}
 }

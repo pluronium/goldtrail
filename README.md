@@ -64,6 +64,12 @@ Open [the local simulator](http://127.0.0.1:8787/). The development command buil
 
 `npm run check` runs TypeScript checks, model and API tests, a browser build with asset checks, and a Wrangler dry run. Tests use simulated network responses. In production the workflow provides the HTTPS `API_ORIGIN` automatically. For a manual static build supply the Worker origin with no path or trailing slash, set `PAGES_BUILD=true`, and run `npm run build`. Configure the Worker’s `ALLOWED_ORIGIN` to match the URL scheme and hostname of the browser app, excluding its repository path.
 
+## Skinning and Mining
+
+The simulation shares one hour between movement, fighting, skinning and mining. Each mapped vein counts as one stop. Nearby alternative types share that stop's weight. The total includes ore, stones, gems and other materials from the [Farmboy Forever mining samples](https://farmboy.evyl.net/farms/ore) collected December 18, 2026 in `lib/gathers.json`. Vendor prices come from [Forever Wiki](https://www.foreverwiki.net/). Rates are mean units per recorded gather. The default of three successful taps per whole vein is an adjustable assumption, independent of the time set for a whole node. Manual unit overrides are per eligible whole vein. The Hyjal map covers Heavy Thorium only.
+
+For calibration, select **Adjust simulation → Kill rate → Timed Skinning + Mining**. Record total kills, whole veins mined and elapsed minutes for the same session. These counts replace modeled kill and node rates only for that pairing. The forecast still uses average loot and auction sales. The crystal-free total shows the effect of missing rare crystals.
+
 ## Project layout
 
 - `app/` contains the React UI and map explorer.

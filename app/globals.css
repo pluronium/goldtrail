@@ -205,3 +205,8 @@ dialog summary{cursor:pointer;color:var(--gold);margin-bottom:10px}
 .pair-icons img{border-radius:4px}
 .best:has(.pair-icons) strong{font-size:13px;flex-wrap:wrap;max-width:165px}
 .toolbar .skill-filter{padding:0 33px 0 39px;height:39px;border:1px solid var(--edge);border-radius:8px;white-space:nowrap}
+
+.vein-summary{border-left:2px solid #c7a467;padding:9px 12px;background:#c7a4670d;margin:12px 0;font-size:.84rem;line-height:1.5;font-variant-numeric:tabular-nums}
+.vein-summary>div{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
+.vein-summary strong:last-child{margin-left:auto;color:#ffda8f}
+.vein-summary p{margin:4px 0 0;color:var(--muted)}

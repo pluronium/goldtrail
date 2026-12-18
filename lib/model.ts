@@ -18,11 +18,11 @@ export function weightedLoot(r:Route,kind:'drops'|'skinning',stagShare:number):D
 }
 // Original route keys preserve saved routes and player overrides.
 export const routes=[...data.routes.map(r=>({...r,key:r.id})),...hunts.routes] as Route[]
-const geometry=Object.fromEntries(routes.map(r=>[r.key,survey(r.id,r.herbalism,r.mining,r.key)]))
+const geometry=Object.fromEntries(routes.map(r=>[r.key,survey(r.id,r.herbalism,r.key)]))
 export const targets=(r:Route)=>[...new Set(mapFor(r.id,r.key).mobs.map(p=>p[2]))]
 for(const route of routes){
  const geo=geometry[route.key]
- route.mining=route.mining.filter(([id])=>geo.Mining.counts[id])
+ route.mining=geo.Mining.resources
  route.herbalism=route.herbalism.filter(([id])=>geo.Herbalism.counts[id])
 }
 export const vendors:Rates=Object.fromEntries(data.itemFacts.map(f=>[f[0],f[1]]))
@@ -36,7 +36,7 @@ export function toggleSkill(name:string,p:string):Profession{
  const label=professions.filter(x=>x!=='None'&&(x===p?!name.includes(x):next.includes(x))).join(' + ')
  return builds.find(b=>b===label)||'None'
 }
-export type Config={runKills:number,runMinutes:number,runProfession:Profession|'Auto',stagShare:number,seconds:number,respawn:number,spawns:number,competition:number,gather:number,fee:number,hours:number,profession:Profession|'Best',
+export type Config={taps:number,runVeins:number,runKills:number,runMinutes:number,runProfession:Profession|'Auto',stagShare:number,seconds:number,respawn:number,spawns:number,competition:number,gather:number,fee:number,hours:number,profession:Profession|'Best',
  speed:number,terrain:number,availability:number,herbMinutes:number,oreMinutes:number,harvest:number,skin:number,demand:number,listing:boolean,units:Rates,rates:Record<string,number>}
 // Level 60 solo working assumptions. Movement and profession time are budgeted separately.
 function combatTime(r:Route){
@@ -47,7 +47,7 @@ function combatTime(r:Route){
  return level>=58?16:level>=55?13:level>=50?11:level>=45?9:level>=40?7:5
 }
 export const defaults=(r:Route):Config=>({
- runKills:0,runMinutes:60,runProfession:'Auto',stagShare:50,
+ taps:3,runVeins:0,runKills:0,runMinutes:60,runProfession:'Auto',stagShare:50,
  seconds:combatTime(r),respawn:r.respawn,spawns:r.spawns,
  competition:0,gather:100,fee:5,hours:1,profession:'Best',speed:7,terrain:115,availability:25,
  herbMinutes:20,oreMinutes:20,harvest:6,skin:3,demand:10,listing:false,units:{},rates:{}
@@ -86,16 +86,18 @@ export function simulate(r:Route,input:Config,prices:Rates,sales:Sales={}){
   }
   // A timed kill count includes movement, player competition and any skinning.
   // It applies only to the recorded profession. Other scenarios remain simulated.
-  const timed=c.runProfession===name&&!groups.length&&c.runMinutes>0
-  const lap=high,laps=3600/lap,kills=timed?c.runKills*60/c.runMinutes:fights(lap)*laps,harvests=groups.reduce((a,g)=>a+g.stops(lap)*laps,0)
+  const timed=c.runProfession===name&&c.runMinutes>0&&(!groups.length||name==='Skinning + Mining')
+  // Both counts in a timed run already include competition, travel and detours.
+  const perHour=(g:typeof groups[number])=>timed?c.runVeins*60/c.runMinutes:g.stops(high)*3600/high
+  const lap=high,laps=3600/lap,kills=timed?c.runKills*60/c.runMinutes:fights(lap)*laps,harvests=groups.reduce((a,g)=>a+perHour(g),0)
   function loot(drop:Drop|Gather,source:string,group?:typeof groups[number]){
    const [id,name,baseRate,stack]=drop
    const rate=stack===undefined?baseRate:c.rates[source+id]??baseRate
    const nodes=group?.nodes,sites=nodes?.counts[id]||0
-   const units=c.units[id]??rate
-   const qty=stack!==undefined?kills*rate/100*stack:(group?.stops(lap)??0)*laps*sites/(nodes?.count||1)*units*c.gather/100
+   const units=c.units[id]??(source==='Mining'?rate*c.taps:rate)
+   const qty=stack!==undefined?kills*rate/100*stack:(group?perHour(group):0)*sites/(nodes?.count||1)*units*c.gather/100
    const ah=prices[id]||0,merchant=vendors[id]||0
-   const origin=c.rates[source+id]!=null?'Custom':source==='Drop'?(r.foreverDrops.includes(id)?'Forever':'Estimate'):source==='Skinning'?(r.skinSample?'Forever':'Estimate'):'Map'
+   const origin=c.rates[source+id]!=null?'Custom':source==='Drop'?(r.foreverDrops.includes(id)?'Forever':'Estimate'):source==='Skinning'?(r.skinSample?'Forever':'Estimate'):source==='Mining'?(c.units[id]!=null?'Custom':'Forever'):'Map'
    return {id,name,rate,stack,source,qty,sites,units,ah,merchant,origin}
   }
   const raw=[...drops.map(d=>loot(d,'Drop')),...(skinning?skins.map(d=>loot(d,'Skinning')):[]),...groups.flatMap(g=>g.resource.map(d=>loot(d,g.p,g)))]
@@ -139,7 +141,8 @@ export function simulate(r:Route,input:Config,prices:Rates,sales:Sales={}){
   const subtotal=base.reduce((a,b)=>a+b.gold,cash)
   const added=items.reduce((a,b)=>a+b.gold,0)
   const listedTotal=valued.reduce((a,b)=>a+b.listedGold,cash)
-  return {name,items,timed,paceForGoal,added,total:subtotal+added,base,cash,kills,lap,laps,harvests,listedTotal,sites:groups.reduce((a,g)=>a+g.nodes.count,0),
+  const veins=groups.filter(g=>g.p==='Mining').reduce((a,g)=>a+perHour(g),0)
+  return {name,items,timed,veins,paceForGoal,added,total:subtotal+added,base,cash,kills,lap,laps,harvests,listedTotal,sites:groups.reduce((a,g)=>a+g.nodes.count,0),
     distance:yards+groups.reduce((a,g)=>a+g.stops(lap)*g.detour,0)}
  }
  const options=builds.filter(b=>skills(b).every(p=>p==='Mining'?r.mining.length:p==='Herbalism'?r.herbalism.length:skins.length)).map(scenario).sort((a,b)=>b.total-a.total)

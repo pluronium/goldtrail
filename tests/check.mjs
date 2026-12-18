@@ -1,3 +1,4 @@
+import hyjalPrices from './hyjal-prices.json'
 import assert from "node:assert/strict"
 import {simulate,defaults,routes,targets,restoreSettings} from "../lib/model.ts"
 import {markets,traded,parseFeed,initialKey,pvpDefault} from "../lib/market.ts"
@@ -49,7 +50,7 @@ for(const r of routes){
 assert.ok(geo.hyjal.herbs.some(p=>p[2]==='Demonsage'))
 assert.ok(geo.hyjal.ore.some(p=>p[2]==='Heavy Thorium Vein'))
 for(const id of [5471,248824,248825,248821])assert.ok(traded.includes(id)&&snap.values[id]>0&&fs.existsSync('public/icons/'+id+'.jpg'))
-assert.equal(traded.length,Object.keys(snap.values).length)
+assert.deepEqual(traded.filter(id=>!snap.values[id]),[4589]) // Long Elegant Feather had no listings
 for(const r of routes){
  const c=defaults(r), result=simulate(r,c,snap.values,snap.sales)
  console.log(r.zone,result.total.toFixed(2),result.profession, result.listedTotal.toFixed(2))
@@ -104,11 +105,37 @@ for(const r of routes){
 }
 const chimera=routes.find(r=>r.key==='hyjal-249490')
 const cradle=routes.find(r=>r.key==='hyjal-cradle')
-const recorded=(r,kills,patch={})=>simulate(r,{...defaults(r),profession:'Skinning',runProfession:'Skinning',runKills:kills,runMinutes:30,...patch},snap.values,snap.sales)
+// A whole Heavy Thorium vein is one stop even when it produces several items.
+for(const r of [chimera,cradle]){
+ const pair='Skinning + Mining'
+ const mine=patch=>simulate(r,{...defaults(r),profession:pair,...patch},snap.values,snap.sales)
+ const run=mine({runProfession:pair,runKills:60,runVeins:3,runMinutes:30,competition:100,availability:0})
+ assert.ok(run.timed)
+ assert.equal(run.kills,120)
+ assert.equal(run.veins,6)
+ assert.equal(run.harvests,6)
+ const amount=(result,id)=>result.items.find(i=>i.id===id&&i.source==='Mining').qty
+ for(const [id,units] of [[248815,.8852],[10620,.8456],[12365,.6721],[248819,.0287]]){
+  assert.ok(traded.includes(id)&&snap.values[id]>0)
+  assert.ok(Math.abs(amount(run,id)-6*3*units)<1e-8)
+ }
+ assert.ok(!run.items.some(i=>i.id===12363)) // Arcane Crystal belongs to Rich Thorium
+ assert.ok(run.options.filter(o=>o.name!==pair).every(o=>!o.timed&&o.kills===0))
+ assert.equal(amount(mine({...run.c,units:{248815:2}}),248815),12)
+ assert.ok(Math.abs(amount(mine({...run.c,taps:1}),248815)-6*.8852)<1e-8)
+ assert.equal(amount(mine({...run.c,runVeins:0}),248819),0)
+ const zero=mine({availability:0})
+ assert.equal(zero.total,zero.options.find(o=>o.name==='Skinning').total)
+ const normal=mine({})
+ assert.equal(normal.veins,normal.harvests)
+ assert.ok(normal.kills<normal.options.find(o=>o.name==='Skinning').kills)
+ assert.ok(Math.abs(normal.total-normal.items.reduce((sum,i)=>sum+i.gold,normal.cash))<1e-8)
+}
+const recorded=(r,kills,patch={})=>simulate(r,{...defaults(r),profession:'Skinning',runProfession:'Skinning',runKills:kills,runMinutes:30,...patch},hyjalPrices.values,hyjalPrices.sales)
 assert.equal(restoreSettings(hyjal,{seconds:53}).seconds,13)
 assert.equal(restoreSettings(hyjal,{seconds:17}).seconds,17)
 for(const r of [chimera,cradle]){
- const calc=simulate(r,{...defaults(r),profession:'Skinning'},snap.values,snap.sales)
+ const calc=simulate(r,{...defaults(r),profession:'Skinning'},hyjalPrices.values,hyjalPrices.sales)
  assert.equal(calc.profession,'Skinning')
  const threshold=calc.paceForGoal(30)
  assert.ok(recorded(r,threshold,{runMinutes:60}).total>=30)
