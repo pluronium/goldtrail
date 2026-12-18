@@ -21,7 +21,8 @@ for (const [,file] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
 assert(assets.includes('Wildbreath Chimaerok') && assets.includes('Child of Tortolla'))
 assert(assets.includes('./icons/') && assets.includes('./zones/'))
 assert(!/["'(]\/(?:zones\/|icons\/|art\d|hyjal\.webp|favicon\.svg)/.test(assets))
-if (process.env.API_ORIGIN) assert(assets.includes(process.env.API_ORIGIN+'/api/prices'))
+if (process.env.API_ORIGIN) assert(assets.includes(process.env.API_ORIGIN))
+assert(assets.includes('/api/prices?market=') && assets.includes('/api/forever/v1/items?region='))
 assert(!/BLIZZARD_CLIENT_|CLOUDFLARE_API_TOKEN|oauth\.battle\.net/.test(assets),'Server code entered the public bundle')
 for (const path of await readdir('dist',{recursive:true})) {
   assert(!/(^|[/\\])(?:\.env|\.dev\.vars|\.git|node_modules|worker|scripts|wrangler)|\.(ts|tsx|map)$/.test(path),path)

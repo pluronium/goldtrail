@@ -18,6 +18,22 @@ export const markets = regions.flatMap(region=>sets.flatMap((set,i)=>factions.ma
   set:'BADE'[i], ruleset:[2,1,3,15][i], house:[111,110,119,123][i]+(i<2?3:1)*j
 }))))
 export const traded = data.itemFacts.filter(i=>i[2]!==null).map(i=>Number(i[0]))
+export const publicOrigin='https://umbralmarket.com'
+export function feedUrl(h:typeof markets[number]){
+  return publicOrigin+'/api/forever/v1/items?region='+h.region+'&set='+h.set+'&faction='+h.faction
+}
+export async function loadMarket(origin:string,key:string,signal:AbortSignal):Promise<Market>{
+  const house=markets.find(m=>m.key===key)
+  if(!house)throw Error('Invalid market')
+  const directFeed=origin===publicOrigin
+  const url=directFeed?feedUrl(house):origin+'/api/prices?market='+encodeURIComponent(key)+'&items='+traded.length
+  const response=await fetch(url,{signal,credentials:'omit'})
+  if(!response.ok)throw Error('Price request failed')
+  const data=await response.json()
+  const market=directFeed?parseFeed(data,key):validate(data)
+  if(market.key!==key)throw Error('Wrong market')
+  return market
+}
 export function validate(m:Market,now=Date.now()/1000):Market{
  if(!Number.isFinite(m.ts)||m.ts<now-86400||m.ts>now+600)throw Error('Invalid auction timestamp')
  const covered=traded.filter(id=>Number.isFinite(m.values[id])&&m.values[id]>0)

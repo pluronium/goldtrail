@@ -1,5 +1,9 @@
 # Goldtrail · WoW Forever
 
+[Open Goldtrail](https://pluronium.github.io/goldtrail/) · [Deployment status](https://github.com/pluronium/goldtrail/actions)
+
+The app can also run before Cloudflare is configured. When both Cloudflare secrets are absent, Pages reads the [Umbral Market public API](https://umbralmarket.com/forever/developers) directly. Set both Cloudflare secrets and rerun the workflow to deploy the Worker. If only one is provided, the workflow stops to flag the incomplete configuration.
+
 A farming simulator with 47 routes across 15 zones. GitHub Pages serves the app and maps. A Cloudflare Worker fetches auction prices, keeps Blizzard OAuth credentials server-side, and returns prices and sale estimates. The existing ChatGPT Site is independent of this repository.
 
 ## First deployment
@@ -14,8 +18,8 @@ Use an empty GitHub repository, for example `goldtrail`. The GitHub Pages site a
 
 | GitHub Actions repository secret | Value |
 | --- | --- |
-| `CLOUDFLARE_ACCOUNT_ID` | Required. Cloudflare account ID |
-| `CLOUDFLARE_API_TOKEN` | Required. Account-scoped Workers deployment token |
+| `CLOUDFLARE_ACCOUNT_ID` | Required for Worker deployment. Cloudflare account ID |
+| `CLOUDFLARE_API_TOKEN` | Required for Worker deployment. Account-scoped Workers deployment token |
 | `BLIZZARD_CLIENT_ID` | Blizzard developer OAuth client ID for direct pricing |
 | `BLIZZARD_CLIENT_SECRET` | Matching Blizzard developer client secret |
 

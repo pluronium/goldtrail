@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import worker from '../worker/index.ts'
-import { traded } from '../lib/market.ts'
+import { traded, loadMarket, publicOrigin } from '../lib/market.ts'
 
 const origin='https://example.github.io'
 const env={ALLOWED_ORIGIN:origin, RELEASE:'test-release'}
@@ -32,5 +32,14 @@ try {
   assert.equal((await b.json()).connection,'unconfigured')
   await call(path)
   assert.equal(calls,1)
+  const pub=await loadMarket(publicOrigin,'US-PvP-Alliance',AbortSignal.timeout(3000))
+  assert.equal(pub.source,'Umbral Market')
+  assert.equal(pub.key,'US-PvP-Alliance')
+  assert.equal(pub.values[traded[0]],600)
+  globalThis.fetch=async url=>{
+    assert.match(url,/^https:\/\/example\.workers\.dev\/api\/prices\?market=US-PvP-Alliance&items=/)
+    return Response.json({...pub,source:'Blizzard',connection:'direct'})
+  }
+  assert.equal((await loadMarket('https://example.workers.dev',pub.key,AbortSignal.timeout(3000))).source,'Blizzard')
 }finally{globalThis.fetch=saved}
 console.log('Worker routing, origin, fallback and cache checks passed')

@@ -13,6 +13,13 @@ const id=env.GITHUB_REPOSITORY_ID || (dry?'123':'')
 assert(/^\d+$/.test(id),'Missing GitHub repository ID')
 const worker='goldtrail-api-'+id
 const release=env.GITHUB_SHA || 'dry-run'
+if(!dry && env.GITHUB_OUTPUT && !env.CLOUDFLARE_ACCOUNT_ID && !env.CLOUDFLARE_API_TOKEN){
+  const note='Cloudflare credentials are absent. Using the public Umbral Market API. No Blizzard credentials are sent to the browser.'
+  console.log('::notice::'+note)
+  appendFileSync(env.GITHUB_OUTPUT,'api_origin=https://umbralmarket.com\n')
+  if(env.GITHUB_STEP_SUMMARY)appendFileSync(env.GITHUB_STEP_SUMMARY,note+'\n')
+  process.exit(0)
+}
 if (!dry) {
   for(const key of ['CLOUDFLARE_ACCOUNT_ID','CLOUDFLARE_API_TOKEN','GITHUB_SHA','GITHUB_OUTPUT']){
     if (!env[key]) throw Error('Missing '+key+'. See README.md for GitHub Actions setup.')

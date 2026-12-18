@@ -2,7 +2,7 @@
 import {useState,useEffect,useRef,type ReactNode} from 'react'
 import {Map as MapIcon,Globe2,Bookmark,ChartNoAxesColumn,ChevronDown,Search,X,Compass,CircleHelp,RefreshCw,Trophy,MapPinned,Pickaxe,Crown,Check,ArrowUpDown,BookOpen,SlidersHorizontal} from 'lucide-react'
 import {routes,defaults,restoreSettings,simulate,professions,type Profession,type Config} from '../lib/model'
-import {regions,sets,factions,initialKey,pvpDefault,traded,validate,type Market,markets} from '../lib/market'
+import {regions,sets,factions,initialKey,pvpDefault,traded,loadMarket,type Market,markets} from '../lib/market'
 declare const API_ORIGIN:string
 import snapshot from '../lib/snapshot.json'
 import {mapFor} from '../lib/path'
@@ -54,10 +54,7 @@ export default function Home(){
   try{
    let m=cached
    if(!m||m.connection==='unconfigured'||Date.now()-read('t:'+cacheKey,0)>=3600000||Date.now()-m.ts*1000>86400000){
-    const res=await fetch(API_ORIGIN+'/api/prices?market='+encodeURIComponent(key)+'&items='+traded.length,{signal:AbortSignal.timeout(27000)})
-    if(!res.ok)throw Error()
-    m=validate(await res.json() as Market)
-    if(!m?.values||m.key!==key)throw Error()
+    m=await loadMarket(API_ORIGIN,key,AbortSignal.timeout(27000))
     write('p:'+cacheKey,m);write('t:'+cacheKey,Date.now())
    }
    if(call!==pending.current)return

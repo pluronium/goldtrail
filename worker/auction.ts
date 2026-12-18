@@ -1,4 +1,4 @@
-import {markets,parseFeed,traded,validate,type Market,type Rates} from "../lib/market"
+import {markets,parseFeed,traded,validate,feedUrl,type Market,type Rates} from "../lib/market"
 type Env={BLIZZARD_CLIENT_ID?:string,BLIZZARD_CLIENT_SECRET?:string}
 type House=typeof markets[number]
 const pending=new Map<string,Promise<Market>>()
@@ -35,7 +35,7 @@ async function direct(h:House,env:Env):Promise<Market>{
  return validate({source:"Blizzard",connection:"direct",key:h.key,values,ts:Math.floor((Date.parse(r.headers.get("last-modified")||"")||Date.now())/1000)})
 }
 async function community(h:House):Promise<Market>{
- const res=await checked('https://umbralmarket.com/api/forever/v1/items?region='+h.region+'&set='+h.set+'&faction='+h.faction,{headers:{"User-Agent":"Goldtrail/1.0 (WoW Forever farm planner)"}})
+ const res=await checked(feedUrl(h),{headers:{"User-Agent":"Goldtrail/1.0 (WoW Forever farm planner)"}})
  return parseFeed(await res.json(),h.key)
 }
 async function read(h:House,env:Env):Promise<Market>{
