@@ -1,0 +1,134 @@
+@media(min-width:1500px){
+ .loot{font-size:.9375rem;padding:11px 0}
+ .metrics{padding:19px 0}
+ .estimate{padding:17px 0 22px}
+ .flag{font-size:.9375rem}
+ .card{min-height:144px}
+}
+@media(max-width:1250px){
+ .layout{gap:18px;grid-template-columns:minmax(0,1fr) minmax(373px,34%)}
+ .wrap{width:95%}
+ .toolbar{gap:8px;padding:12px}
+ .toolbar .picker svg:first-child{display:none}
+ .toolbar .picker select{padding-left:11px}
+ .search{gap:7px;padding:0 9px}
+ .top{gap:4vw}
+ .detail-body{padding:0 18px 18px}
+ .banner{padding:18px}
+ .flag{padding:4px 7px;font-size:.8125rem}
+ .cards{gap:9px}
+ .card{padding:12px;min-height:139px}
+ .card-line{gap:5px}
+ .card-line>span+span{padding-left:6px}
+ .tabs{justify-content:space-between;gap:0}
+ .best{gap:8px}
+ .tabs button{font-size:.875rem}
+ .loot>span:first-child{gap:7px}
+ .card strong{font-size:1.09rem}
+}
+@media(min-width:950px) and (max-width:1100px){
+ .toolbar{flex-wrap:wrap}
+ .toolbar .search{flex-basis:100%}
+ .toolbar .picker{flex:1}
+ .toolbar .picker svg:first-child{display:block}
+ .toolbar .picker select{padding-left:40px}
+ .tools{gap:10px}
+ .top{gap:28px}
+ nav{gap:18px}
+ .brand{gap:6px}
+ .brand span{font-size:1.68rem}
+ .brand small{font-size:.6rem}
+ .card-line>span+span{border:0;padding:0;display:block;width:100%}
+ .sea{display:none}
+ .land{font-size:.8rem}
+}
+@media(max-width:949px){
+ .wrap{width:94%}
+ .top{height:auto;flex-wrap:wrap;gap:0;padding-top:14px}
+ nav{width:100%;order:3;gap:32px;height:53px;margin-top:6px}
+ .layout{display:flex;flex-direction:column;margin-top:18px}
+ .left{display:contents}
+ .map-panel,.cards,aside,.ranking-head{width:100%}
+ .ranking-head{order:3;margin:4px 0 -5px}
+ .cards{order:4}
+ aside{order:2}
+ .banner{min-height:clamp(133px,22vw,200px)}
+ .estimate{justify-content:start;gap:14%}
+ .metrics span:first-child{width:auto}
+ .tabs{justify-content:start;gap:29px}
+ .atlas{aspect-ratio:1.48;min-height:426px}
+ .card{min-height:120px}
+ .value{font-size:2.34rem}
+ .card-line{gap:9px}
+ .detail-body{padding:0 22px 20px}
+ .banner{padding:22px}
+ .loot{font-size:.9375rem}
+ .enlarged{top:50%;transform:translate(-50%,-50%);max-height:96dvh;min-height:0}
+}
+@media(max-width:680px){
+ .tools{gap:8px}
+ .brand span{font-size:1.56rem}
+ .brand small{font-size:.55rem;letter-spacing:.15em}
+ .brand img{width:35px;height:35px}
+ .brand{gap:5px}
+ nav{justify-content:space-between;gap:0;height:49px}
+ nav button{font-size:.875rem;gap:6px}
+ nav button svg{width:16px}
+ .help{display:none}
+ .market{font-size:.8125rem;padding:0 9px;gap:6px;min-height:38px}
+ .market svg{width:14px}
+ .toolbar{flex-wrap:wrap;padding:10px}
+ .toolbar .search{flex-basis:100%;min-height:39px}
+ .toolbar .picker{flex:1;min-height:36px}
+ .toolbar .picker select{height:36px}
+ .atlas{aspect-ratio:1.1;min-height:424px}
+ .enlarged{min-height:0;height:min(90dvh,580px)}
+ .flag{font-size:.75rem;max-width:27vw;white-space:normal;padding:3px 6px;gap:1px;line-height:1.16}
+ .flag .gold{font-size:.75rem}
+ .land{font-size:.8125rem}
+ .sea,.rose{display:none}
+ .east{white-space:normal;line-height:1.05;top:44%}
+ .west{top:49%}.marker[data-zone=burning]{margin-left:-4%}.marker[data-zone=plaguelands] .flag{max-width:26vw}
+ .marker{gap:4px;transform:translate(-50%,-15px)}
+ .marker:is([data-zone=winterspring],[data-zone=plaguelands]){margin-top:-3%;margin-left:-1%}
+ .marker:is([data-zone=felwood],[data-zone=arathi]){margin-top:3%}
+ .marker[data-zone=ungoro]{margin-top:-6%;margin-left:-1%}
+ .marker[data-zone=tanaris]{margin-top:-3%}
+ .medallion{width:29px;height:29px}
+ .medallion svg{width:15px}
+ .expand,.zoombar{left:7px}
+ .expand,.fit{bottom:8px}
+ .fit{left:45px}
+ .zoombar{bottom:49px}
+ .atlas button:not(.marker){width:30px;height:32px}
+ .card{min-height:110px;background-size:100% 410%}
+ .cards{grid-template-columns:1fr}
+ .card strong{font-size:1.26rem}
+ .detail-body,.banner{padding:0 16px 16px}
+ .estimate{gap:10px;justify-content:space-between}
+ .metrics span:first-child{width:100%}
+ .value{font-size:2rem;gap:8px}
+ .value small{font-size:1rem}
+ .best strong,.caption,.best>span{font-size:.8125rem}
+ .tabs{justify-content:space-between;gap:0}
+ .loot{font-size:.875rem}
+ footer{gap:12px 16px}
+ .thumb{width:44px}
+ .comparison,.comparison small{font-size:.8125rem}
+ .comparison,.comparison button:first-child{gap:7px}
+ dialog section{padding:16px}
+ .fieldgrid{gap:12px}
+}
+@media(max-width:395px){
+ .tools .market svg:first-child,nav button svg{display:none}
+ .detail-body{padding-inline:12px}
+ .tabs button{font-size:.8125rem}
+ .banner h1{font-size:1.75rem}
+ .loot{grid-template-columns:minmax(0,1fr) 22% 20%;font-size:.8125rem}
+ .best svg{display:none}
+ .flag{padding:4px 3px}
+ .estimate{flex-wrap:wrap}
+ .value{font-size:1.88rem}
+ .market{font-size:.75rem}
+ .toolbar .picker select{font-size:.8125rem}
+}

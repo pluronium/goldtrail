@@ -1,0 +1,250 @@
+#explorer{scroll-margin-top:12px}
+.overview .marker{transform:translate(-50%,-16px);gap:3px}
+.overview .medallion{width:32px;height:32px}
+.overview .medallion svg{width:17px}
+.overview .flag{font-size:.8125rem;line-height:1.14;padding:4px 7px;gap:2px}
+.overview .flag .gold{font-size:.8125rem}
+.overview .marker.selected .medallion{transform:translateY(-3px)}
+.world .marker[data-zone]{margin:0}
+.world .west{left:29%;top:51%}
+.world .east{left:66%;top:45.5%;font-size:clamp(.85rem,1.04vw,1rem);letter-spacing:.1em}
+.world .sea{left:49%;top:57%}
+.zone-shell{background:var(--panel);border-radius:14px;overflow:hidden;isolation:isolate}
+.zone-head,.layers,.itinerary,.turn,.zone-picker{display:flex;align-items:center}
+.zone-head{min-height:67px;gap:18px;padding:0 18px;border-bottom:1px solid var(--line)}
+.zone-head .gold{margin-left:auto;font-weight:600;white-space:nowrap}
+.world-btn{font-weight:500;font-size:.875rem;color:var(--gold);white-space:nowrap}
+.zone-picker{position:relative;min-width:0}
+.zone-picker:before{content:'';height:22px;border-left:1px solid #383e47;margin-right:18px}
+.zone-picker select{padding:8px 25px 8px 0;min-width:0;font:600 1.29rem/1.2 var(--serif);text-overflow:ellipsis}
+.zone-picker option{font:400 1rem Inter,Arial,sans-serif}
+.zone-picker svg{position:absolute;right:2px;pointer-events:none;color:var(--muted)}
+.zone-expand{border-radius:7px;border:1px solid var(--edge);flex:none;width:34px;height:34px;color:#c9ced7}
+.zone-expand svg{width:17px}
+.zone-canvas{width:100%;position:relative;overflow:hidden;isolation:isolate;background:#161c22;cursor:grab;user-select:none;touch-action:none;aspect-ratio:1.57;min-height:418px;animation:enter-zone .35s ease-out both}
+.zone-canvas:active{cursor:grabbing}
+@keyframes enter-zone{from{opacity:.3;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.zone-canvas{animation:none}}
+.parchment,.trail,.zone-canvas:after{position:absolute;pointer-events:none}
+.parchment{background-size:100% 100%;filter:saturate(.93) brightness(.88);z-index:-2}
+.zone-canvas:after{content:'';inset:0;box-shadow:0 0 65px 5px #21110385 inset;z-index:-1}
+.trail{inset:0}
+.site-pin,.stop{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;box-shadow:0 1px 4px #000b,0 0 0 1.5px #141514d6;line-height:1}
+.mobs{--ink:#ff927a;--fill:#842d25;--rim:#ffab84}
+.herbs{--ink:#83dda0;--fill:#0e6344;--rim:#94f4b0}
+.ore{--ink:#8dceff;--fill:#225080;--rim:#a3daff}
+.loop{--ink:#ffd179}
+.zone-canvas .site-pin{background:var(--fill);color:white;border:1.5px solid var(--rim);width:21px;height:21px;z-index:1}
+.site-pin svg{stroke-width:2.3}
+.zone-canvas .site-pin small{position:absolute;top:-7px;right:-8px;background:#131924;color:#fff;font-size:.6875rem;font-weight:600;border:1px solid var(--rim);min-width:15px;padding:1px 2px;border-radius:6px}
+.zone-canvas .distant{width:13px;height:13px}
+.distant svg,.zone-canvas .distant small{display:none}
+.zone-canvas .stop{color:#2a1704;font:700 .8125rem Inter,sans-serif;background:#ffdc81;border:1px solid #fff4c2;width:23px;height:23px;z-index:3}
+.zone-canvas .stop:hover:not(:disabled),.zone-canvas .current-stop{color:#fff0a5;background:#282113;border:2px solid #ffe999;box-shadow:0 0 0 2px #3b2c10,0 0 0 5px #ffdc8060,0 1px 7px #000;z-index:5}
+.zone-canvas .site-pin:hover:not(:disabled),.zone-canvas .pinpoint{color:#fff;box-shadow:0 0 0 2px #181614,0 0 0 4px #fffbc3;z-index:6}
+.zone-hud,.whole,.pin-pop,.coords{position:absolute;box-shadow:0 2px 7px #09040042;background:#0f141aee;border:1px solid #ffffff46;border-radius:8px;z-index:7;color:#fff}
+.zone-hud{display:grid;left:14px;bottom:14px;overflow:hidden}
+.zone-hud button{width:35px;height:35px}
+.zone-hud button+button{border-top:1px solid #484746}
+.zone-hud svg,.turn svg{width:17px;height:17px}
+.whole{right:14px;bottom:14px;padding:7px 11px;font-size:.875rem;font-weight:500;gap:7px}
+.coords{top:12px;right:14px;padding:4px 9px;font-size:.8125rem;font-variant-numeric:tabular-nums;pointer-events:none}
+.pin-pop{pointer-events:none;white-space:normal;padding:7px 10px;max-width:min(205px,60vw);width:max-content;text-align:center;font-size:.8125rem;font-weight:500;line-height:1.3;z-index:8}
+.pin-pop small{display:block;color:var(--gold);font-size:.78rem;margin-top:3px}
+.layers{padding:11px 17px;gap:10px;justify-content:space-between;border-block:1px solid var(--line)}
+.layers button,.copy,.turn button,.back-loop{padding:7px 12px;border-radius:7px;font-size:.875rem;font-weight:500;gap:7px;border:1px solid #3a424b;background:#1c222b}
+.layers button{flex:1;padding:7px 5px}
+.layers button[aria-pressed=true] svg{color:var(--ink);stroke-width:2.25}
+.layers button[aria-pressed=false]{background:transparent;color:#9299a6;text-decoration:line-through}
+.itinerary{gap:15px;min-height:81px;padding:14px 18px 16px;background:#12161c}
+.details-step{margin-right:auto;line-height:1.55;min-width:0}
+.details-step small{display:block;color:var(--muted);font-size:.8125rem}
+.details-step b{font-size:.96rem;font-weight:600;overflow-wrap:anywhere}
+.details-step b span{display:inline-block;color:var(--gold);font-size:.875rem;margin-left:5px;font-weight:500;white-space:nowrap}
+.turn{gap:5px}
+.turn button{padding:9px}
+.copy{color:var(--gold);white-space:nowrap}
+.zone-shell textarea{resize:vertical;width:100%;min-height:8rem;padding:10px}
+body:has(.zone-full){overflow:hidden}
+.zone-full{position:fixed;inset:2vh max(2vw,(100vw - 142vh)/2);box-shadow:0 0 0 150vmax #050709eb;display:flex;flex-direction:column;z-index:25}
+.zone-full .zone-canvas{flex:1;min-height:0;aspect-ratio:auto}
+@media(min-width:1500px){.overview .flag{font-size:.875rem}.overview .medallion{width:35px;height:35px}}
+@media(max-width:1130px){
+ .zone-head{gap:11px;padding:0 12px}.zone-picker:before{margin-right:11px}
+ .zone-picker select{font-size:1.125rem}
+ .itinerary{gap:10px;padding-inline:13px}
+ .overview .flag{font-size:.75rem;padding:4px 5px}
+ .overview .flag .gold{font-size:.75rem}
+ .world .east{top:46%;font-size:.8rem;left:65%}
+ .world .west{font-size:.88rem}
+}
+@media(max-width:1100px){
+ .overview .flag>span:first-child{white-space:normal;max-width:110px}
+ .world .east{white-space:normal;line-height:1.02;left:64%;top:46%}
+ .world .marker[data-zone=arathi]{margin-top:-1.8%}
+}
+@media(max-width:760px){
+ .zone-head .gold{display:none}
+ .zone-expand{margin-left:auto}
+ .zone-picker{flex:1}.zone-picker select{width:100%}
+ .zone-head{min-height:56px}
+ .world .marker[data-zone]{margin:0}
+ .world .marker[data-zone=arathi]{margin-top:-2%}
+ .overview .medallion{width:27px;height:27px}
+ .overview .medallion svg{width:15px}
+ .overview .flag{max-width:20vw}
+ .world .west{font-size:.75rem;top:51%}
+ .world .east{font-size:.73rem}
+ .overview .marker[data-zone=badlands]{margin-top:1.5%}
+ .overview .marker[data-zone=tanaris]{margin-top:.7%}
+ .layers{gap:6px;padding:9px 10px}
+ .layers button{font-size:.8125rem;gap:4px}
+ .itinerary .copy span{display:none}
+ .copy{padding:9px}
+ .zone-canvas{min-height:370px;aspect-ratio:1.25}
+ .zone-hud{left:8px;bottom:8px}
+ .whole{bottom:8px;right:8px}
+}
+@media(max-width:540px){
+ .world .west,.world .east{display:none}
+ .overview .flag{max-width:22vw;white-space:normal;line-height:1.08;padding:4px 3px}
+ .overview .flag>span:first-child{display:none}
+ .overview .selected .flag>span:first-child,.overview .marker:hover .flag>span:first-child{display:block}
+ .overview .marker[data-zone=ungoro]{margin-top:-6%}
+ .overview .marker[data-zone=tanaris]{margin-left:3%}
+ .overview .marker[data-zone=feralas]{margin-top:-6%}
+ .overview .marker[data-zone=burning]{margin-left:-3%}
+ .overview .marker[data-zone=plaguelands],.overview .marker[data-zone=badlands],.overview .marker[data-zone=blasted]{margin-left:1%}
+ .overview .marker[data-zone=western]{margin-left:-2%}
+ .overview .zoombar{left:5px}
+ .overview .marker.selected .flag{max-width:27vw}
+ .turn{gap:3px}.turn button{padding:7px}
+ .layers button{flex-direction:column;border:0;font-size:.8125rem}
+ .zone-head{gap:9px;padding:0 10px}.zone-picker:before{margin-right:9px}
+ .zone-picker select{font-size:1.04rem}
+ .zone-expand{width:29px;height:29px}
+ .world-btn{gap:6px;font-size:.8125rem}
+ .details-step b{font-size:.875rem}
+ .details-step b span{display:block;margin:0}
+ .details-step small{font-size:.75rem}
+ .zone-canvas{min-height:330px;aspect-ratio:1}
+ .zone-full .zone-canvas{min-height:0}
+ .coords{display:none}
+ .zone-hud button{width:30px;height:31px}
+ .zone-canvas .site-pin{width:17px;height:17px}
+ .zone-canvas .distant{width:9px;height:9px}
+ .zone-canvas .stop{width:20px;height:20px;font-size:.75rem}
+ .zone-canvas .site-pin small{font-size:.625rem;min-width:13px}
+}
+
+
+@media(max-width:540px){
+ .world.overview .marker{width:max-content}
+ .world.overview .flag>span:first-child{display:block;overflow-wrap:normal;text-wrap:balance}
+ .world.overview .marker:not(.selected) .flag .gold{display:none}
+ .world.overview .flag{max-width:24vw;font-size:clamp(10px,3.1vw,12px)}
+ .world.overview .marker[data-zone=felwood]{margin-left:-2%}
+ .world.overview .marker[data-zone=winterspring]{margin-left:3%}
+ .world.overview .marker[data-zone=plaguelands]{margin-left:0}
+ .world.overview .marker[data-zone=western]{margin-left:-3%}
+ .world.overview .marker[data-zone=arathi]{margin-top:1%}
+ .world.overview .marker[data-zone=feralas]{margin-left:1%}
+ .world.overview .marker[data-zone=ungoro]{margin-left:4%;margin-top:-3%}
+ .world.overview .marker[data-zone=tanaris]{margin-left:7%}
+ .world.overview .marker[data-zone=stranglethorn]{margin-left:0}
+ .world.overview .marker[data-zone=blasted]{margin-left:0}
+ .world.overview .marker[data-zone=burning]{margin-left:-5%}
+ .zone-head .world-btn{gap:4px}
+}
+.atlas:not(.enlarged){width:100%}
+@media(max-width:540px){
+ .world.overview .marker[data-zone=tanaris]{margin-top:2%}
+ .world.overview .marker[data-zone=ungoro]{margin-top:-5%}
+ .overview .marker[data-zone=feralas] .flag{padding-inline:3px}
+ .zone-canvas .whole{padding:6px 8px}
+ .zone-picker select{padding-right:20px}
+ .zone-head .zone-picker:before{margin-right:5px}
+}
+@media(max-width:380px){
+ .overview .flag>span:first-child{letter-spacing:-.04em}
+ .world.overview .marker[data-zone=winterspring]{margin-left:4%}
+ .world.overview .marker[data-zone=western]{margin-left:-2%}
+ .zone-head .world-btn svg{display:none}
+}
+
+@media(max-width:760px){
+ .world.overview .marker[data-zone=feralas]{margin-top:2%}
+ .world.overview .marker[data-zone=hyjal]{margin-left:-2%}
+ .world.overview .marker[data-zone=azshara]{margin-top:2%}
+}
+
+.filter-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);margin-bottom:12px}
+.filter-summary span{overflow-wrap:anywhere}
+.filter-summary button{white-space:nowrap}
+.clear-panel{padding:28px;text-align:center;color:var(--muted)}
+.clear-panel h2{font:600 1.45rem var(--serif);color:var(--gold);margin-top:9px}
+@media(max-width:540px){
+ .world.overview .marker[data-zone=hyjal]{top:25%!important;margin-left:-1%}
+ .world.overview .marker[data-zone=desolace]{top:42%!important}
+ .world.overview .marker[data-zone=feralas]{top:56%!important}
+ .world.overview .marker[data-zone=ungoro]{margin-left:6%;margin-top:-3%}
+ .atlas:not(.enlarged){min-height:470px}
+ .valuation button{font-size:.8125rem}
+ .pace{gap:4px 10px}
+}
+@media(max-width:355px){
+ .atlas:not(.enlarged){min-height:505px}
+ .world.overview .marker[data-zone=azshara]{margin-left:1%}
+ .world.overview .marker[data-zone=hyjal]{margin-left:0}
+}
+
+.hunt-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#10141a;gap:8px;padding:12px;border-bottom:1px solid var(--line)}
+.hunt-picker button{min-width:0;display:flex;flex-direction:column;align-items:start;text-align:left;justify-content:start;gap:3px;border:1px solid #353b44;background:#191e26;padding:10px 12px;border-radius:9px;line-height:1.32}
+.hunt-picker button:hover{border-color:#9f8758}
+.hunt-picker button[aria-pressed=true]{border-color:#d2a95f;background:linear-gradient(115deg,#403324,#29251f)}
+.hunt-label{font-size:.78rem;color:var(--muted)}
+.hunt-picker [aria-pressed=true] .hunt-label span{color:var(--gold)}
+.hunt-picker strong{font-size:.92rem;font-weight:550;overflow-wrap:anywhere}
+.hunt-picker .gold{margin-top:auto;font-size:.9rem;font-weight:600}
+.hunt-picker .hour{font-weight:400}
+.metrics .target-list{display:flex;width:100%!important;line-height:1.45}
+.target-list svg{flex-shrink:0}
+.metrics .textlink{white-space:nowrap;margin:0 0 0 auto;padding:0;font-size:.875rem}
+.drops .loot{grid-template-columns:minmax(0,1fr) 26% 19%;font-variant-numeric:tabular-nums}
+.drops .loot .net-unit{font-size:.84rem;color:#e7d5b2}
+.drops .loot small{margin-top:3px;font-size:.77rem}
+.drops .loot>span:first-child{overflow-wrap:anywhere}
+.drops .explain b{color:var(--goldbright);font-weight:550}
+.card-target{font-size:.8125rem;line-height:1.23;color:#e1e4eb}
+.cards .card{padding-top:45px;min-height:155px}
+.zone-full{overflow-y:auto}
+@media(max-width:1100px){
+ .hunt-picker{padding:9px;gap:6px}
+ .hunt-picker button{padding:9px 8px}
+ .hunt-picker strong{font-size:.875rem}
+}
+@media(max-width:535px){
+ .hunt-picker{grid-template-columns:1fr;gap:5px;padding:8px}
+ .hunt-picker button{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1px 8px;padding:6px 10px}
+ .hunt-picker .gold{grid-row:1/3;grid-column:2;margin:0}
+ .hunt-picker .hunt-label{font-size:.75rem}
+ .hunt-picker strong{font-size:.88rem}
+ .cards .card{min-height:134px}
+}
+@media(max-width:380px){
+ .drops .loot.headings,.drops .loot .net-unit{font-size:.75rem}
+ .drops .loot{grid-template-columns:minmax(0,1fr) 26% 19%;gap:3px}
+ .drops .item{width:25px;height:25px}
+ .drops .loot>span:first-child{gap:5px}
+}
+@media(max-height:600px){.zone-full .zone-canvas{min-height:260px}}
+
+.benchmark{background:#29251f;border:1px solid #5c4a31;color:#e7dcc7;border-radius:8px;line-height:1.5;font-size:.85rem;padding:10px 12px;margin:10px 0}
+.benchmark strong,.benchmark .textlink{color:var(--gold)}
+.benchmark .textlink{display:inline;padding:0;font-size:inherit;text-decoration:underline;text-underline-offset:3px}
+.pace.proceeds{flex-wrap:wrap;gap:4px 12px}
+@media(min-width:641px){
+ .hunt-picker:has(button:nth-child(5)){grid-template-columns:repeat(6,minmax(0,1fr))}
+ .hunt-picker:has(button:nth-child(5)) button{grid-column:span 2}
+ .hunt-picker:has(button:nth-child(5)) button:nth-child(-n+2){grid-column:span 3}
+}

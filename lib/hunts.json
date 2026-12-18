@@ -1,0 +1,10233 @@
+{
+  "routes": [
+    {
+      "id": "hyjal",
+      "zone": "Mount Hyjal",
+      "respawn": 5,
+      "coin": 0,
+      "herbalism": [
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          248821,
+          "Demonsage",
+          2
+        ],
+        [
+          248823,
+          "Marefoil",
+          2
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "key": "hyjal-249490",
+      "spot": "Eastern Hyjal · 73, 32",
+      "mob": "Wildbreath Chimaerok",
+      "level": "58–59",
+      "spawns": 15,
+      "seconds": 16,
+      "guide": "Start at 72.6, 31.6. Follow the northern ridge east, turn south at 79, 33 and clear the western side on the way back. Skin each kill before moving to the next group.",
+      "notes": "Drop rates use 5,683 reported kills. Some skins produce multiple pieces of leather. Each map pin can represent a cluster of sightings. The loop assumes 15 available targets spread across the area.",
+      "sources": [
+        [
+          "Forever drops · Wildbreath Chimaerok",
+          "https://www.wowhead.com/forever/npc=249490/wildbreath-chimaerok"
+        ],
+        [
+          "Wildbreath Chimaerok map",
+          "https://www.foreverwiki.net/w/Wildbreath_Chimaerok/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/mount-hyjal/"
+        ],
+        [
+          "Heavy Thorium",
+          "https://www.foreverwiki.net/w/Heavy_Thorium_Vein/"
+        ]
+      ],
+      "drops": [
+        [
+          19934,
+          "Large Scorpid Claw",
+          22.07,
+          1
+        ],
+        [
+          6826,
+          "Brilliant Scale",
+          29.11,
+          1
+        ],
+        [
+          6444,
+          "Forked Tongue",
+          18.26,
+          1
+        ],
+        [
+          19933,
+          "Glowing Scorpid Blood",
+          15.52,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          248825,
+          "Fel Leather",
+          69.04,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          67.36,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          5.02,
+          1
+        ],
+        [
+          248824,
+          "Fel Hide",
+          4.92,
+          1
+        ]
+      ],
+      "skinSample": 1309,
+      "foreverDrops": [
+        19934,
+        6826,
+        6444,
+        19933
+      ]
+    },
+    {
+      "id": "hyjal",
+      "zone": "Mount Hyjal",
+      "respawn": 5,
+      "coin": 0,
+      "herbalism": [
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          248821,
+          "Demonsage",
+          2
+        ],
+        [
+          248823,
+          "Marefoil",
+          2
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "key": "hyjal-cradle",
+      "spot": "Cradle of Tranquility · 35, 42",
+      "mob": "Predatory stags & turtles",
+      "level": "57–58",
+      "spawns": 20,
+      "seconds": 13,
+      "guide": "Start at the reported stag location near 35, 42. Circle the eastern shore, cross the south bank and return up the west side. Kill Child of Tortolla at the water and look for Predatory Hyjal Stags along the bank.",
+      "notes": "Based on 5,564 stag kills and 4,118 turtle kills. The map has one recorded stag location. Farmboy also reports a cluster near 34, 45. Pin density does not tell us the kill mix. Adjust the share of stags to match your run.",
+      "sources": [
+        [
+          "Forever drops · Predatory Hyjal Stag",
+          "https://www.wowhead.com/forever/npc=256809/predatory-hyjal-stag"
+        ],
+        [
+          "Predatory Hyjal Stag map",
+          "https://www.foreverwiki.net/w/Predatory_Hyjal_Stag/"
+        ],
+        [
+          "Forever drops · Child of Tortolla",
+          "https://www.wowhead.com/forever/npc=249224/child-of-tortolla"
+        ],
+        [
+          "Child of Tortolla map",
+          "https://www.foreverwiki.net/w/Child_of_Tortolla/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ],
+        [
+          "Stag sightings",
+          "https://farmboy.evyl.net/item/fel-leather"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/mount-hyjal/"
+        ],
+        [
+          "Heavy Thorium",
+          "https://www.foreverwiki.net/w/Heavy_Thorium_Vein/"
+        ]
+      ],
+      "drops": [
+        [
+          5471,
+          "Stag Meat",
+          59.02,
+          1
+        ],
+        [
+          5120,
+          "Long Tail Hair",
+          32.75,
+          1
+        ],
+        [
+          5566,
+          "Broken Antler",
+          22.11,
+          1
+        ],
+        [
+          5119,
+          "Fine Loose Hair",
+          11.39,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          8170,
+          "Rugged Leather",
+          46.48,
+          1
+        ],
+        [
+          248825,
+          "Fel Leather",
+          46.3,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          3.26,
+          1
+        ],
+        [
+          248824,
+          "Fel Hide",
+          2.11,
+          1
+        ]
+      ],
+      "skinSample": 2269,
+      "secondTarget": {
+        "drops": [
+          [
+            3712,
+            "Turtle Meat",
+            38.54,
+            1
+          ],
+          [
+            4556,
+            "Speckled Shell Fragment",
+            18.14,
+            1
+          ],
+          [
+            4555,
+            "Thick Scaly Tail",
+            60.17,
+            1
+          ]
+        ],
+        "skinning": [
+          [
+            248825,
+            "Fel Leather",
+            47.08,
+            1
+          ],
+          [
+            8170,
+            "Rugged Leather",
+            46.39,
+            1
+          ],
+          [
+            248824,
+            "Fel Hide",
+            2.41,
+            1
+          ],
+          [
+            8171,
+            "Rugged Hide",
+            2.29,
+            1
+          ]
+        ]
+      },
+      "foreverDrops": [
+        5471,
+        5120,
+        5566,
+        5119,
+        3712,
+        4556,
+        4555
+      ]
+    },
+    {
+      "key": "winterspring-7443",
+      "id": "winterspring",
+      "zone": "Winterspring",
+      "spot": "Central Winterspring · 58, 44",
+      "mob": "Shardtooth Mauler",
+      "level": "54–56",
+      "guide": "Start at 55.9, 38.3 and follow the 7 numbered Shardtooth Mauler waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Shardtooth Mauler",
+          "https://www.wowhead.com/forever/npc=7443/shardtooth-mauler"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Shardtooth_Mauler/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/winterspring/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/winterspring/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 18,
+      "seconds": 41.83,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          11409,
+          "Bear Flank",
+          27.66,
+          1
+        ],
+        [
+          11408,
+          "Bear Jaw",
+          34.22,
+          1
+        ],
+        [
+          11410,
+          "Savage Bear Claw",
+          20.64,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          6.05,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          8170,
+          "Rugged Leather",
+          44.84,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          36,
+          1
+        ],
+        [
+          15419,
+          "Warbear Leather",
+          10.13,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          5.06,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          2.39,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13467,
+          "Icecap",
+          2
+        ],
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        11409,
+        11410,
+        8146
+      ],
+      "skinSample": 2093
+    },
+    {
+      "key": "winterspring-7428",
+      "id": "winterspring",
+      "zone": "Winterspring",
+      "spot": "Southern Winterspring · 62, 69",
+      "mob": "Frostmaul Giant",
+      "level": "59–60",
+      "guide": "Start at 60.6, 65.1 and follow the 7 numbered Frostmaul Giant waypoints clockwise. These are elite targets. Allow for longer fights or a group. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Frostmaul Giant",
+          "https://www.wowhead.com/forever/npc=7428/frostmaul-giant"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Frostmaul_Giant/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/winterspring/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/winterspring/"
+        ]
+      ],
+      "spawns": 12,
+      "seconds": 93.06,
+      "respawn": 10,
+      "coin": 561,
+      "drops": [
+        [
+          8952,
+          "Roasted Quail",
+          5.47,
+          1
+        ],
+        [
+          8766,
+          "Morning Glory Dew",
+          2.36,
+          1
+        ],
+        [
+          13446,
+          "Major Healing Potion",
+          2.33,
+          1
+        ],
+        [
+          13444,
+          "Major Mana Potion",
+          1.17,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13467,
+          "Icecap",
+          2
+        ],
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        8952,
+        8766
+      ]
+    },
+    {
+      "key": "felwood-8957",
+      "id": "felwood",
+      "zone": "Felwood",
+      "spot": "Northern Felwood · 56, 20",
+      "mob": "Angerclaw Grizzly",
+      "level": "51–52",
+      "guide": "Start at 56.1, 11.7 and follow the 7 numbered Angerclaw Grizzly waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Angerclaw Grizzly",
+          "https://www.wowhead.com/forever/npc=8957/angerclaw-grizzly"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Angerclaw_Grizzly/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/felwood/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/w/Mithril_Deposit_%28Felwood%29/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 14,
+      "seconds": 50.51,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          11409,
+          "Bear Flank",
+          30.46,
+          1
+        ],
+        [
+          11408,
+          "Bear Jaw",
+          32.95,
+          1
+        ],
+        [
+          11410,
+          "Savage Bear Claw",
+          23.24,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          6.81,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          8170,
+          "Rugged Leather",
+          42.35,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          34.61,
+          1
+        ],
+        [
+          15419,
+          "Warbear Leather",
+          10.45,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          3.84,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          2.35,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          8846,
+          "Gromsblood",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        11409,
+        11410,
+        8146
+      ],
+      "skinSample": 2754
+    },
+    {
+      "key": "felwood-7107",
+      "id": "felwood",
+      "zone": "Felwood",
+      "spot": "Northern Felwood · 43, 16",
+      "mob": "Jadefire Trickster",
+      "level": "52–53",
+      "guide": "Start at 44.0, 13.8 and follow the 6 numbered Jadefire Trickster waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Jadefire Trickster",
+          "https://www.wowhead.com/forever/npc=7107/jadefire-trickster"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Jadefire_Trickster/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/felwood/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/w/Mithril_Deposit_%28Felwood%29/"
+        ]
+      ],
+      "spawns": 6,
+      "seconds": 48.32,
+      "respawn": 5,
+      "coin": 111,
+      "drops": [
+        [
+          14047,
+          "Runecloth",
+          22.58,
+          1.5
+        ],
+        [
+          14256,
+          "Felcloth",
+          3.86,
+          1
+        ],
+        [
+          8952,
+          "Roasted Quail",
+          4.45,
+          1
+        ],
+        [
+          13446,
+          "Major Healing Potion",
+          1.36,
+          1
+        ],
+        [
+          8766,
+          "Morning Glory Dew",
+          2.41,
+          1
+        ],
+        [
+          13443,
+          "Superior Mana Potion",
+          1.4,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          8846,
+          "Gromsblood",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        14047,
+        14256,
+        8952,
+        13446,
+        8766
+      ]
+    },
+    {
+      "key": "ungoro-6507",
+      "id": "ungoro",
+      "zone": "Un'Goro Crater",
+      "spot": "Central Un'Goro Crater · 67, 53",
+      "mob": "Ravasaur Hunter",
+      "level": "49–50",
+      "guide": "Start at 68.0, 45.2 and follow the 7 numbered Ravasaur Hunter waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Ravasaur Hunter",
+          "https://www.wowhead.com/forever/npc=6507/ravasaur-hunter"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Ravasaur_Hunter/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/ungoro-crater/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/ungoro-crater/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 14,
+      "seconds": 39.48,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          12184,
+          "Raptor Flesh",
+          47.23,
+          1
+        ],
+        [
+          4587,
+          "Tribal Raptor Feathers",
+          6.51,
+          1
+        ],
+        [
+          11018,
+          "Un'Goro Soil",
+          21.06,
+          1
+        ],
+        [
+          4588,
+          "Pristine Raptor Skull",
+          18.24,
+          1
+        ],
+        [
+          20015,
+          "Elder Raptor Feathers",
+          11.72,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          6.36,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4304,
+          "Thick Leather",
+          78.21,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          17.31,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          3.85,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4587,
+        11018,
+        20015
+      ],
+      "skinSample": 1026
+    },
+    {
+      "key": "ungoro-6519",
+      "id": "ungoro",
+      "zone": "Un'Goro Crater",
+      "spot": "Northern Un'Goro Crater · 48, 21",
+      "mob": "Tar Lord",
+      "level": "53–54",
+      "guide": "Start at 47.5, 15.2 and follow the 7 numbered Tar Lord waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Tar Lord",
+          "https://www.wowhead.com/forever/npc=6519/tar-lord"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Tar_Lord/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/ungoro-crater/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/ungoro-crater/"
+        ]
+      ],
+      "spawns": 11,
+      "seconds": 44.54,
+      "respawn": 5,
+      "coin": 117,
+      "drops": [
+        [
+          11018,
+          "Un'Goro Soil",
+          19.06,
+          1
+        ],
+        [
+          10286,
+          "Heart of the Wild",
+          20.2,
+          1
+        ],
+        [
+          8948,
+          "Dried King Bolete",
+          4.84,
+          1
+        ],
+        [
+          13446,
+          "Major Healing Potion",
+          1.43,
+          1
+        ],
+        [
+          8766,
+          "Morning Glory Dew",
+          2.28,
+          1
+        ],
+        [
+          12803,
+          "Living Essence",
+          5.17,
+          1
+        ],
+        [
+          13443,
+          "Superior Mana Potion",
+          1.28,
+          1
+        ],
+        [
+          8838,
+          "Sungrass",
+          0.96,
+          1
+        ],
+        [
+          3821,
+          "Goldthorn",
+          0.84,
+          1
+        ],
+        [
+          4625,
+          "Firebloom",
+          0.75,
+          1
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          0.7,
+          1
+        ],
+        [
+          3820,
+          "Stranglekelp",
+          0.7,
+          1
+        ],
+        [
+          8846,
+          "Gromsblood",
+          0.66,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        11018,
+        10286,
+        8948,
+        13446,
+        8766,
+        12803
+      ]
+    },
+    {
+      "key": "tanaris-5419",
+      "id": "tanaris",
+      "zone": "Tanaris",
+      "spot": "Northern Tanaris · 47, 33",
+      "mob": "Glasshide Basilisk",
+      "level": "42–43",
+      "guide": "Start at 45.6, 25.6 and follow the 7 numbered Glasshide Basilisk waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Glasshide Basilisk",
+          "https://www.wowhead.com/forever/npc=5419/glasshide-basilisk"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Glasshide_Basilisk/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/tanaris/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/tanaris/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 18,
+      "seconds": 48.1,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          4093,
+          "Large Basilisk Tail",
+          28.73,
+          1
+        ],
+        [
+          11386,
+          "Squishy Basilisk Eye",
+          28.18,
+          1
+        ],
+        [
+          11387,
+          "Basilisk Heart",
+          5.6,
+          1
+        ],
+        [
+          4092,
+          "Prismatic Basilisk Scale",
+          5.95,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          2.86,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4304,
+          "Thick Leather",
+          48.67,
+          1
+        ],
+        [
+          4234,
+          "Heavy Leather",
+          43.33,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          3.62,
+          1
+        ],
+        [
+          4235,
+          "Heavy Hide",
+          3.03,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3820,
+          "Stranglekelp",
+          2
+        ],
+        [
+          4625,
+          "Firebloom",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4093,
+        11386,
+        11387,
+        4092,
+        8146
+      ],
+      "skinSample": 5106
+    },
+    {
+      "key": "tanaris-5430",
+      "id": "tanaris",
+      "zone": "Tanaris",
+      "spot": "Southern Tanaris · 39, 66",
+      "mob": "Searing Roc",
+      "level": "47–49",
+      "guide": "Start at 40.9, 63.2 and follow the 5 numbered Searing Roc waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Searing Roc",
+          "https://www.wowhead.com/forever/npc=5430/searing-roc"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Searing_Roc/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/tanaris/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/tanaris/"
+        ]
+      ],
+      "spawns": 6,
+      "seconds": 53.17,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          1464,
+          "Buzzard Talon",
+          44.18,
+          1
+        ],
+        [
+          3404,
+          "Buzzard Wing",
+          40.35,
+          1
+        ],
+        [
+          12207,
+          "Giant Egg",
+          38.96,
+          1
+        ],
+        [
+          11418,
+          "Hollow Wing Bone",
+          26.75,
+          1
+        ],
+        [
+          5829,
+          "Razor-sharp Beak",
+          25.15,
+          1
+        ],
+        [
+          11417,
+          "Feathery Wing",
+          8.66,
+          1
+        ],
+        [
+          5117,
+          "Vibrant Plume",
+          8.2,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          3.2,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3820,
+          "Stranglekelp",
+          2
+        ],
+        [
+          4625,
+          "Firebloom",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        1464,
+        3404,
+        12207,
+        5117
+      ]
+    },
+    {
+      "key": "plaguelands-8597",
+      "id": "plaguelands",
+      "zone": "Eastern Plaguelands",
+      "spot": "Central Eastern Plaguelands · 46, 49",
+      "mob": "Plaguehound",
+      "level": "55–56",
+      "guide": "Start at 47.6, 44.7 and follow the 7 numbered Plaguehound waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Plaguehound",
+          "https://www.wowhead.com/forever/npc=8597/plaguehound"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Plaguehound/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/eastern-plaguelands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/eastern-plaguelands/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 8,
+      "seconds": 47.69,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          12203,
+          "Red Wolf Meat",
+          46.04,
+          1
+        ],
+        [
+          12208,
+          "Tender Wolf Meat",
+          49.03,
+          1
+        ],
+        [
+          4583,
+          "Thick Furry Mane",
+          31.33,
+          1
+        ],
+        [
+          4584,
+          "Large Trophy Paw",
+          14.58,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          5.42,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          8170,
+          "Rugged Leather",
+          52.1,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          39.52,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          3.19,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          2.2,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13466,
+          "Plaguebloom",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        12203,
+        12208,
+        8146
+      ],
+      "skinSample": 934
+    },
+    {
+      "key": "plaguelands-8602",
+      "id": "plaguelands",
+      "zone": "Eastern Plaguelands",
+      "spot": "Northern Eastern Plaguelands · 56, 28",
+      "mob": "Monstrous Plaguebat",
+      "level": "56–58",
+      "guide": "Start at 55.4, 19.7 and follow the 7 numbered Monstrous Plaguebat waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Monstrous Plaguebat",
+          "https://www.wowhead.com/forever/npc=8602/monstrous-plaguebat"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Monstrous_Plaguebat/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/eastern-plaguelands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/eastern-plaguelands/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 11,
+      "seconds": 43.34,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          11402,
+          "Sleek Bat Pelt",
+          22.99,
+          1
+        ],
+        [
+          11395,
+          "Bat Ear",
+          25.8,
+          1
+        ],
+        [
+          11403,
+          "Large Bat Fang",
+          21.67,
+          1
+        ],
+        [
+          11404,
+          "Evil Bat Eye",
+          22.7,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          6.91,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          8170,
+          "Rugged Leather",
+          78.6,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          14.02,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          3.87,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13466,
+          "Plaguebloom",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        11402,
+        11395,
+        11403,
+        11404,
+        8146
+      ],
+      "skinSample": 1056
+    },
+    {
+      "key": "arathi-2761",
+      "id": "arathi",
+      "zone": "Arathi Highlands",
+      "spot": "Northern Arathi Highlands · 67, 30",
+      "mob": "Cresting Exile",
+      "level": "38–39",
+      "guide": "Start at 68.0, 28.0 and follow the 5 numbered Cresting Exile waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Classic loot estimates from Forever Wiki. Kill times, active spawns and respawn times are adjustable estimates. Only selected common loot is priced.",
+      "sources": [
+        [
+          "Forever drops · Cresting Exile",
+          "https://www.wowhead.com/forever/npc=2761/cresting-exile"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Cresting_Exile/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/arathi-highlands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/arathi-highlands/"
+        ]
+      ],
+      "spawns": 4,
+      "seconds": 38.51,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          4791,
+          "Enchanted Water",
+          56.14,
+          3
+        ],
+        [
+          4481,
+          "Cresting Charm",
+          49.06,
+          1
+        ],
+        [
+          7070,
+          "Elemental Water",
+          16.92,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ],
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3821,
+          "Goldthorn",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4791,
+        4481
+      ]
+    },
+    {
+      "key": "arathi-2760",
+      "id": "arathi",
+      "zone": "Arathi Highlands",
+      "spot": "Northern Arathi Highlands · 26, 31",
+      "mob": "Burning Exile",
+      "level": "38–39",
+      "guide": "Start at 26.3, 28.3 and follow the 6 numbered Burning Exile waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Burning Exile",
+          "https://www.wowhead.com/forever/npc=2760/burning-exile"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Burning_Exile/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/arathi-highlands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/arathi-highlands/"
+        ]
+      ],
+      "spawns": 5,
+      "seconds": 37.91,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          4787,
+          "Burning Pitch",
+          46.17,
+          1
+        ],
+        [
+          4479,
+          "Burning Charm",
+          46.39,
+          1
+        ],
+        [
+          3857,
+          "Coal",
+          16.98,
+          1
+        ],
+        [
+          7068,
+          "Elemental Fire",
+          14.85,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ],
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3821,
+          "Goldthorn",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4787,
+        4479,
+        3857,
+        7068
+      ]
+    },
+    {
+      "key": "burning-7033",
+      "id": "burning",
+      "zone": "Burning Steppes",
+      "spot": "Central Burning Steppes · 77, 45",
+      "mob": "Firegut Ogre",
+      "level": "50–51",
+      "guide": "Start at 74.4, 38.4 and follow the 7 numbered Firegut Ogre waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Firegut Ogre",
+          "https://www.wowhead.com/forever/npc=7033/firegut-ogre"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Firegut_Ogre/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/burning-steppes/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/burning-steppes/"
+        ]
+      ],
+      "spawns": 8,
+      "seconds": 40.05,
+      "respawn": 5,
+      "coin": 134,
+      "drops": [
+        [
+          14047,
+          "Runecloth",
+          26.16,
+          1.5
+        ],
+        [
+          8952,
+          "Roasted Quail",
+          4.75,
+          1.5
+        ],
+        [
+          13446,
+          "Major Healing Potion",
+          1.46,
+          1
+        ],
+        [
+          8766,
+          "Morning Glory Dew",
+          2.55,
+          1
+        ],
+        [
+          13443,
+          "Superior Mana Potion",
+          1.44,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ],
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        14047,
+        8952,
+        13446,
+        8766
+      ]
+    },
+    {
+      "key": "burning-7047",
+      "id": "burning",
+      "zone": "Burning Steppes",
+      "spot": "Northern Burning Steppes · 89, 33",
+      "mob": "Black Broodling",
+      "level": "51–52",
+      "guide": "Start at 88.3, 29.8 and follow the 7 numbered Black Broodling waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Black Broodling",
+          "https://www.wowhead.com/forever/npc=7047/black-broodling"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Black_Broodling/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/burning-steppes/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/burning-steppes/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 5,
+      "seconds": 43.84,
+      "respawn": 5,
+      "coin": 110,
+      "drops": [
+        [
+          4460,
+          "Ripped Wing Webbing",
+          13.5,
+          1
+        ],
+        [
+          4557,
+          "Fiery Gland",
+          7.81,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          4.41,
+          1
+        ],
+        [
+          7910,
+          "Star Ruby",
+          0.57,
+          1.5
+        ]
+      ],
+      "skinning": [
+        [
+          8170,
+          "Rugged Leather",
+          45.92,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          38.6,
+          1
+        ],
+        [
+          8165,
+          "Worn Dragonscale",
+          4.95,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          3.57,
+          1
+        ],
+        [
+          15416,
+          "Black Dragonscale",
+          3.04,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          2.9,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ],
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4460,
+        8146,
+        7910
+      ],
+      "skinSample": 5259
+    },
+    {
+      "key": "blasted-5992",
+      "id": "blasted",
+      "zone": "Blasted Lands",
+      "spot": "Northern Blasted Lands · 60, 30",
+      "mob": "Ashmane Boar",
+      "level": "48–49",
+      "guide": "Start at 58.3, 27.3 and follow the 5 numbered Ashmane Boar waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Ashmane Boar",
+          "https://www.wowhead.com/forever/npc=5992/ashmane-boar"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Ashmane_Boar/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/blasted-lands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/blasted-lands/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 4,
+      "seconds": 48.69,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          3403,
+          "Ivory Boar Tusk",
+          38.09,
+          1
+        ],
+        [
+          8392,
+          "Blasted Boar Lung",
+          51.86,
+          1
+        ],
+        [
+          2295,
+          "Large Boar Tusk",
+          27.31,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4304,
+          "Thick Leather",
+          74.7,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          21.95,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          2.42,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          4625,
+          "Firebloom",
+          2
+        ],
+        [
+          8846,
+          "Gromsblood",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        3403,
+        8392,
+        2295
+      ],
+      "skinSample": 1196
+    },
+    {
+      "key": "blasted-5984",
+      "id": "blasted",
+      "zone": "Blasted Lands",
+      "spot": "Northern Blasted Lands · 47, 22",
+      "mob": "Starving Snickerfang",
+      "level": "45–46",
+      "guide": "Start at 45.8, 17.5 and follow the 7 numbered Starving Snickerfang waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Starving Snickerfang",
+          "https://www.wowhead.com/forever/npc=5984/starving-snickerfang"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Starving_Snickerfang/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/blasted-lands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/blasted-lands/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 6,
+      "seconds": 47.33,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          12203,
+          "Red Wolf Meat",
+          41.8,
+          1
+        ],
+        [
+          12037,
+          "Mystery Meat",
+          39.84,
+          1
+        ],
+        [
+          12208,
+          "Tender Wolf Meat",
+          34.96,
+          1
+        ],
+        [
+          8391,
+          "Snickerfang Jowl",
+          35.53,
+          1
+        ],
+        [
+          4583,
+          "Thick Furry Mane",
+          26.92,
+          1
+        ],
+        [
+          4584,
+          "Large Trophy Paw",
+          11.54,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          5.16,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4304,
+          "Thick Leather",
+          71.79,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          19.05,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          4.35,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          4625,
+          "Firebloom",
+          2
+        ],
+        [
+          8846,
+          "Gromsblood",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        12203,
+        12037,
+        12208,
+        8391,
+        8146
+      ],
+      "skinSample": 2440
+    },
+    {
+      "key": "azshara-6200",
+      "id": "azshara",
+      "zone": "Azshara",
+      "spot": "Northern Azshara · 64, 22",
+      "mob": "Legashi Satyr",
+      "level": "51–52",
+      "guide": "Start at 66.0, 16.5 and follow the 6 numbered Legashi Satyr waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Legashi Satyr",
+          "https://www.wowhead.com/forever/npc=6200/legashi-satyr"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Legashi_Satyr/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/azshara/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/azshara/"
+        ]
+      ],
+      "spawns": 7,
+      "seconds": 50.68,
+      "respawn": 5,
+      "coin": 108,
+      "drops": [
+        [
+          14047,
+          "Runecloth",
+          25.96,
+          1.5
+        ],
+        [
+          14256,
+          "Felcloth",
+          4.38,
+          1
+        ],
+        [
+          8952,
+          "Roasted Quail",
+          4.61,
+          1
+        ],
+        [
+          13446,
+          "Major Healing Potion",
+          1.24,
+          1
+        ],
+        [
+          8766,
+          "Morning Glory Dew",
+          2.22,
+          1
+        ],
+        [
+          13443,
+          "Superior Mana Potion",
+          0.73,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        14047,
+        14256,
+        8952,
+        13446,
+        8766,
+        13443
+      ]
+    },
+    {
+      "key": "azshara-6148",
+      "id": "azshara",
+      "zone": "Azshara",
+      "spot": "Southern Azshara · 49, 82",
+      "mob": "Cliff Walker",
+      "level": "52–53",
+      "guide": "Start at 47.2, 77.5 and follow the 7 numbered Cliff Walker waypoints clockwise. These are elite targets. Allow for longer fights or a group. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Cliff Walker",
+          "https://www.wowhead.com/forever/npc=6148/cliff-walker"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Cliff_Walker/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/azshara/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/azshara/"
+        ]
+      ],
+      "spawns": 7,
+      "seconds": 103.91,
+      "respawn": 10,
+      "coin": 464,
+      "drops": [
+        [
+          7912,
+          "Solid Stone",
+          27.03,
+          1.5
+        ],
+        [
+          8150,
+          "Deeprock Salt",
+          17.18,
+          1
+        ],
+        [
+          4552,
+          "Smooth Stone Chip",
+          7.43,
+          1
+        ],
+        [
+          4554,
+          "Shiny Polished Stone",
+          4.51,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        7912,
+        8150,
+        4552,
+        4554
+      ]
+    },
+    {
+      "key": "feralas-5300",
+      "id": "feralas",
+      "zone": "Feralas",
+      "spot": "Central Feralas · 56, 63",
+      "mob": "Frayfeather Hippogryph",
+      "level": "43–44",
+      "guide": "Start at 54.9, 60.8 and follow the 5 numbered Frayfeather Hippogryph waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Frayfeather Hippogryph",
+          "https://www.wowhead.com/forever/npc=5300/frayfeather-hippogryph"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Frayfeather_Hippogryph/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/feralas/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/feralas/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 7,
+      "seconds": 39.8,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          4589,
+          "Long Elegant Feather",
+          26.63,
+          1
+        ],
+        [
+          5829,
+          "Razor-sharp Beak",
+          22.02,
+          1
+        ],
+        [
+          11418,
+          "Hollow Wing Bone",
+          23.47,
+          1
+        ],
+        [
+          11417,
+          "Feathery Wing",
+          11.34,
+          1
+        ],
+        [
+          4590,
+          "Curved Yellow Bill",
+          11.55,
+          1
+        ],
+        [
+          5117,
+          "Vibrant Plume",
+          11,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4304,
+          "Thick Leather",
+          47.73,
+          1
+        ],
+        [
+          4234,
+          "Heavy Leather",
+          43.33,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          4.49,
+          1
+        ],
+        [
+          4235,
+          "Heavy Hide",
+          3.15,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3821,
+          "Goldthorn",
+          2
+        ],
+        [
+          8838,
+          "Sungrass",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4589,
+        5829,
+        4590,
+        5117
+      ],
+      "skinSample": 4640
+    },
+    {
+      "key": "feralas-5296",
+      "id": "feralas",
+      "zone": "Feralas",
+      "spot": "Northern Feralas · 53, 31",
+      "mob": "Rage Scar Yeti",
+      "level": "46–47",
+      "guide": "Start at 52.4, 29.7 and follow the 5 numbered Rage Scar Yeti waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Rage Scar Yeti",
+          "https://www.wowhead.com/forever/npc=5296/rage-scar-yeti"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Rage_Scar_Yeti/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/feralas/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/feralas/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 4,
+      "seconds": 46.9,
+      "respawn": 5,
+      "coin": 105,
+      "drops": [
+        [
+          4599,
+          "Cured Ham Steak",
+          4.42,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          4.25,
+          1
+        ],
+        [
+          1645,
+          "Moonberry Juice",
+          2.36,
+          1
+        ],
+        [
+          3928,
+          "Superior Healing Potion",
+          1.71,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4304,
+          "Thick Leather",
+          71.98,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          20.31,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          2.92,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3821,
+          "Goldthorn",
+          2
+        ],
+        [
+          8838,
+          "Sungrass",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4599,
+        8146,
+        1645,
+        3928
+      ],
+      "skinSample": 3077
+    },
+    {
+      "key": "desolace-4670",
+      "id": "desolace",
+      "zone": "Desolace",
+      "spot": "Northern Desolace · 75, 18",
+      "mob": "Hatefury Rogue",
+      "level": "31–32",
+      "guide": "Start at 73.1, 11.0 and follow the 7 numbered Hatefury Rogue waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Hatefury Rogue",
+          "https://www.wowhead.com/forever/npc=4670/hatefury-rogue"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Hatefury_Rogue/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/desolace/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/desolace/"
+        ]
+      ],
+      "spawns": 12,
+      "seconds": 42.23,
+      "respawn": 5,
+      "coin": 59,
+      "drops": [
+        [
+          4306,
+          "Silk Cloth",
+          29.83,
+          1.5
+        ],
+        [
+          2592,
+          "Wool Cloth",
+          4.38,
+          2
+        ],
+        [
+          3771,
+          "Wild Hog Shank",
+          4.66,
+          1
+        ],
+        [
+          1708,
+          "Sweet Nectar",
+          2.49,
+          1
+        ],
+        [
+          1710,
+          "Greater Healing Potion",
+          1.45,
+          1
+        ],
+        [
+          4338,
+          "Mageweave Cloth",
+          1.12,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3369,
+          "Grave Moss",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4306,
+        3771
+      ]
+    },
+    {
+      "key": "desolace-4692",
+      "id": "desolace",
+      "zone": "Desolace",
+      "spot": "Central Desolace · 70, 59",
+      "mob": "Dread Swoop",
+      "level": "32–33",
+      "guide": "Start at 67.1, 53.3 and follow the 7 numbered Dread Swoop waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Dread Swoop",
+          "https://www.wowhead.com/forever/npc=4692/dread-swoop"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Dread_Swoop/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/desolace/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/desolace/"
+        ]
+      ],
+      "spawns": 18,
+      "seconds": 37.11,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          1464,
+          "Buzzard Talon",
+          49.9,
+          1
+        ],
+        [
+          12037,
+          "Mystery Meat",
+          38.82,
+          1
+        ],
+        [
+          3404,
+          "Buzzard Wing",
+          33.78,
+          1
+        ],
+        [
+          5116,
+          "Long Tail Feather",
+          12.43,
+          1
+        ],
+        [
+          11416,
+          "Delicate Ribcage",
+          12.48,
+          1
+        ],
+        [
+          11418,
+          "Hollow Wing Bone",
+          6.41,
+          1
+        ],
+        [
+          5829,
+          "Razor-sharp Beak",
+          5.77,
+          1
+        ],
+        [
+          5636,
+          "Delicate Feather",
+          4.01,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3369,
+          "Grave Moss",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        1464,
+        12037,
+        3404,
+        11416
+      ]
+    },
+    {
+      "key": "western-1884",
+      "id": "western",
+      "zone": "Western Plaguelands",
+      "spot": "Northern Western Plaguelands · 47, 33",
+      "mob": "Scarlet Lumberjack",
+      "level": "54–56",
+      "guide": "Start at 47.6, 30.8 and follow the 7 numbered Scarlet Lumberjack waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Scarlet Lumberjack",
+          "https://www.wowhead.com/forever/npc=1884/scarlet-lumberjack"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Scarlet_Lumberjack/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/western-plaguelands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/western-plaguelands/"
+        ]
+      ],
+      "spawns": 9,
+      "seconds": 38.68,
+      "respawn": 5,
+      "coin": 143,
+      "drops": [
+        [
+          14047,
+          "Runecloth",
+          22.69,
+          1.5
+        ],
+        [
+          8932,
+          "Alterac Swiss",
+          4.49,
+          1
+        ],
+        [
+          13446,
+          "Major Healing Potion",
+          2.37,
+          1
+        ],
+        [
+          8766,
+          "Morning Glory Dew",
+          4.49,
+          1
+        ],
+        [
+          13443,
+          "Superior Mana Potion",
+          1.06,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13466,
+          "Plaguebloom",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        14047,
+        8932,
+        13446,
+        8766,
+        13443
+      ]
+    },
+    {
+      "key": "western-1783",
+      "id": "western",
+      "zone": "Western Plaguelands",
+      "spot": "Central Western Plaguelands · 37, 56",
+      "mob": "Skeletal Flayer",
+      "level": "50–51",
+      "guide": "Start at 38.1, 53.8 and follow the 7 numbered Skeletal Flayer waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Skeletal Flayer",
+          "https://www.wowhead.com/forever/npc=1783/skeletal-flayer"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Skeletal_Flayer/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/western-plaguelands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/western-plaguelands/"
+        ]
+      ],
+      "spawns": 6,
+      "seconds": 37.94,
+      "respawn": 5,
+      "coin": 119,
+      "drops": [
+        [
+          14047,
+          "Runecloth",
+          25.73,
+          1.5
+        ],
+        [
+          7972,
+          "Ichor of Undeath",
+          5.52,
+          1
+        ],
+        [
+          8948,
+          "Dried King Bolete",
+          4.88,
+          1
+        ],
+        [
+          13446,
+          "Major Healing Potion",
+          1.44,
+          1
+        ],
+        [
+          8766,
+          "Morning Glory Dew",
+          2.49,
+          1
+        ],
+        [
+          13443,
+          "Superior Mana Potion",
+          0.78,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13466,
+          "Plaguebloom",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        14047,
+        7972,
+        8948,
+        13446,
+        8766,
+        13443
+      ]
+    },
+    {
+      "key": "badlands-2736",
+      "id": "badlands",
+      "zone": "Badlands",
+      "spot": "Southern Badlands · 4, 80",
+      "mob": "Greater Rock Elemental",
+      "level": "42–44",
+      "guide": "Start at 6.7, 73.8 and follow the 7 numbered Greater Rock Elemental waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Greater Rock Elemental",
+          "https://www.wowhead.com/forever/npc=2736/greater-rock-elemental"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Greater_Rock_Elemental/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/badlands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/badlands/"
+        ]
+      ],
+      "spawns": 6,
+      "seconds": 39.04,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          4784,
+          "Lifeless Stone",
+          50.79,
+          1
+        ],
+        [
+          4552,
+          "Smooth Stone Chip",
+          33.97,
+          1
+        ],
+        [
+          7912,
+          "Solid Stone",
+          27.73,
+          2.5
+        ],
+        [
+          8150,
+          "Deeprock Salt",
+          19.58,
+          1
+        ],
+        [
+          4554,
+          "Shiny Polished Stone",
+          15.25,
+          1
+        ],
+        [
+          7067,
+          "Elemental Earth",
+          4.96,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ],
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          4625,
+          "Firebloom",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4784,
+        4552,
+        7912,
+        8150,
+        4554,
+        7067
+      ]
+    },
+    {
+      "key": "badlands-2729",
+      "id": "badlands",
+      "zone": "Badlands",
+      "spot": "Southern Badlands · 34, 66",
+      "mob": "Elder Crag Coyote",
+      "level": "38–40",
+      "guide": "Start at 37.4, 57.8 and follow the 7 numbered Elder Crag Coyote waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Elder Crag Coyote",
+          "https://www.wowhead.com/forever/npc=2729/elder-crag-coyote"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Elder_Crag_Coyote/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/badlands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/badlands/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 12,
+      "seconds": 36.32,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          12203,
+          "Red Wolf Meat",
+          41.26,
+          1
+        ],
+        [
+          4582,
+          "Soft Bushy Tail",
+          23.9,
+          1
+        ],
+        [
+          4583,
+          "Thick Furry Mane",
+          14.07,
+          1
+        ],
+        [
+          5637,
+          "Large Fang",
+          6.12,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          2.43,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4234,
+          "Heavy Leather",
+          75.94,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          19.87,
+          1
+        ],
+        [
+          4235,
+          "Heavy Hide",
+          3,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ],
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          4625,
+          "Firebloom",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        12203
+      ],
+      "skinSample": 17804
+    },
+    {
+      "key": "stranglethorn-687",
+      "id": "stranglethorn",
+      "zone": "Stranglethorn Vale",
+      "spot": "Central Stranglethorn Vale · 27, 47",
+      "mob": "Jungle Stalker",
+      "level": "40–41",
+      "guide": "Start at 31.6, 40.7 and follow the 7 numbered Jungle Stalker waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Jungle Stalker",
+          "https://www.wowhead.com/forever/npc=687/jungle-stalker"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Jungle_Stalker/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/stranglethorn-vale/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/stranglethorn-vale/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 18,
+      "seconds": 39.24,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          4461,
+          "Raptor Hide",
+          45.16,
+          1
+        ],
+        [
+          12184,
+          "Raptor Flesh",
+          45.36,
+          1
+        ],
+        [
+          4586,
+          "Smooth Raptor Skin",
+          24.52,
+          1
+        ],
+        [
+          4587,
+          "Tribal Raptor Feathers",
+          10.14,
+          1
+        ],
+        [
+          5637,
+          "Large Fang",
+          5.92,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          2.41,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4234,
+          "Heavy Leather",
+          75.67,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          20.21,
+          1
+        ],
+        [
+          4235,
+          "Heavy Hide",
+          2.92,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3821,
+          "Goldthorn",
+          2
+        ],
+        [
+          3356,
+          "Kingsblood",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4461,
+        12184,
+        4586,
+        5637,
+        8146
+      ],
+      "skinSample": 21490
+    },
+    {
+      "key": "stranglethorn-1085",
+      "id": "stranglethorn",
+      "zone": "Stranglethorn Vale",
+      "spot": "Northern Stranglethorn Vale · 33, 18",
+      "mob": "Elder Stranglethorn Tiger",
+      "level": "34–35",
+      "guide": "Start at 31.9, 16.1 and follow the 6 numbered Elder Stranglethorn Tiger waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Only selected common loot is priced. The loop follows possible camps. Active spawns and timers are estimates.",
+      "sources": [
+        [
+          "Forever drops · Elder Stranglethorn Tiger",
+          "https://www.wowhead.com/forever/npc=1085/elder-stranglethorn-tiger"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Elder_Stranglethorn_Tiger/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/stranglethorn-vale/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/stranglethorn-vale/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 7,
+      "seconds": 43.08,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          12202,
+          "Tiger Meat",
+          55.15,
+          1
+        ],
+        [
+          1686,
+          "Bristly Whisker",
+          45.52,
+          1
+        ],
+        [
+          1687,
+          "Retractable Claw",
+          12.46,
+          1
+        ],
+        [
+          5637,
+          "Large Fang",
+          5.01,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          1.62,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4234,
+          "Heavy Leather",
+          51.08,
+          1
+        ],
+        [
+          2319,
+          "Medium Leather",
+          41.11,
+          1
+        ],
+        [
+          4232,
+          "Medium Hide",
+          3.87,
+          1
+        ],
+        [
+          4235,
+          "Heavy Hide",
+          2.73,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3821,
+          "Goldthorn",
+          2
+        ],
+        [
+          3356,
+          "Kingsblood",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        12202,
+        1687,
+        5637,
+        8146
+      ],
+      "skinSample": 10996
+    },
+    {
+      "key": "hyjal-244525",
+      "id": "hyjal",
+      "zone": "Mount Hyjal",
+      "spot": "Southern Mount Hyjal · 67, 67",
+      "mob": "Hyjal Bear",
+      "level": "55–56",
+      "guide": "Start at 69.6, 62.3 and follow the 5 numbered Hyjal Bear waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Bear skins include Fel Leather, Rugged Leather and hides. Any drops marked as estimates use the smaller sample of 13 looted bears.",
+      "sources": [
+        [
+          "Forever drops · Hyjal Bear",
+          "https://www.wowhead.com/forever/npc=244525/hyjal-bear"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Hyjal_Bear/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/mount-hyjal/"
+        ],
+        [
+          "Heavy Thorium",
+          "https://www.foreverwiki.net/w/Heavy_Thorium_Vein/"
+        ],
+        [
+          "Player loot samples",
+          "https://foreverdroprate.com/mobs/244525"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "spawns": 5,
+      "seconds": 72.69,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          11409,
+          "Bear Flank",
+          35.47,
+          1
+        ],
+        [
+          11408,
+          "Bear Jaw",
+          35.22,
+          1
+        ],
+        [
+          11411,
+          "Large Bear Bone",
+          13.11,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          12.65,
+          1
+        ],
+        [
+          11410,
+          "Savage Bear Claw",
+          23.08,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          8170,
+          "Rugged Leather",
+          49.47,
+          1
+        ],
+        [
+          248825,
+          "Fel Leather",
+          43.42,
+          1
+        ],
+        [
+          248824,
+          "Fel Hide",
+          2.58,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          2.31,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          248821,
+          "Demonsage",
+          2
+        ],
+        [
+          248823,
+          "Marefoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        11409,
+        11408,
+        11411,
+        8146
+      ],
+      "skinSample": 795
+    },
+    {
+      "key": "hyjal-261914",
+      "id": "hyjal",
+      "zone": "Mount Hyjal",
+      "spot": "Southern Mount Hyjal · 73, 77",
+      "mob": "Tainted Hyjal Owl",
+      "level": "55",
+      "guide": "Start at 76.8, 69.0 and follow the 7 numbered Tainted Hyjal Owl waypoints clockwise. Skip empty stops and return to the start after the last pin.",
+      "notes": "Ironfeathers and eggs use 1,498 reported owl kills. No skinning income is assumed.",
+      "sources": [
+        [
+          "Forever drops · Tainted Hyjal Owl",
+          "https://www.wowhead.com/forever/npc=261914/tainted-hyjal-owl"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Tainted_Hyjal_Owl/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/mount-hyjal/"
+        ],
+        [
+          "Heavy Thorium",
+          "https://www.foreverwiki.net/w/Heavy_Thorium_Vein/"
+        ],
+        [
+          "Player loot samples",
+          "https://foreverdroprate.com/mobs/261914"
+        ]
+      ],
+      "spawns": 18,
+      "seconds": 60.03,
+      "respawn": 5,
+      "coin": 0,
+      "drops": [
+        [
+          15420,
+          "Ironfeather",
+          66.76,
+          1
+        ],
+        [
+          12207,
+          "Giant Egg",
+          48.73,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          5.47,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          248821,
+          "Demonsage",
+          2
+        ],
+        [
+          248823,
+          "Marefoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        15420,
+        12207,
+        8146
+      ]
+    }
+  ],
+  "maps": {
+    "winterspring-7443": {
+      "loop": [
+        [
+          55.9,
+          38.34,
+          "Shardtooth Mauler · Start"
+        ],
+        [
+          57.76,
+          40.45,
+          "Shardtooth Mauler · North"
+        ],
+        [
+          59.79,
+          42.6,
+          "Shardtooth Mauler · Northeast"
+        ],
+        [
+          62.89,
+          47.75,
+          "Shardtooth Mauler · Southeast"
+        ],
+        [
+          57.59,
+          46.12,
+          "Shardtooth Mauler · South"
+        ],
+        [
+          54.3,
+          49.01,
+          "Shardtooth Mauler · Southwest"
+        ],
+        [
+          54.58,
+          45.45,
+          "Shardtooth Mauler · West"
+        ]
+      ],
+      "mobs": [
+        [
+          68.98,
+          48.28,
+          "Shardtooth Mauler"
+        ],
+        [
+          54.58,
+          45.45,
+          "Shardtooth Mauler"
+        ],
+        [
+          68.13,
+          50.22,
+          "Shardtooth Mauler"
+        ],
+        [
+          68.95,
+          53.79,
+          "Shardtooth Mauler"
+        ],
+        [
+          58.7,
+          45.85,
+          "Shardtooth Mauler"
+        ],
+        [
+          68.03,
+          28.63,
+          "Shardtooth Mauler"
+        ],
+        [
+          61.77,
+          48.12,
+          "Shardtooth Mauler"
+        ],
+        [
+          66.09,
+          51.37,
+          "Shardtooth Mauler"
+        ],
+        [
+          57.59,
+          46.12,
+          "Shardtooth Mauler"
+        ],
+        [
+          62.51,
+          44.94,
+          "Shardtooth Mauler"
+        ],
+        [
+          62.89,
+          47.75,
+          "Shardtooth Mauler"
+        ],
+        [
+          60.35,
+          45.38,
+          "Shardtooth Mauler"
+        ],
+        [
+          60.19,
+          44.72,
+          "Shardtooth Mauler"
+        ],
+        [
+          51.94,
+          32.65,
+          "Shardtooth Mauler"
+        ],
+        [
+          58.18,
+          45.97,
+          "Shardtooth Mauler"
+        ],
+        [
+          67.16,
+          52.88,
+          "Shardtooth Mauler"
+        ],
+        [
+          56.51,
+          38.43,
+          "Shardtooth Mauler"
+        ],
+        [
+          66.3,
+          48.25,
+          "Shardtooth Mauler"
+        ],
+        [
+          66.7,
+          54.36,
+          "Shardtooth Mauler"
+        ],
+        [
+          56.55,
+          38.66,
+          "Shardtooth Mauler"
+        ],
+        [
+          62.36,
+          44.77,
+          "Shardtooth Mauler"
+        ],
+        [
+          66.42,
+          48.92,
+          "Shardtooth Mauler"
+        ],
+        [
+          62.52,
+          48.06,
+          "Shardtooth Mauler"
+        ],
+        [
+          58.3,
+          41.32,
+          "Shardtooth Mauler"
+        ],
+        [
+          59.18,
+          44.82,
+          "Shardtooth Mauler"
+        ],
+        [
+          64.4,
+          31.95,
+          "Shardtooth Mauler"
+        ],
+        [
+          68.56,
+          32.86,
+          "Shardtooth Mauler"
+        ],
+        [
+          59.75,
+          41.29,
+          "Shardtooth Mauler"
+        ],
+        [
+          68.27,
+          32.52,
+          "Shardtooth Mauler"
+        ],
+        [
+          57.13,
+          38.98,
+          "Shardtooth Mauler"
+        ],
+        [
+          67.86,
+          32.73,
+          "Shardtooth Mauler"
+        ],
+        [
+          54.3,
+          49.01,
+          "Shardtooth Mauler"
+        ],
+        [
+          57.76,
+          40.45,
+          "Shardtooth Mauler"
+        ],
+        [
+          57.68,
+          40.3,
+          "Shardtooth Mauler"
+        ],
+        [
+          64.08,
+          26.46,
+          "Shardtooth Mauler"
+        ],
+        [
+          58.23,
+          43.8,
+          "Shardtooth Mauler"
+        ],
+        [
+          62.27,
+          46.37,
+          "Shardtooth Mauler"
+        ],
+        [
+          67.22,
+          31.41,
+          "Shardtooth Mauler"
+        ],
+        [
+          60.52,
+          42.09,
+          "Shardtooth Mauler"
+        ],
+        [
+          56.44,
+          45.97,
+          "Shardtooth Mauler"
+        ],
+        [
+          55.9,
+          38.34,
+          "Shardtooth Mauler"
+        ],
+        [
+          54.91,
+          48.3,
+          "Shardtooth Mauler"
+        ],
+        [
+          65.99,
+          25.99,
+          "Shardtooth Mauler"
+        ],
+        [
+          65.76,
+          30.8,
+          "Shardtooth Mauler"
+        ],
+        [
+          59.79,
+          42.6,
+          "Shardtooth Mauler"
+        ],
+        [
+          64.88,
+          27.67,
+          "Shardtooth Mauler"
+        ],
+        [
+          59.56,
+          41.78,
+          "Shardtooth Mauler"
+        ],
+        [
+          62.96,
+          31.71,
+          "Shardtooth Mauler"
+        ],
+        [
+          57.36,
+          28.51,
+          "Shardtooth Mauler"
+        ],
+        [
+          56.63,
+          30.76,
+          "Shardtooth Mauler"
+        ],
+        [
+          61.65,
+          43.93,
+          "Shardtooth Mauler"
+        ],
+        [
+          62.39,
+          33.38,
+          "Shardtooth Mauler"
+        ],
+        [
+          59.74,
+          34.33,
+          "Shardtooth Mauler"
+        ],
+        [
+          61.68,
+          31.68,
+          "Shardtooth Mauler"
+        ],
+        [
+          63.98,
+          28.72,
+          "Shardtooth Mauler"
+        ]
+      ]
+    },
+    "winterspring-7428": {
+      "loop": [
+        [
+          60.61,
+          65.09,
+          "Frostmaul Giant · Start"
+        ],
+        [
+          64.28,
+          66.24,
+          "Frostmaul Giant · Northeast"
+        ],
+        [
+          65.66,
+          69.28,
+          "Frostmaul Giant · East"
+        ],
+        [
+          63.79,
+          71.6,
+          "Frostmaul Giant · Southeast"
+        ],
+        [
+          62.56,
+          69.55,
+          "Frostmaul Giant · Southeast"
+        ],
+        [
+          59.53,
+          69.56,
+          "Frostmaul Giant · West"
+        ],
+        [
+          58.06,
+          68.7,
+          "Frostmaul Giant · West"
+        ]
+      ],
+      "mobs": [
+        [
+          65.66,
+          69.28,
+          "Frostmaul Giant"
+        ],
+        [
+          63.79,
+          71.6,
+          "Frostmaul Giant"
+        ],
+        [
+          64.28,
+          66.24,
+          "Frostmaul Giant"
+        ],
+        [
+          58.19,
+          67.35,
+          "Frostmaul Giant"
+        ],
+        [
+          58.73,
+          69.29,
+          "Frostmaul Giant"
+        ],
+        [
+          58.06,
+          68.7,
+          "Frostmaul Giant"
+        ],
+        [
+          59.53,
+          69.56,
+          "Frostmaul Giant"
+        ],
+        [
+          60.61,
+          65.09,
+          "Frostmaul Giant"
+        ],
+        [
+          62.9,
+          69.98,
+          "Frostmaul Giant"
+        ],
+        [
+          61.06,
+          67.34,
+          "Frostmaul Giant"
+        ],
+        [
+          62.56,
+          69.55,
+          "Frostmaul Giant"
+        ],
+        [
+          63.43,
+          69.35,
+          "Frostmaul Giant"
+        ],
+        [
+          64.27,
+          68.93,
+          "Frostmaul Giant"
+        ]
+      ]
+    },
+    "felwood-8957": {
+      "loop": [
+        [
+          56.12,
+          11.66,
+          "Angerclaw Grizzly · Start"
+        ],
+        [
+          57.6,
+          17.79,
+          "Angerclaw Grizzly · Northeast"
+        ],
+        [
+          60.61,
+          17.09,
+          "Angerclaw Grizzly · East"
+        ],
+        [
+          56.67,
+          26.51,
+          "Angerclaw Grizzly · South"
+        ],
+        [
+          55.65,
+          21.08,
+          "Angerclaw Grizzly · South"
+        ],
+        [
+          53.45,
+          28.06,
+          "Angerclaw Grizzly · Southwest"
+        ],
+        [
+          51.33,
+          15.42,
+          "Angerclaw Grizzly · Northwest"
+        ]
+      ],
+      "mobs": [
+        [
+          56.38,
+          23.98,
+          "Angerclaw Grizzly"
+        ],
+        [
+          61.93,
+          13.53,
+          "Angerclaw Grizzly"
+        ],
+        [
+          56.05,
+          22.16,
+          "Angerclaw Grizzly"
+        ],
+        [
+          55.65,
+          21.08,
+          "Angerclaw Grizzly"
+        ],
+        [
+          56.69,
+          24.93,
+          "Angerclaw Grizzly"
+        ],
+        [
+          53.45,
+          28.06,
+          "Angerclaw Grizzly"
+        ],
+        [
+          54.44,
+          28.14,
+          "Angerclaw Grizzly"
+        ],
+        [
+          56.67,
+          26.51,
+          "Angerclaw Grizzly"
+        ],
+        [
+          56.25,
+          20.63,
+          "Angerclaw Grizzly"
+        ],
+        [
+          55.1,
+          24.09,
+          "Angerclaw Grizzly"
+        ],
+        [
+          52.09,
+          16.09,
+          "Angerclaw Grizzly"
+        ],
+        [
+          51.33,
+          15.42,
+          "Angerclaw Grizzly"
+        ],
+        [
+          53.19,
+          16,
+          "Angerclaw Grizzly"
+        ],
+        [
+          53.94,
+          15.36,
+          "Angerclaw Grizzly"
+        ],
+        [
+          56.12,
+          11.66,
+          "Angerclaw Grizzly"
+        ],
+        [
+          55.38,
+          10.79,
+          "Angerclaw Grizzly"
+        ],
+        [
+          56.25,
+          6.64,
+          "Angerclaw Grizzly"
+        ],
+        [
+          57.6,
+          17.79,
+          "Angerclaw Grizzly"
+        ],
+        [
+          60.61,
+          17.09,
+          "Angerclaw Grizzly"
+        ],
+        [
+          63,
+          19.72,
+          "Angerclaw Grizzly"
+        ],
+        [
+          64.6,
+          19.68,
+          "Angerclaw Grizzly"
+        ],
+        [
+          62.44,
+          16.13,
+          "Angerclaw Grizzly"
+        ],
+        [
+          61.83,
+          17.08,
+          "Angerclaw Grizzly"
+        ],
+        [
+          63.61,
+          13.52,
+          "Angerclaw Grizzly"
+        ],
+        [
+          60.19,
+          14.85,
+          "Angerclaw Grizzly"
+        ],
+        [
+          50.89,
+          12.74,
+          "Angerclaw Grizzly"
+        ],
+        [
+          50.95,
+          12.23,
+          "Angerclaw Grizzly"
+        ],
+        [
+          51.65,
+          12.05,
+          "Angerclaw Grizzly"
+        ],
+        [
+          49.93,
+          13.14,
+          "Angerclaw Grizzly"
+        ],
+        [
+          50.45,
+          12.58,
+          "Angerclaw Grizzly"
+        ],
+        [
+          49.63,
+          12.16,
+          "Angerclaw Grizzly"
+        ],
+        [
+          56.15,
+          27.37,
+          "Angerclaw Grizzly"
+        ],
+        [
+          55.63,
+          23.37,
+          "Angerclaw Grizzly"
+        ],
+        [
+          53.25,
+          26.44,
+          "Angerclaw Grizzly"
+        ],
+        [
+          54.47,
+          24.82,
+          "Angerclaw Grizzly"
+        ],
+        [
+          55.98,
+          9.89,
+          "Angerclaw Grizzly"
+        ]
+      ]
+    },
+    "felwood-7107": {
+      "loop": [
+        [
+          44.04,
+          13.78,
+          "Jadefire Trickster · Start"
+        ],
+        [
+          46.22,
+          14.4,
+          "Jadefire Trickster · Northeast"
+        ],
+        [
+          42.76,
+          18.67,
+          "Jadefire Trickster · South"
+        ],
+        [
+          41.02,
+          20.41,
+          "Jadefire Trickster · Southwest"
+        ],
+        [
+          42.81,
+          16.94,
+          "Jadefire Trickster · Southwest"
+        ],
+        [
+          42.57,
+          14.72,
+          "Jadefire Trickster · Northwest"
+        ]
+      ],
+      "mobs": [
+        [
+          42.7,
+          15.91,
+          "Jadefire Trickster"
+        ],
+        [
+          42.81,
+          16.94,
+          "Jadefire Trickster"
+        ],
+        [
+          43.08,
+          15.61,
+          "Jadefire Trickster"
+        ],
+        [
+          43.2,
+          15.14,
+          "Jadefire Trickster"
+        ],
+        [
+          42.57,
+          14.72,
+          "Jadefire Trickster"
+        ],
+        [
+          43.4,
+          16.1,
+          "Jadefire Trickster"
+        ],
+        [
+          46.22,
+          14.4,
+          "Jadefire Trickster"
+        ],
+        [
+          42.52,
+          18.47,
+          "Jadefire Trickster"
+        ],
+        [
+          44.04,
+          13.78,
+          "Jadefire Trickster"
+        ],
+        [
+          44.86,
+          13.97,
+          "Jadefire Trickster"
+        ],
+        [
+          42.68,
+          17.98,
+          "Jadefire Trickster"
+        ],
+        [
+          36.67,
+          56.8,
+          "Jadefire Trickster"
+        ],
+        [
+          41.02,
+          20.41,
+          "Jadefire Trickster"
+        ],
+        [
+          40.72,
+          19.81,
+          "Jadefire Trickster"
+        ],
+        [
+          42.76,
+          18.67,
+          "Jadefire Trickster"
+        ],
+        [
+          41.35,
+          20.39,
+          "Jadefire Trickster"
+        ]
+      ]
+    },
+    "ungoro-6507": {
+      "loop": [
+        [
+          67.97,
+          45.17,
+          "Ravasaur Hunter · Start"
+        ],
+        [
+          72.61,
+          50.63,
+          "Ravasaur Hunter · East"
+        ],
+        [
+          70.53,
+          58.76,
+          "Ravasaur Hunter · Southeast"
+        ],
+        [
+          67.14,
+          57.25,
+          "Ravasaur Hunter · South"
+        ],
+        [
+          62.61,
+          59.02,
+          "Ravasaur Hunter · Southwest"
+        ],
+        [
+          63.77,
+          50.09,
+          "Ravasaur Hunter · Northwest"
+        ],
+        [
+          67.52,
+          50.53,
+          "Ravasaur Hunter · North"
+        ]
+      ],
+      "mobs": [
+        [
+          63.77,
+          50.09,
+          "Ravasaur Hunter"
+        ],
+        [
+          63.49,
+          51.99,
+          "Ravasaur Hunter"
+        ],
+        [
+          62.65,
+          54.79,
+          "Ravasaur Hunter"
+        ],
+        [
+          63.57,
+          54.93,
+          "Ravasaur Hunter"
+        ],
+        [
+          62.61,
+          59.02,
+          "Ravasaur Hunter"
+        ],
+        [
+          64.29,
+          58.65,
+          "Ravasaur Hunter"
+        ],
+        [
+          64.06,
+          47.81,
+          "Ravasaur Hunter"
+        ],
+        [
+          65.75,
+          49.1,
+          "Ravasaur Hunter"
+        ],
+        [
+          66.37,
+          51.76,
+          "Ravasaur Hunter"
+        ],
+        [
+          67.52,
+          50.53,
+          "Ravasaur Hunter"
+        ],
+        [
+          68.67,
+          54.86,
+          "Ravasaur Hunter"
+        ],
+        [
+          67.97,
+          45.17,
+          "Ravasaur Hunter"
+        ],
+        [
+          66.56,
+          48.08,
+          "Ravasaur Hunter"
+        ],
+        [
+          69.56,
+          49.71,
+          "Ravasaur Hunter"
+        ],
+        [
+          70.32,
+          52.87,
+          "Ravasaur Hunter"
+        ],
+        [
+          72.61,
+          50.63,
+          "Ravasaur Hunter"
+        ],
+        [
+          70.53,
+          58.76,
+          "Ravasaur Hunter"
+        ],
+        [
+          69.65,
+          56.09,
+          "Ravasaur Hunter"
+        ],
+        [
+          67.14,
+          57.25,
+          "Ravasaur Hunter"
+        ]
+      ]
+    },
+    "ungoro-6519": {
+      "loop": [
+        [
+          47.48,
+          15.15,
+          "Tar Lord · Start"
+        ],
+        [
+          48.4,
+          19.49,
+          "Tar Lord · North"
+        ],
+        [
+          54,
+          26.15,
+          "Tar Lord · Southeast"
+        ],
+        [
+          49.04,
+          23.4,
+          "Tar Lord · Southeast"
+        ],
+        [
+          50.08,
+          28.01,
+          "Tar Lord · Southeast"
+        ],
+        [
+          41.72,
+          21.1,
+          "Tar Lord · West"
+        ],
+        [
+          44.4,
+          17.19,
+          "Tar Lord · Northwest"
+        ]
+      ],
+      "mobs": [
+        [
+          48.11,
+          22.42,
+          "Tar Lord"
+        ],
+        [
+          49.04,
+          23.4,
+          "Tar Lord"
+        ],
+        [
+          48.4,
+          19.49,
+          "Tar Lord"
+        ],
+        [
+          54,
+          26.15,
+          "Tar Lord"
+        ],
+        [
+          53.58,
+          25.47,
+          "Tar Lord"
+        ],
+        [
+          50.08,
+          28.01,
+          "Tar Lord"
+        ],
+        [
+          49.24,
+          20.86,
+          "Tar Lord"
+        ],
+        [
+          51.69,
+          27.63,
+          "Tar Lord"
+        ],
+        [
+          50.23,
+          25.3,
+          "Tar Lord"
+        ],
+        [
+          50.8,
+          26.42,
+          "Tar Lord"
+        ],
+        [
+          41.72,
+          21.1,
+          "Tar Lord"
+        ],
+        [
+          44.4,
+          17.19,
+          "Tar Lord"
+        ],
+        [
+          47.48,
+          15.15,
+          "Tar Lord"
+        ],
+        [
+          46.32,
+          16.74,
+          "Tar Lord"
+        ],
+        [
+          45.72,
+          15.49,
+          "Tar Lord"
+        ],
+        [
+          47.23,
+          18.24,
+          "Tar Lord"
+        ]
+      ]
+    },
+    "tanaris-5419": {
+      "loop": [
+        [
+          45.6,
+          25.62,
+          "Glasshide Basilisk · Start"
+        ],
+        [
+          49.14,
+          27.49,
+          "Glasshide Basilisk · Northeast"
+        ],
+        [
+          51.14,
+          31.28,
+          "Glasshide Basilisk · East"
+        ],
+        [
+          51.95,
+          40.04,
+          "Glasshide Basilisk · Southeast"
+        ],
+        [
+          46.47,
+          34.96,
+          "Glasshide Basilisk · South"
+        ],
+        [
+          41.52,
+          40.38,
+          "Glasshide Basilisk · Southwest"
+        ],
+        [
+          42.12,
+          31.27,
+          "Glasshide Basilisk · West"
+        ]
+      ],
+      "mobs": [
+        [
+          53.03,
+          22.6,
+          "Glasshide Basilisk"
+        ],
+        [
+          47.02,
+          29.5,
+          "Glasshide Basilisk"
+        ],
+        [
+          48.42,
+          28.91,
+          "Glasshide Basilisk"
+        ],
+        [
+          40.54,
+          21.88,
+          "Glasshide Basilisk"
+        ],
+        [
+          42.78,
+          30.15,
+          "Glasshide Basilisk"
+        ],
+        [
+          37.17,
+          29.9,
+          "Glasshide Basilisk"
+        ],
+        [
+          35.38,
+          32.81,
+          "Glasshide Basilisk"
+        ],
+        [
+          54.2,
+          39.84,
+          "Glasshide Basilisk"
+        ],
+        [
+          49.62,
+          33.99,
+          "Glasshide Basilisk"
+        ],
+        [
+          52.12,
+          38.81,
+          "Glasshide Basilisk"
+        ],
+        [
+          50.24,
+          31.06,
+          "Glasshide Basilisk"
+        ],
+        [
+          52.22,
+          24.18,
+          "Glasshide Basilisk"
+        ],
+        [
+          57.77,
+          26.42,
+          "Glasshide Basilisk"
+        ],
+        [
+          36.72,
+          20.5,
+          "Glasshide Basilisk"
+        ],
+        [
+          36.72,
+          32.85,
+          "Glasshide Basilisk"
+        ],
+        [
+          42.12,
+          31.27,
+          "Glasshide Basilisk"
+        ],
+        [
+          39.76,
+          22.23,
+          "Glasshide Basilisk"
+        ],
+        [
+          51.95,
+          40.04,
+          "Glasshide Basilisk"
+        ],
+        [
+          50.09,
+          38.75,
+          "Glasshide Basilisk"
+        ],
+        [
+          51.1,
+          39.87,
+          "Glasshide Basilisk"
+        ],
+        [
+          65.24,
+          27.08,
+          "Glasshide Basilisk"
+        ],
+        [
+          44.43,
+          29.75,
+          "Glasshide Basilisk"
+        ],
+        [
+          38.73,
+          32.89,
+          "Glasshide Basilisk"
+        ],
+        [
+          40.91,
+          33.19,
+          "Glasshide Basilisk"
+        ],
+        [
+          46.27,
+          28.95,
+          "Glasshide Basilisk"
+        ],
+        [
+          41.52,
+          40.38,
+          "Glasshide Basilisk"
+        ],
+        [
+          46.47,
+          34.96,
+          "Glasshide Basilisk"
+        ],
+        [
+          43.59,
+          31.36,
+          "Glasshide Basilisk"
+        ],
+        [
+          45.45,
+          23.48,
+          "Glasshide Basilisk"
+        ],
+        [
+          48.46,
+          35.55,
+          "Glasshide Basilisk"
+        ],
+        [
+          41.45,
+          35.65,
+          "Glasshide Basilisk"
+        ],
+        [
+          45.64,
+          32.27,
+          "Glasshide Basilisk"
+        ],
+        [
+          47.69,
+          38.63,
+          "Glasshide Basilisk"
+        ],
+        [
+          44.67,
+          34.21,
+          "Glasshide Basilisk"
+        ],
+        [
+          40.71,
+          36.86,
+          "Glasshide Basilisk"
+        ],
+        [
+          49.68,
+          40.13,
+          "Glasshide Basilisk"
+        ],
+        [
+          57.91,
+          24.15,
+          "Glasshide Basilisk"
+        ],
+        [
+          34.55,
+          25.69,
+          "Glasshide Basilisk"
+        ],
+        [
+          45.74,
+          23.06,
+          "Glasshide Basilisk"
+        ],
+        [
+          34.41,
+          32.62,
+          "Glasshide Basilisk"
+        ],
+        [
+          37.67,
+          31.36,
+          "Glasshide Basilisk"
+        ],
+        [
+          42.81,
+          38.57,
+          "Glasshide Basilisk"
+        ],
+        [
+          44.49,
+          36.18,
+          "Glasshide Basilisk"
+        ],
+        [
+          46.34,
+          35.61,
+          "Glasshide Basilisk"
+        ],
+        [
+          60.69,
+          29.31,
+          "Glasshide Basilisk"
+        ],
+        [
+          51.14,
+          31.28,
+          "Glasshide Basilisk"
+        ],
+        [
+          45.6,
+          25.62,
+          "Glasshide Basilisk"
+        ],
+        [
+          41.59,
+          25.5,
+          "Glasshide Basilisk"
+        ],
+        [
+          50.5,
+          35.61,
+          "Glasshide Basilisk"
+        ],
+        [
+          44,
+          32.82,
+          "Glasshide Basilisk"
+        ],
+        [
+          48.09,
+          38.72,
+          "Glasshide Basilisk"
+        ],
+        [
+          43.69,
+          38.68,
+          "Glasshide Basilisk"
+        ],
+        [
+          49.29,
+          32.8,
+          "Glasshide Basilisk"
+        ],
+        [
+          63.61,
+          19.58,
+          "Glasshide Basilisk"
+        ],
+        [
+          35.68,
+          31.5,
+          "Glasshide Basilisk"
+        ],
+        [
+          34.35,
+          22.53,
+          "Glasshide Basilisk"
+        ],
+        [
+          43.26,
+          34.17,
+          "Glasshide Basilisk"
+        ],
+        [
+          49,
+          38.66,
+          "Glasshide Basilisk"
+        ],
+        [
+          43.34,
+          37.06,
+          "Glasshide Basilisk"
+        ],
+        [
+          54.13,
+          38.63,
+          "Glasshide Basilisk"
+        ],
+        [
+          46.21,
+          37.25,
+          "Glasshide Basilisk"
+        ],
+        [
+          40.65,
+          39.92,
+          "Glasshide Basilisk"
+        ],
+        [
+          44.44,
+          32.96,
+          "Glasshide Basilisk"
+        ],
+        [
+          49.14,
+          27.49,
+          "Glasshide Basilisk"
+        ],
+        [
+          57.02,
+          34.21,
+          "Glasshide Basilisk"
+        ],
+        [
+          56.03,
+          35.69,
+          "Glasshide Basilisk"
+        ],
+        [
+          47.03,
+          37.02,
+          "Glasshide Basilisk"
+        ],
+        [
+          53.07,
+          37.19,
+          "Glasshide Basilisk"
+        ],
+        [
+          53.12,
+          38.52,
+          "Glasshide Basilisk"
+        ],
+        [
+          46.05,
+          27.07,
+          "Glasshide Basilisk"
+        ],
+        [
+          44.36,
+          27.14,
+          "Glasshide Basilisk"
+        ],
+        [
+          37.68,
+          28.57,
+          "Glasshide Basilisk"
+        ],
+        [
+          42,
+          34.25,
+          "Glasshide Basilisk"
+        ],
+        [
+          51.2,
+          36.41,
+          "Glasshide Basilisk"
+        ],
+        [
+          40.49,
+          24.07,
+          "Glasshide Basilisk"
+        ]
+      ]
+    },
+    "tanaris-5430": {
+      "loop": [
+        [
+          40.94,
+          63.16,
+          "Searing Roc · Start"
+        ],
+        [
+          42.09,
+          63.36,
+          "Searing Roc · Northeast"
+        ],
+        [
+          36.64,
+          70.45,
+          "Searing Roc · Southwest"
+        ],
+        [
+          37.26,
+          69.14,
+          "Searing Roc · Southwest"
+        ],
+        [
+          39.64,
+          64.59,
+          "Searing Roc · North"
+        ]
+      ],
+      "mobs": [
+        [
+          36.73,
+          69.11,
+          "Searing Roc"
+        ],
+        [
+          39.64,
+          64.59,
+          "Searing Roc"
+        ],
+        [
+          31.94,
+          60.3,
+          "Searing Roc"
+        ],
+        [
+          42.09,
+          63.36,
+          "Searing Roc"
+        ],
+        [
+          40.94,
+          63.16,
+          "Searing Roc"
+        ],
+        [
+          41.57,
+          64.05,
+          "Searing Roc"
+        ],
+        [
+          32.81,
+          59.6,
+          "Searing Roc"
+        ],
+        [
+          31.95,
+          74.91,
+          "Searing Roc"
+        ],
+        [
+          39.63,
+          63.87,
+          "Searing Roc"
+        ],
+        [
+          36.67,
+          69.73,
+          "Searing Roc"
+        ],
+        [
+          31.9,
+          61.14,
+          "Searing Roc"
+        ],
+        [
+          33.32,
+          60.34,
+          "Searing Roc"
+        ],
+        [
+          29.24,
+          55.36,
+          "Searing Roc"
+        ],
+        [
+          36.64,
+          70.45,
+          "Searing Roc"
+        ],
+        [
+          41.05,
+          64.62,
+          "Searing Roc"
+        ],
+        [
+          41.14,
+          63.92,
+          "Searing Roc"
+        ],
+        [
+          37.26,
+          69.14,
+          "Searing Roc"
+        ],
+        [
+          40.04,
+          64.64,
+          "Searing Roc"
+        ]
+      ]
+    },
+    "plaguelands-8597": {
+      "loop": [
+        [
+          47.65,
+          44.74,
+          "Plaguehound · Start"
+        ],
+        [
+          48.06,
+          49.08,
+          "Plaguehound · East"
+        ],
+        [
+          50.84,
+          50.92,
+          "Plaguehound · East"
+        ],
+        [
+          46.23,
+          52.07,
+          "Plaguehound · South"
+        ],
+        [
+          41.73,
+          52.71,
+          "Plaguehound · Southwest"
+        ],
+        [
+          42.74,
+          46.68,
+          "Plaguehound · Northwest"
+        ],
+        [
+          46.12,
+          48.31,
+          "Plaguehound · North"
+        ]
+      ],
+      "mobs": [
+        [
+          57.68,
+          49.2,
+          "Plaguehound"
+        ],
+        [
+          70.5,
+          60.96,
+          "Plaguehound"
+        ],
+        [
+          50.84,
+          50.92,
+          "Plaguehound"
+        ],
+        [
+          62.34,
+          51.26,
+          "Plaguehound"
+        ],
+        [
+          47.25,
+          48.12,
+          "Plaguehound"
+        ],
+        [
+          45.43,
+          52.19,
+          "Plaguehound"
+        ],
+        [
+          42.74,
+          46.68,
+          "Plaguehound"
+        ],
+        [
+          48.06,
+          49.08,
+          "Plaguehound"
+        ],
+        [
+          46.12,
+          48.31,
+          "Plaguehound"
+        ],
+        [
+          59.53,
+          53.87,
+          "Plaguehound"
+        ],
+        [
+          55.95,
+          46.76,
+          "Plaguehound"
+        ],
+        [
+          66.58,
+          60.72,
+          "Plaguehound"
+        ],
+        [
+          66.48,
+          53.08,
+          "Plaguehound"
+        ],
+        [
+          47.06,
+          51.25,
+          "Plaguehound"
+        ],
+        [
+          65.47,
+          58.71,
+          "Plaguehound"
+        ],
+        [
+          59.72,
+          49.09,
+          "Plaguehound"
+        ],
+        [
+          46.23,
+          52.07,
+          "Plaguehound"
+        ],
+        [
+          65.89,
+          60.92,
+          "Plaguehound"
+        ],
+        [
+          70.08,
+          59.74,
+          "Plaguehound"
+        ],
+        [
+          64.28,
+          44.98,
+          "Plaguehound"
+        ],
+        [
+          67.29,
+          53.28,
+          "Plaguehound"
+        ],
+        [
+          58.17,
+          58.78,
+          "Plaguehound"
+        ],
+        [
+          47.65,
+          44.74,
+          "Plaguehound"
+        ],
+        [
+          61.35,
+          56.5,
+          "Plaguehound"
+        ],
+        [
+          49.5,
+          49.35,
+          "Plaguehound"
+        ],
+        [
+          57.06,
+          59.36,
+          "Plaguehound"
+        ],
+        [
+          68.18,
+          56.27,
+          "Plaguehound"
+        ],
+        [
+          40.07,
+          52.69,
+          "Plaguehound"
+        ],
+        [
+          58.12,
+          57.2,
+          "Plaguehound"
+        ],
+        [
+          41.73,
+          52.71,
+          "Plaguehound"
+        ],
+        [
+          67.15,
+          57.52,
+          "Plaguehound"
+        ],
+        [
+          61.76,
+          61.58,
+          "Plaguehound"
+        ],
+        [
+          47.78,
+          45.53,
+          "Plaguehound"
+        ],
+        [
+          56.28,
+          50.96,
+          "Plaguehound"
+        ]
+      ]
+    },
+    "plaguelands-8602": {
+      "loop": [
+        [
+          55.35,
+          19.69,
+          "Monstrous Plaguebat · Start"
+        ],
+        [
+          59.32,
+          26.47,
+          "Monstrous Plaguebat · East"
+        ],
+        [
+          61.27,
+          31.38,
+          "Monstrous Plaguebat · Southeast"
+        ],
+        [
+          56.95,
+          35.84,
+          "Monstrous Plaguebat · South"
+        ],
+        [
+          54.35,
+          30.61,
+          "Monstrous Plaguebat · Southwest"
+        ],
+        [
+          52.92,
+          27.01,
+          "Monstrous Plaguebat · West"
+        ],
+        [
+          52.47,
+          23.04,
+          "Monstrous Plaguebat · Northwest"
+        ]
+      ],
+      "mobs": [
+        [
+          66.58,
+          26.63,
+          "Monstrous Plaguebat"
+        ],
+        [
+          15.64,
+          28.97,
+          "Monstrous Plaguebat"
+        ],
+        [
+          48.59,
+          34.72,
+          "Monstrous Plaguebat"
+        ],
+        [
+          18.38,
+          29.65,
+          "Monstrous Plaguebat"
+        ],
+        [
+          17.85,
+          29.7,
+          "Monstrous Plaguebat"
+        ],
+        [
+          55.35,
+          19.69,
+          "Monstrous Plaguebat"
+        ],
+        [
+          44.89,
+          36.19,
+          "Monstrous Plaguebat"
+        ],
+        [
+          44.81,
+          31.04,
+          "Monstrous Plaguebat"
+        ],
+        [
+          52.47,
+          23.04,
+          "Monstrous Plaguebat"
+        ],
+        [
+          15.54,
+          17.01,
+          "Monstrous Plaguebat"
+        ],
+        [
+          16.21,
+          28.47,
+          "Monstrous Plaguebat"
+        ],
+        [
+          61.27,
+          31.38,
+          "Monstrous Plaguebat"
+        ],
+        [
+          16.56,
+          16.89,
+          "Monstrous Plaguebat"
+        ],
+        [
+          52.41,
+          24.51,
+          "Monstrous Plaguebat"
+        ],
+        [
+          37.51,
+          34.93,
+          "Monstrous Plaguebat"
+        ],
+        [
+          56.31,
+          21.58,
+          "Monstrous Plaguebat"
+        ],
+        [
+          28.5,
+          31.71,
+          "Monstrous Plaguebat"
+        ],
+        [
+          28.35,
+          33.66,
+          "Monstrous Plaguebat"
+        ],
+        [
+          41.81,
+          28.18,
+          "Monstrous Plaguebat"
+        ],
+        [
+          66.01,
+          25,
+          "Monstrous Plaguebat"
+        ],
+        [
+          39.91,
+          29.1,
+          "Monstrous Plaguebat"
+        ],
+        [
+          55.52,
+          27.07,
+          "Monstrous Plaguebat"
+        ],
+        [
+          46.01,
+          33.76,
+          "Monstrous Plaguebat"
+        ],
+        [
+          48.07,
+          14.9,
+          "Monstrous Plaguebat"
+        ],
+        [
+          42.91,
+          18.77,
+          "Monstrous Plaguebat"
+        ],
+        [
+          58.41,
+          22.87,
+          "Monstrous Plaguebat"
+        ],
+        [
+          54.35,
+          30.61,
+          "Monstrous Plaguebat"
+        ],
+        [
+          44.68,
+          34.01,
+          "Monstrous Plaguebat"
+        ],
+        [
+          27.07,
+          35.25,
+          "Monstrous Plaguebat"
+        ],
+        [
+          44.85,
+          33.86,
+          "Monstrous Plaguebat"
+        ],
+        [
+          59.32,
+          26.47,
+          "Monstrous Plaguebat"
+        ],
+        [
+          54.36,
+          22.75,
+          "Monstrous Plaguebat"
+        ],
+        [
+          52.92,
+          27.01,
+          "Monstrous Plaguebat"
+        ],
+        [
+          54.27,
+          40.14,
+          "Monstrous Plaguebat"
+        ],
+        [
+          43.93,
+          29.08,
+          "Monstrous Plaguebat"
+        ],
+        [
+          62.75,
+          35.24,
+          "Monstrous Plaguebat"
+        ],
+        [
+          52.45,
+          38.95,
+          "Monstrous Plaguebat"
+        ],
+        [
+          24.99,
+          33.9,
+          "Monstrous Plaguebat"
+        ],
+        [
+          65.87,
+          28.46,
+          "Monstrous Plaguebat"
+        ],
+        [
+          17.04,
+          14.29,
+          "Monstrous Plaguebat"
+        ],
+        [
+          44.66,
+          18.62,
+          "Monstrous Plaguebat"
+        ],
+        [
+          50.3,
+          15.04,
+          "Monstrous Plaguebat"
+        ],
+        [
+          15.3,
+          18.81,
+          "Monstrous Plaguebat"
+        ],
+        [
+          39.54,
+          32.15,
+          "Monstrous Plaguebat"
+        ],
+        [
+          26.49,
+          30.1,
+          "Monstrous Plaguebat"
+        ],
+        [
+          26.18,
+          31.67,
+          "Monstrous Plaguebat"
+        ],
+        [
+          59.23,
+          42.01,
+          "Monstrous Plaguebat"
+        ],
+        [
+          15.88,
+          21.46,
+          "Monstrous Plaguebat"
+        ],
+        [
+          16.92,
+          30.43,
+          "Monstrous Plaguebat"
+        ],
+        [
+          46.09,
+          17.17,
+          "Monstrous Plaguebat"
+        ],
+        [
+          27.75,
+          35.03,
+          "Monstrous Plaguebat"
+        ],
+        [
+          45.82,
+          17.98,
+          "Monstrous Plaguebat"
+        ],
+        [
+          48.41,
+          25.81,
+          "Monstrous Plaguebat"
+        ],
+        [
+          44.37,
+          21.13,
+          "Monstrous Plaguebat"
+        ],
+        [
+          43.08,
+          20.69,
+          "Monstrous Plaguebat"
+        ],
+        [
+          41.07,
+          21.56,
+          "Monstrous Plaguebat"
+        ],
+        [
+          56.95,
+          35.84,
+          "Monstrous Plaguebat"
+        ]
+      ]
+    },
+    "arathi-2761": {
+      "loop": [
+        [
+          67.98,
+          28.04,
+          "Cresting Exile · Start"
+        ],
+        [
+          67.07,
+          29.85,
+          "Cresting Exile · Southeast"
+        ],
+        [
+          67.94,
+          31.15,
+          "Cresting Exile · Southeast"
+        ],
+        [
+          65.36,
+          31.01,
+          "Cresting Exile · Southwest"
+        ],
+        [
+          66.2,
+          28.24,
+          "Cresting Exile · Northwest"
+        ]
+      ],
+      "mobs": [
+        [
+          67.38,
+          28.52,
+          "Cresting Exile"
+        ],
+        [
+          65.36,
+          31.01,
+          "Cresting Exile"
+        ],
+        [
+          66.2,
+          28.24,
+          "Cresting Exile"
+        ],
+        [
+          65.3,
+          28.82,
+          "Cresting Exile"
+        ],
+        [
+          67.94,
+          31.15,
+          "Cresting Exile"
+        ],
+        [
+          66.79,
+          30.83,
+          "Cresting Exile"
+        ],
+        [
+          66.01,
+          31.14,
+          "Cresting Exile"
+        ],
+        [
+          67.04,
+          31.13,
+          "Cresting Exile"
+        ],
+        [
+          67.76,
+          29.75,
+          "Cresting Exile"
+        ],
+        [
+          67.07,
+          29.85,
+          "Cresting Exile"
+        ],
+        [
+          66.76,
+          29.24,
+          "Cresting Exile"
+        ],
+        [
+          66.56,
+          29.9,
+          "Cresting Exile"
+        ],
+        [
+          65.02,
+          29.8,
+          "Cresting Exile"
+        ],
+        [
+          67.98,
+          28.04,
+          "Cresting Exile"
+        ]
+      ]
+    },
+    "arathi-2760": {
+      "loop": [
+        [
+          26.33,
+          28.34,
+          "Burning Exile · Start"
+        ],
+        [
+          27.43,
+          31.39,
+          "Burning Exile · East"
+        ],
+        [
+          26.51,
+          32.61,
+          "Burning Exile · Southeast"
+        ],
+        [
+          24.59,
+          32.75,
+          "Burning Exile · Southwest"
+        ],
+        [
+          24.37,
+          29.48,
+          "Burning Exile · Northwest"
+        ],
+        [
+          25.81,
+          30.65,
+          "Burning Exile · North"
+        ]
+      ],
+      "mobs": [
+        [
+          25.64,
+          28.53,
+          "Burning Exile"
+        ],
+        [
+          26.33,
+          28.34,
+          "Burning Exile"
+        ],
+        [
+          27.43,
+          31.39,
+          "Burning Exile"
+        ],
+        [
+          24.37,
+          29.48,
+          "Burning Exile"
+        ],
+        [
+          24.78,
+          28.52,
+          "Burning Exile"
+        ],
+        [
+          26.48,
+          30.99,
+          "Burning Exile"
+        ],
+        [
+          26.51,
+          32.61,
+          "Burning Exile"
+        ],
+        [
+          26.43,
+          29.69,
+          "Burning Exile"
+        ],
+        [
+          25.21,
+          30.51,
+          "Burning Exile"
+        ],
+        [
+          25.64,
+          29.82,
+          "Burning Exile"
+        ],
+        [
+          25.81,
+          30.65,
+          "Burning Exile"
+        ],
+        [
+          24.59,
+          32.75,
+          "Burning Exile"
+        ],
+        [
+          24.99,
+          31.87,
+          "Burning Exile"
+        ],
+        [
+          24.38,
+          30.52,
+          "Burning Exile"
+        ]
+      ]
+    },
+    "burning-7033": {
+      "loop": [
+        [
+          74.44,
+          38.44,
+          "Firegut Ogre · Start"
+        ],
+        [
+          77.13,
+          43.63,
+          "Firegut Ogre · North"
+        ],
+        [
+          81.63,
+          43.05,
+          "Firegut Ogre · East"
+        ],
+        [
+          80.1,
+          46.44,
+          "Firegut Ogre · East"
+        ],
+        [
+          77.38,
+          47.17,
+          "Firegut Ogre · South"
+        ],
+        [
+          76.05,
+          50.36,
+          "Firegut Ogre · South"
+        ],
+        [
+          75.16,
+          45.29,
+          "Firegut Ogre · West"
+        ]
+      ],
+      "mobs": [
+        [
+          80.18,
+          42.14,
+          "Firegut Ogre"
+        ],
+        [
+          82.32,
+          53.48,
+          "Firegut Ogre"
+        ],
+        [
+          74.5,
+          48.81,
+          "Firegut Ogre"
+        ],
+        [
+          79.16,
+          45.08,
+          "Firegut Ogre"
+        ],
+        [
+          77.24,
+          45.2,
+          "Firegut Ogre"
+        ],
+        [
+          79.91,
+          44.6,
+          "Firegut Ogre"
+        ],
+        [
+          76.05,
+          50.36,
+          "Firegut Ogre"
+        ],
+        [
+          75.42,
+          48.34,
+          "Firegut Ogre"
+        ],
+        [
+          77.92,
+          33.36,
+          "Firegut Ogre"
+        ],
+        [
+          78.65,
+          55.47,
+          "Firegut Ogre"
+        ],
+        [
+          74.47,
+          40.1,
+          "Firegut Ogre"
+        ],
+        [
+          78.22,
+          41.31,
+          "Firegut Ogre"
+        ],
+        [
+          87.14,
+          45.24,
+          "Firegut Ogre"
+        ],
+        [
+          81.63,
+          43.05,
+          "Firegut Ogre"
+        ],
+        [
+          76.81,
+          47.84,
+          "Firegut Ogre"
+        ],
+        [
+          75.16,
+          45.29,
+          "Firegut Ogre"
+        ],
+        [
+          77.13,
+          43.63,
+          "Firegut Ogre"
+        ],
+        [
+          87,
+          47.19,
+          "Firegut Ogre"
+        ],
+        [
+          80.1,
+          46.44,
+          "Firegut Ogre"
+        ],
+        [
+          83.83,
+          53.61,
+          "Firegut Ogre"
+        ],
+        [
+          78.3,
+          43.55,
+          "Firegut Ogre"
+        ],
+        [
+          86.75,
+          48.52,
+          "Firegut Ogre"
+        ],
+        [
+          77.38,
+          47.17,
+          "Firegut Ogre"
+        ],
+        [
+          74.44,
+          38.44,
+          "Firegut Ogre"
+        ],
+        [
+          77.74,
+          54.88,
+          "Firegut Ogre"
+        ],
+        [
+          76.06,
+          56.36,
+          "Firegut Ogre"
+        ],
+        [
+          76.33,
+          55.91,
+          "Firegut Ogre"
+        ]
+      ]
+    },
+    "burning-7047": {
+      "loop": [
+        [
+          88.32,
+          29.78,
+          "Black Broodling · Start"
+        ],
+        [
+          91.59,
+          33.36,
+          "Black Broodling · East"
+        ],
+        [
+          91.67,
+          35.54,
+          "Black Broodling · Southeast"
+        ],
+        [
+          91.86,
+          38.48,
+          "Black Broodling · Southeast"
+        ],
+        [
+          87.8,
+          33.45,
+          "Black Broodling · West"
+        ],
+        [
+          84.87,
+          31.86,
+          "Black Broodling · West"
+        ],
+        [
+          86.92,
+          30.55,
+          "Black Broodling · Northwest"
+        ]
+      ],
+      "mobs": [
+        [
+          86.92,
+          30.55,
+          "Black Broodling"
+        ],
+        [
+          84.87,
+          31.86,
+          "Black Broodling"
+        ],
+        [
+          91.86,
+          38.48,
+          "Black Broodling"
+        ],
+        [
+          81.01,
+          28.2,
+          "Black Broodling"
+        ],
+        [
+          91.67,
+          35.54,
+          "Black Broodling"
+        ],
+        [
+          81.37,
+          26.48,
+          "Black Broodling"
+        ],
+        [
+          88.32,
+          29.78,
+          "Black Broodling"
+        ],
+        [
+          87.8,
+          33.45,
+          "Black Broodling"
+        ],
+        [
+          91.59,
+          33.36,
+          "Black Broodling"
+        ],
+        [
+          89.47,
+          43.89,
+          "Black Broodling"
+        ],
+        [
+          90.53,
+          45.22,
+          "Black Broodling"
+        ],
+        [
+          90.48,
+          50.92,
+          "Black Broodling"
+        ],
+        [
+          90.57,
+          47.39,
+          "Black Broodling"
+        ],
+        [
+          84.59,
+          62.1,
+          "Black Broodling"
+        ]
+      ]
+    },
+    "blasted-5992": {
+      "loop": [
+        [
+          58.25,
+          27.28,
+          "Ashmane Boar · Start"
+        ],
+        [
+          62.86,
+          27.75,
+          "Ashmane Boar · Northeast"
+        ],
+        [
+          61.78,
+          28.99,
+          "Ashmane Boar · Northeast"
+        ],
+        [
+          59.34,
+          35.99,
+          "Ashmane Boar · South"
+        ],
+        [
+          58.22,
+          30.36,
+          "Ashmane Boar · West"
+        ]
+      ],
+      "mobs": [
+        [
+          58.22,
+          30.36,
+          "Ashmane Boar"
+        ],
+        [
+          59.34,
+          35.99,
+          "Ashmane Boar"
+        ],
+        [
+          61.78,
+          28.99,
+          "Ashmane Boar"
+        ],
+        [
+          58.25,
+          27.28,
+          "Ashmane Boar"
+        ],
+        [
+          62.86,
+          27.75,
+          "Ashmane Boar"
+        ]
+      ]
+    },
+    "blasted-5984": {
+      "loop": [
+        [
+          45.78,
+          17.5,
+          "Starving Snickerfang · Start"
+        ],
+        [
+          48.3,
+          17.84,
+          "Starving Snickerfang · Northeast"
+        ],
+        [
+          47.77,
+          19.72,
+          "Starving Snickerfang · Northeast"
+        ],
+        [
+          50.77,
+          28.09,
+          "Starving Snickerfang · Southeast"
+        ],
+        [
+          47.77,
+          23.53,
+          "Starving Snickerfang · Southeast"
+        ],
+        [
+          43.93,
+          25.55,
+          "Starving Snickerfang · Southwest"
+        ],
+        [
+          45.47,
+          21.37,
+          "Starving Snickerfang · West"
+        ]
+      ],
+      "mobs": [
+        [
+          56.04,
+          17.57,
+          "Starving Snickerfang"
+        ],
+        [
+          48.62,
+          24.52,
+          "Starving Snickerfang"
+        ],
+        [
+          45.78,
+          17.5,
+          "Starving Snickerfang"
+        ],
+        [
+          47.77,
+          23.53,
+          "Starving Snickerfang"
+        ],
+        [
+          48.3,
+          17.84,
+          "Starving Snickerfang"
+        ],
+        [
+          50.77,
+          28.09,
+          "Starving Snickerfang"
+        ],
+        [
+          47.77,
+          19.72,
+          "Starving Snickerfang"
+        ],
+        [
+          46.67,
+          20.94,
+          "Starving Snickerfang"
+        ],
+        [
+          45.47,
+          21.37,
+          "Starving Snickerfang"
+        ],
+        [
+          43.93,
+          25.55,
+          "Starving Snickerfang"
+        ]
+      ]
+    },
+    "azshara-6200": {
+      "loop": [
+        [
+          65.96,
+          16.48,
+          "Legashi Satyr · Start"
+        ],
+        [
+          67.2,
+          17.69,
+          "Legashi Satyr · Northeast"
+        ],
+        [
+          66.36,
+          19.68,
+          "Legashi Satyr · Northeast"
+        ],
+        [
+          61.87,
+          26.8,
+          "Legashi Satyr · Southwest"
+        ],
+        [
+          62.62,
+          24.35,
+          "Legashi Satyr · Southwest"
+        ],
+        [
+          60.65,
+          25.58,
+          "Legashi Satyr · Southwest"
+        ]
+      ],
+      "mobs": [
+        [
+          65.96,
+          16.48,
+          "Legashi Satyr"
+        ],
+        [
+          65.83,
+          17.55,
+          "Legashi Satyr"
+        ],
+        [
+          60.05,
+          24.34,
+          "Legashi Satyr"
+        ],
+        [
+          61.42,
+          25.2,
+          "Legashi Satyr"
+        ],
+        [
+          60.65,
+          25.58,
+          "Legashi Satyr"
+        ],
+        [
+          65.23,
+          17.35,
+          "Legashi Satyr"
+        ],
+        [
+          66.36,
+          19.68,
+          "Legashi Satyr"
+        ],
+        [
+          61.87,
+          26.8,
+          "Legashi Satyr"
+        ],
+        [
+          65.94,
+          15.61,
+          "Legashi Satyr"
+        ],
+        [
+          62.62,
+          24.35,
+          "Legashi Satyr"
+        ],
+        [
+          67.2,
+          17.69,
+          "Legashi Satyr"
+        ],
+        [
+          61.79,
+          23.59,
+          "Legashi Satyr"
+        ],
+        [
+          61.84,
+          24.51,
+          "Legashi Satyr"
+        ],
+        [
+          51.42,
+          18.25,
+          "Legashi Satyr"
+        ],
+        [
+          52.07,
+          18.66,
+          "Legashi Satyr"
+        ],
+        [
+          52.47,
+          19.02,
+          "Legashi Satyr"
+        ]
+      ]
+    },
+    "azshara-6148": {
+      "loop": [
+        [
+          47.21,
+          77.53,
+          "Cliff Walker · Start"
+        ],
+        [
+          51.53,
+          79.64,
+          "Cliff Walker · Northeast"
+        ],
+        [
+          51.24,
+          83.51,
+          "Cliff Walker · Southeast"
+        ],
+        [
+          52.66,
+          85.39,
+          "Cliff Walker · Southeast"
+        ],
+        [
+          44.84,
+          85.55,
+          "Cliff Walker · Southwest"
+        ],
+        [
+          47.53,
+          81.74,
+          "Cliff Walker · West"
+        ],
+        [
+          46.16,
+          79.91,
+          "Cliff Walker · Northwest"
+        ]
+      ],
+      "mobs": [
+        [
+          16.82,
+          53.81,
+          "Cliff Walker"
+        ],
+        [
+          28.44,
+          50.09,
+          "Cliff Walker"
+        ],
+        [
+          52.84,
+          75.44,
+          "Cliff Walker"
+        ],
+        [
+          60.12,
+          89.74,
+          "Cliff Walker"
+        ],
+        [
+          46.16,
+          79.91,
+          "Cliff Walker"
+        ],
+        [
+          46.18,
+          71.59,
+          "Cliff Walker"
+        ],
+        [
+          83.68,
+          20.5,
+          "Cliff Walker"
+        ],
+        [
+          61.73,
+          83.57,
+          "Cliff Walker"
+        ],
+        [
+          76.63,
+          22.07,
+          "Cliff Walker"
+        ],
+        [
+          83.49,
+          16.68,
+          "Cliff Walker"
+        ],
+        [
+          47.53,
+          81.74,
+          "Cliff Walker"
+        ],
+        [
+          72.35,
+          14.45,
+          "Cliff Walker"
+        ],
+        [
+          73.65,
+          11.72,
+          "Cliff Walker"
+        ],
+        [
+          82.19,
+          18.35,
+          "Cliff Walker"
+        ],
+        [
+          79.72,
+          18.59,
+          "Cliff Walker"
+        ],
+        [
+          51.24,
+          83.51,
+          "Cliff Walker"
+        ],
+        [
+          51.53,
+          79.64,
+          "Cliff Walker"
+        ],
+        [
+          68.18,
+          12.45,
+          "Cliff Walker"
+        ],
+        [
+          45.65,
+          69.06,
+          "Cliff Walker"
+        ],
+        [
+          85.02,
+          18.69,
+          "Cliff Walker"
+        ],
+        [
+          44.84,
+          85.55,
+          "Cliff Walker"
+        ],
+        [
+          59.01,
+          79.39,
+          "Cliff Walker"
+        ],
+        [
+          57.88,
+          78.01,
+          "Cliff Walker"
+        ],
+        [
+          47.21,
+          77.53,
+          "Cliff Walker"
+        ],
+        [
+          52.66,
+          85.39,
+          "Cliff Walker"
+        ],
+        [
+          74.31,
+          23.33,
+          "Cliff Walker"
+        ],
+        [
+          73.18,
+          24.06,
+          "Cliff Walker"
+        ]
+      ]
+    },
+    "feralas-5300": {
+      "loop": [
+        [
+          54.92,
+          60.82,
+          "Frayfeather Hippogryph · Start"
+        ],
+        [
+          56.41,
+          62.18,
+          "Frayfeather Hippogryph · North"
+        ],
+        [
+          57.98,
+          62.83,
+          "Frayfeather Hippogryph · East"
+        ],
+        [
+          56.91,
+          64.01,
+          "Frayfeather Hippogryph · Southeast"
+        ],
+        [
+          55.29,
+          64.79,
+          "Frayfeather Hippogryph · Southwest"
+        ]
+      ],
+      "mobs": [
+        [
+          54.92,
+          60.82,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          57.98,
+          62.83,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          57.01,
+          62.24,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          55.31,
+          61.14,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          56.41,
+          62.18,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          55.48,
+          62.22,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          55.88,
+          61.69,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          55.66,
+          62.76,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          55.03,
+          61.45,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          56.91,
+          64.01,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          56.24,
+          63.67,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          55.29,
+          64.79,
+          "Frayfeather Hippogryph"
+        ],
+        [
+          55.56,
+          63.24,
+          "Frayfeather Hippogryph"
+        ]
+      ]
+    },
+    "feralas-5296": {
+      "loop": [
+        [
+          52.38,
+          29.74,
+          "Rage Scar Yeti · Start"
+        ],
+        [
+          54.83,
+          33.05,
+          "Rage Scar Yeti · Southeast"
+        ],
+        [
+          53.28,
+          31.85,
+          "Rage Scar Yeti · Southeast"
+        ],
+        [
+          52.54,
+          31.75,
+          "Rage Scar Yeti · Southwest"
+        ],
+        [
+          51.8,
+          30.79,
+          "Rage Scar Yeti · West"
+        ]
+      ],
+      "mobs": [
+        [
+          55.01,
+          32.52,
+          "Rage Scar Yeti"
+        ],
+        [
+          54.83,
+          33.05,
+          "Rage Scar Yeti"
+        ],
+        [
+          54.39,
+          33.1,
+          "Rage Scar Yeti"
+        ],
+        [
+          52.94,
+          30.4,
+          "Rage Scar Yeti"
+        ],
+        [
+          53.28,
+          31.85,
+          "Rage Scar Yeti"
+        ],
+        [
+          52.54,
+          31.75,
+          "Rage Scar Yeti"
+        ],
+        [
+          52.38,
+          29.74,
+          "Rage Scar Yeti"
+        ],
+        [
+          51.8,
+          30.79,
+          "Rage Scar Yeti"
+        ]
+      ]
+    },
+    "desolace-4670": {
+      "loop": [
+        [
+          73.1,
+          11.04,
+          "Hatefury Rogue · Start"
+        ],
+        [
+          76.7,
+          14.89,
+          "Hatefury Rogue · Northeast"
+        ],
+        [
+          79.93,
+          18.85,
+          "Hatefury Rogue · East"
+        ],
+        [
+          75.96,
+          22.45,
+          "Hatefury Rogue · Southeast"
+        ],
+        [
+          73.6,
+          25.46,
+          "Hatefury Rogue · South"
+        ],
+        [
+          73.55,
+          19.11,
+          "Hatefury Rogue · West"
+        ],
+        [
+          70.92,
+          16.65,
+          "Hatefury Rogue · West"
+        ]
+      ],
+      "mobs": [
+        [
+          73.1,
+          11.04,
+          "Hatefury Rogue"
+        ],
+        [
+          73.53,
+          9.04,
+          "Hatefury Rogue"
+        ],
+        [
+          74.45,
+          11.16,
+          "Hatefury Rogue"
+        ],
+        [
+          76.7,
+          14.89,
+          "Hatefury Rogue"
+        ],
+        [
+          79.93,
+          18.85,
+          "Hatefury Rogue"
+        ],
+        [
+          73.6,
+          25.46,
+          "Hatefury Rogue"
+        ],
+        [
+          73.55,
+          19.11,
+          "Hatefury Rogue"
+        ],
+        [
+          74.55,
+          22.27,
+          "Hatefury Rogue"
+        ],
+        [
+          75.29,
+          23.66,
+          "Hatefury Rogue"
+        ],
+        [
+          75.96,
+          22.45,
+          "Hatefury Rogue"
+        ],
+        [
+          70.92,
+          16.65,
+          "Hatefury Rogue"
+        ],
+        [
+          72.26,
+          16.98,
+          "Hatefury Rogue"
+        ],
+        [
+          73.81,
+          16.77,
+          "Hatefury Rogue"
+        ],
+        [
+          78.19,
+          21.21,
+          "Hatefury Rogue"
+        ]
+      ]
+    },
+    "desolace-4692": {
+      "loop": [
+        [
+          67.13,
+          53.29,
+          "Dread Swoop · Start"
+        ],
+        [
+          74,
+          55.59,
+          "Dread Swoop · Northeast"
+        ],
+        [
+          73.88,
+          60.18,
+          "Dread Swoop · East"
+        ],
+        [
+          71.52,
+          65.35,
+          "Dread Swoop · Southeast"
+        ],
+        [
+          67.1,
+          62.75,
+          "Dread Swoop · Southwest"
+        ],
+        [
+          65.66,
+          58.46,
+          "Dread Swoop · West"
+        ],
+        [
+          69.15,
+          58.11,
+          "Dread Swoop · Northwest"
+        ]
+      ],
+      "mobs": [
+        [
+          69.69,
+          20.54,
+          "Dread Swoop"
+        ],
+        [
+          38.24,
+          33.52,
+          "Dread Swoop"
+        ],
+        [
+          48.99,
+          29.98,
+          "Dread Swoop"
+        ],
+        [
+          45.58,
+          38.95,
+          "Dread Swoop"
+        ],
+        [
+          74,
+          55.59,
+          "Dread Swoop"
+        ],
+        [
+          74.53,
+          57.97,
+          "Dread Swoop"
+        ],
+        [
+          59.93,
+          13.37,
+          "Dread Swoop"
+        ],
+        [
+          50.29,
+          26.41,
+          "Dread Swoop"
+        ],
+        [
+          65.48,
+          54.37,
+          "Dread Swoop"
+        ],
+        [
+          36.74,
+          73.49,
+          "Dread Swoop"
+        ],
+        [
+          70.36,
+          63.42,
+          "Dread Swoop"
+        ],
+        [
+          73.28,
+          35.88,
+          "Dread Swoop"
+        ],
+        [
+          44.28,
+          18.63,
+          "Dread Swoop"
+        ],
+        [
+          51.29,
+          23.3,
+          "Dread Swoop"
+        ],
+        [
+          46.97,
+          38.83,
+          "Dread Swoop"
+        ],
+        [
+          35.67,
+          74.52,
+          "Dread Swoop"
+        ],
+        [
+          69.41,
+          54.48,
+          "Dread Swoop"
+        ],
+        [
+          72.17,
+          55.06,
+          "Dread Swoop"
+        ],
+        [
+          44.23,
+          22.89,
+          "Dread Swoop"
+        ],
+        [
+          46.64,
+          27.81,
+          "Dread Swoop"
+        ],
+        [
+          47.01,
+          30.65,
+          "Dread Swoop"
+        ],
+        [
+          48.33,
+          66.38,
+          "Dread Swoop"
+        ],
+        [
+          59.77,
+          24.32,
+          "Dread Swoop"
+        ],
+        [
+          47.02,
+          32.98,
+          "Dread Swoop"
+        ],
+        [
+          71.82,
+          56.76,
+          "Dread Swoop"
+        ],
+        [
+          69.24,
+          54.08,
+          "Dread Swoop"
+        ],
+        [
+          50.04,
+          37.82,
+          "Dread Swoop"
+        ],
+        [
+          44.61,
+          24.97,
+          "Dread Swoop"
+        ],
+        [
+          53.7,
+          23.44,
+          "Dread Swoop"
+        ],
+        [
+          48.76,
+          39.94,
+          "Dread Swoop"
+        ],
+        [
+          44.13,
+          73.44,
+          "Dread Swoop"
+        ],
+        [
+          69.37,
+          66.15,
+          "Dread Swoop"
+        ],
+        [
+          43.39,
+          69.76,
+          "Dread Swoop"
+        ],
+        [
+          68.46,
+          60.36,
+          "Dread Swoop"
+        ],
+        [
+          67.1,
+          62.75,
+          "Dread Swoop"
+        ],
+        [
+          61.29,
+          34.6,
+          "Dread Swoop"
+        ],
+        [
+          48.19,
+          31.27,
+          "Dread Swoop"
+        ],
+        [
+          52.78,
+          21.98,
+          "Dread Swoop"
+        ],
+        [
+          44.88,
+          16.87,
+          "Dread Swoop"
+        ],
+        [
+          42.96,
+          71.08,
+          "Dread Swoop"
+        ],
+        [
+          68.13,
+          60.86,
+          "Dread Swoop"
+        ],
+        [
+          69.15,
+          58.11,
+          "Dread Swoop"
+        ],
+        [
+          48.71,
+          27.86,
+          "Dread Swoop"
+        ],
+        [
+          44.26,
+          37.81,
+          "Dread Swoop"
+        ],
+        [
+          49.61,
+          34.08,
+          "Dread Swoop"
+        ],
+        [
+          48.39,
+          27.84,
+          "Dread Swoop"
+        ],
+        [
+          69.08,
+          62.22,
+          "Dread Swoop"
+        ],
+        [
+          70.14,
+          56.42,
+          "Dread Swoop"
+        ],
+        [
+          74.02,
+          64.69,
+          "Dread Swoop"
+        ],
+        [
+          68.11,
+          59.55,
+          "Dread Swoop"
+        ],
+        [
+          80.6,
+          35.72,
+          "Dread Swoop"
+        ],
+        [
+          70.27,
+          35.75,
+          "Dread Swoop"
+        ],
+        [
+          51.42,
+          35.39,
+          "Dread Swoop"
+        ],
+        [
+          45.95,
+          34.27,
+          "Dread Swoop"
+        ],
+        [
+          47.8,
+          41.05,
+          "Dread Swoop"
+        ],
+        [
+          71.67,
+          59.36,
+          "Dread Swoop"
+        ],
+        [
+          73.88,
+          60.18,
+          "Dread Swoop"
+        ],
+        [
+          47.64,
+          29.24,
+          "Dread Swoop"
+        ],
+        [
+          38.52,
+          75.67,
+          "Dread Swoop"
+        ],
+        [
+          58.92,
+          28.95,
+          "Dread Swoop"
+        ],
+        [
+          65.38,
+          27.75,
+          "Dread Swoop"
+        ],
+        [
+          71.53,
+          27.87,
+          "Dread Swoop"
+        ],
+        [
+          76.15,
+          33.4,
+          "Dread Swoop"
+        ],
+        [
+          69.5,
+          20.37,
+          "Dread Swoop"
+        ],
+        [
+          47.25,
+          32.29,
+          "Dread Swoop"
+        ],
+        [
+          46.65,
+          14.68,
+          "Dread Swoop"
+        ],
+        [
+          55.72,
+          18.45,
+          "Dread Swoop"
+        ],
+        [
+          50.01,
+          7.76,
+          "Dread Swoop"
+        ],
+        [
+          56.73,
+          18.82,
+          "Dread Swoop"
+        ],
+        [
+          66.75,
+          60.17,
+          "Dread Swoop"
+        ],
+        [
+          68.83,
+          68.15,
+          "Dread Swoop"
+        ],
+        [
+          65.66,
+          58.46,
+          "Dread Swoop"
+        ],
+        [
+          65.64,
+          20.17,
+          "Dread Swoop"
+        ],
+        [
+          52.09,
+          24.35,
+          "Dread Swoop"
+        ],
+        [
+          50.14,
+          32.2,
+          "Dread Swoop"
+        ],
+        [
+          44.88,
+          31.28,
+          "Dread Swoop"
+        ],
+        [
+          57.41,
+          34.61,
+          "Dread Swoop"
+        ],
+        [
+          71.85,
+          58.24,
+          "Dread Swoop"
+        ],
+        [
+          71.2,
+          62.17,
+          "Dread Swoop"
+        ],
+        [
+          71.52,
+          65.35,
+          "Dread Swoop"
+        ],
+        [
+          72.85,
+          62.1,
+          "Dread Swoop"
+        ],
+        [
+          70.22,
+          41.23,
+          "Dread Swoop"
+        ],
+        [
+          61.09,
+          18.48,
+          "Dread Swoop"
+        ],
+        [
+          67.13,
+          53.29,
+          "Dread Swoop"
+        ],
+        [
+          57.37,
+          12.36,
+          "Dread Swoop"
+        ],
+        [
+          54.48,
+          66.78,
+          "Dread Swoop"
+        ],
+        [
+          74.62,
+          56.83,
+          "Dread Swoop"
+        ],
+        [
+          41.91,
+          65.4,
+          "Dread Swoop"
+        ],
+        [
+          67.11,
+          53.71,
+          "Dread Swoop"
+        ],
+        [
+          56.04,
+          64.79,
+          "Dread Swoop"
+        ],
+        [
+          64.79,
+          65.55,
+          "Dread Swoop"
+        ],
+        [
+          75.04,
+          34.44,
+          "Dread Swoop"
+        ],
+        [
+          61.95,
+          16.78,
+          "Dread Swoop"
+        ],
+        [
+          45.5,
+          31.24,
+          "Dread Swoop"
+        ],
+        [
+          43.36,
+          29.6,
+          "Dread Swoop"
+        ],
+        [
+          56.51,
+          41.12,
+          "Dread Swoop"
+        ],
+        [
+          71.02,
+          64.11,
+          "Dread Swoop"
+        ],
+        [
+          67.93,
+          71.61,
+          "Dread Swoop"
+        ]
+      ]
+    },
+    "western-1884": {
+      "loop": [
+        [
+          47.59,
+          30.84,
+          "Scarlet Lumberjack · Start"
+        ],
+        [
+          49.41,
+          31.36,
+          "Scarlet Lumberjack · Northeast"
+        ],
+        [
+          47.99,
+          32.97,
+          "Scarlet Lumberjack · East"
+        ],
+        [
+          48.52,
+          35.78,
+          "Scarlet Lumberjack · Southeast"
+        ],
+        [
+          44.22,
+          35.39,
+          "Scarlet Lumberjack · Southwest"
+        ],
+        [
+          46.27,
+          33.44,
+          "Scarlet Lumberjack · West"
+        ],
+        [
+          44.6,
+          33.4,
+          "Scarlet Lumberjack · West"
+        ]
+      ],
+      "mobs": [
+        [
+          46.53,
+          32.18,
+          "Scarlet Lumberjack"
+        ],
+        [
+          44.6,
+          33.4,
+          "Scarlet Lumberjack"
+        ],
+        [
+          47.66,
+          32.57,
+          "Scarlet Lumberjack"
+        ],
+        [
+          47.59,
+          30.84,
+          "Scarlet Lumberjack"
+        ],
+        [
+          44.11,
+          33.93,
+          "Scarlet Lumberjack"
+        ],
+        [
+          48.5,
+          32,
+          "Scarlet Lumberjack"
+        ],
+        [
+          46.27,
+          33.44,
+          "Scarlet Lumberjack"
+        ],
+        [
+          44.22,
+          35.39,
+          "Scarlet Lumberjack"
+        ],
+        [
+          45.28,
+          35.02,
+          "Scarlet Lumberjack"
+        ],
+        [
+          49.41,
+          31.36,
+          "Scarlet Lumberjack"
+        ],
+        [
+          48.27,
+          31.8,
+          "Scarlet Lumberjack"
+        ],
+        [
+          48.59,
+          33.04,
+          "Scarlet Lumberjack"
+        ],
+        [
+          45.09,
+          34.18,
+          "Scarlet Lumberjack"
+        ],
+        [
+          44.31,
+          34.25,
+          "Scarlet Lumberjack"
+        ],
+        [
+          45.03,
+          34.29,
+          "Scarlet Lumberjack"
+        ],
+        [
+          46.58,
+          33.49,
+          "Scarlet Lumberjack"
+        ],
+        [
+          44.84,
+          33.84,
+          "Scarlet Lumberjack"
+        ],
+        [
+          45.4,
+          33.21,
+          "Scarlet Lumberjack"
+        ],
+        [
+          48.23,
+          32.2,
+          "Scarlet Lumberjack"
+        ],
+        [
+          46.34,
+          35.49,
+          "Scarlet Lumberjack"
+        ],
+        [
+          49.39,
+          34.27,
+          "Scarlet Lumberjack"
+        ],
+        [
+          44.37,
+          34.36,
+          "Scarlet Lumberjack"
+        ],
+        [
+          44.83,
+          33.73,
+          "Scarlet Lumberjack"
+        ],
+        [
+          48.52,
+          35.78,
+          "Scarlet Lumberjack"
+        ],
+        [
+          47.99,
+          32.97,
+          "Scarlet Lumberjack"
+        ]
+      ]
+    },
+    "western-1783": {
+      "loop": [
+        [
+          38.12,
+          53.81,
+          "Skeletal Flayer · Start"
+        ],
+        [
+          38.82,
+          56.75,
+          "Skeletal Flayer · East"
+        ],
+        [
+          37.56,
+          56.55,
+          "Skeletal Flayer · East"
+        ],
+        [
+          37.28,
+          59.38,
+          "Skeletal Flayer · South"
+        ],
+        [
+          36.05,
+          58.49,
+          "Skeletal Flayer · Southwest"
+        ],
+        [
+          35.95,
+          55.87,
+          "Skeletal Flayer · West"
+        ],
+        [
+          36.85,
+          54.54,
+          "Skeletal Flayer · North"
+        ]
+      ],
+      "mobs": [
+        [
+          38.29,
+          56.44,
+          "Skeletal Flayer"
+        ],
+        [
+          38.12,
+          53.81,
+          "Skeletal Flayer"
+        ],
+        [
+          49.27,
+          81.3,
+          "Skeletal Flayer"
+        ],
+        [
+          49.61,
+          76.62,
+          "Skeletal Flayer"
+        ],
+        [
+          48.12,
+          82.81,
+          "Skeletal Flayer"
+        ],
+        [
+          49.4,
+          77.07,
+          "Skeletal Flayer"
+        ],
+        [
+          50.79,
+          76.1,
+          "Skeletal Flayer"
+        ],
+        [
+          54.54,
+          80.88,
+          "Skeletal Flayer"
+        ],
+        [
+          54.63,
+          79.67,
+          "Skeletal Flayer"
+        ],
+        [
+          53.93,
+          80.12,
+          "Skeletal Flayer"
+        ],
+        [
+          53.99,
+          79.94,
+          "Skeletal Flayer"
+        ],
+        [
+          38.11,
+          55.11,
+          "Skeletal Flayer"
+        ],
+        [
+          37.83,
+          55.15,
+          "Skeletal Flayer"
+        ],
+        [
+          47.37,
+          81.79,
+          "Skeletal Flayer"
+        ],
+        [
+          49.47,
+          77.79,
+          "Skeletal Flayer"
+        ],
+        [
+          54.66,
+          81.03,
+          "Skeletal Flayer"
+        ],
+        [
+          53.98,
+          80.28,
+          "Skeletal Flayer"
+        ],
+        [
+          53.95,
+          80.99,
+          "Skeletal Flayer"
+        ],
+        [
+          38.82,
+          56.75,
+          "Skeletal Flayer"
+        ],
+        [
+          37.07,
+          58.36,
+          "Skeletal Flayer"
+        ],
+        [
+          36.85,
+          54.54,
+          "Skeletal Flayer"
+        ],
+        [
+          37.61,
+          58.49,
+          "Skeletal Flayer"
+        ],
+        [
+          36.58,
+          55.66,
+          "Skeletal Flayer"
+        ],
+        [
+          48.06,
+          80.72,
+          "Skeletal Flayer"
+        ],
+        [
+          48.93,
+          81.79,
+          "Skeletal Flayer"
+        ],
+        [
+          48.15,
+          78.6,
+          "Skeletal Flayer"
+        ],
+        [
+          50.77,
+          80.55,
+          "Skeletal Flayer"
+        ],
+        [
+          50.43,
+          75.35,
+          "Skeletal Flayer"
+        ],
+        [
+          38.6,
+          57.11,
+          "Skeletal Flayer"
+        ],
+        [
+          39.05,
+          55.9,
+          "Skeletal Flayer"
+        ],
+        [
+          37.28,
+          59.38,
+          "Skeletal Flayer"
+        ],
+        [
+          36.79,
+          56.77,
+          "Skeletal Flayer"
+        ],
+        [
+          47.37,
+          84.3,
+          "Skeletal Flayer"
+        ],
+        [
+          47.3,
+          80.5,
+          "Skeletal Flayer"
+        ],
+        [
+          38.99,
+          54.47,
+          "Skeletal Flayer"
+        ],
+        [
+          36.05,
+          58.49,
+          "Skeletal Flayer"
+        ],
+        [
+          37.4,
+          55.12,
+          "Skeletal Flayer"
+        ],
+        [
+          37.56,
+          56.55,
+          "Skeletal Flayer"
+        ],
+        [
+          38.35,
+          54.13,
+          "Skeletal Flayer"
+        ],
+        [
+          38.88,
+          54.93,
+          "Skeletal Flayer"
+        ],
+        [
+          37.65,
+          58.05,
+          "Skeletal Flayer"
+        ],
+        [
+          36.64,
+          57.74,
+          "Skeletal Flayer"
+        ],
+        [
+          36.52,
+          54.8,
+          "Skeletal Flayer"
+        ],
+        [
+          35.95,
+          55.87,
+          "Skeletal Flayer"
+        ],
+        [
+          35.63,
+          57.01,
+          "Skeletal Flayer"
+        ]
+      ]
+    },
+    "badlands-2736": {
+      "loop": [
+        [
+          6.65,
+          73.85,
+          "Greater Rock Elemental · Start"
+        ],
+        [
+          6.94,
+          80.15,
+          "Greater Rock Elemental · East"
+        ],
+        [
+          4.93,
+          83.72,
+          "Greater Rock Elemental · South"
+        ],
+        [
+          1.57,
+          84.51,
+          "Greater Rock Elemental · Southwest"
+        ],
+        [
+          2.88,
+          82.18,
+          "Greater Rock Elemental · Southwest"
+        ],
+        [
+          2.77,
+          78.22,
+          "Greater Rock Elemental · Northwest"
+        ],
+        [
+          5.48,
+          76.95,
+          "Greater Rock Elemental · Northeast"
+        ]
+      ],
+      "mobs": [
+        [
+          5.48,
+          76.95,
+          "Greater Rock Elemental"
+        ],
+        [
+          6.94,
+          80.15,
+          "Greater Rock Elemental"
+        ],
+        [
+          5.67,
+          79.94,
+          "Greater Rock Elemental"
+        ],
+        [
+          2.77,
+          78.22,
+          "Greater Rock Elemental"
+        ],
+        [
+          3,
+          79.81,
+          "Greater Rock Elemental"
+        ],
+        [
+          4.13,
+          77.33,
+          "Greater Rock Elemental"
+        ],
+        [
+          1.44,
+          82.1,
+          "Greater Rock Elemental"
+        ],
+        [
+          4.11,
+          79.91,
+          "Greater Rock Elemental"
+        ],
+        [
+          1.44,
+          80.18,
+          "Greater Rock Elemental"
+        ],
+        [
+          2.88,
+          82.18,
+          "Greater Rock Elemental"
+        ],
+        [
+          1.57,
+          84.51,
+          "Greater Rock Elemental"
+        ],
+        [
+          3.74,
+          82.18,
+          "Greater Rock Elemental"
+        ],
+        [
+          5.48,
+          82.27,
+          "Greater Rock Elemental"
+        ],
+        [
+          0.93,
+          78.67,
+          "Greater Rock Elemental"
+        ],
+        [
+          4.93,
+          83.72,
+          "Greater Rock Elemental"
+        ],
+        [
+          6.65,
+          73.85,
+          "Greater Rock Elemental"
+        ],
+        [
+          6.57,
+          76.28,
+          "Greater Rock Elemental"
+        ],
+        [
+          15.97,
+          90.15,
+          "Greater Rock Elemental"
+        ],
+        [
+          16.21,
+          88.1,
+          "Greater Rock Elemental"
+        ],
+        [
+          16.16,
+          85.47,
+          "Greater Rock Elemental"
+        ],
+        [
+          17.03,
+          84.3,
+          "Greater Rock Elemental"
+        ],
+        [
+          14.65,
+          86.34,
+          "Greater Rock Elemental"
+        ],
+        [
+          13.27,
+          87.76,
+          "Greater Rock Elemental"
+        ],
+        [
+          15.02,
+          88.01,
+          "Greater Rock Elemental"
+        ],
+        [
+          13.75,
+          90.23,
+          "Greater Rock Elemental"
+        ],
+        [
+          13.37,
+          86.12,
+          "Greater Rock Elemental"
+        ],
+        [
+          13.32,
+          84.08,
+          "Greater Rock Elemental"
+        ],
+        [
+          14.74,
+          90.46,
+          "Greater Rock Elemental"
+        ]
+      ]
+    },
+    "badlands-2729": {
+      "loop": [
+        [
+          37.35,
+          57.76,
+          "Elder Crag Coyote · Start"
+        ],
+        [
+          35,
+          64.29,
+          "Elder Crag Coyote · Northeast"
+        ],
+        [
+          38.72,
+          69.85,
+          "Elder Crag Coyote · Southeast"
+        ],
+        [
+          35.74,
+          73.51,
+          "Elder Crag Coyote · South"
+        ],
+        [
+          30.99,
+          70.91,
+          "Elder Crag Coyote · Southwest"
+        ],
+        [
+          29.72,
+          64.11,
+          "Elder Crag Coyote · West"
+        ],
+        [
+          31.09,
+          60.15,
+          "Elder Crag Coyote · Northwest"
+        ]
+      ],
+      "mobs": [
+        [
+          41.58,
+          71.37,
+          "Elder Crag Coyote"
+        ],
+        [
+          32.57,
+          59.6,
+          "Elder Crag Coyote"
+        ],
+        [
+          40.06,
+          68.58,
+          "Elder Crag Coyote"
+        ],
+        [
+          37.35,
+          57.76,
+          "Elder Crag Coyote"
+        ],
+        [
+          35.89,
+          61.08,
+          "Elder Crag Coyote"
+        ],
+        [
+          38.72,
+          69.85,
+          "Elder Crag Coyote"
+        ],
+        [
+          37.86,
+          69.13,
+          "Elder Crag Coyote"
+        ],
+        [
+          31.81,
+          73.64,
+          "Elder Crag Coyote"
+        ],
+        [
+          37.58,
+          62.99,
+          "Elder Crag Coyote"
+        ],
+        [
+          37.93,
+          66.78,
+          "Elder Crag Coyote"
+        ],
+        [
+          35.74,
+          73.51,
+          "Elder Crag Coyote"
+        ],
+        [
+          39.19,
+          67.41,
+          "Elder Crag Coyote"
+        ],
+        [
+          18.78,
+          53.9,
+          "Elder Crag Coyote"
+        ],
+        [
+          34.64,
+          61.63,
+          "Elder Crag Coyote"
+        ],
+        [
+          33.44,
+          54.48,
+          "Elder Crag Coyote"
+        ],
+        [
+          29.42,
+          68.01,
+          "Elder Crag Coyote"
+        ],
+        [
+          31.09,
+          60.15,
+          "Elder Crag Coyote"
+        ],
+        [
+          28.28,
+          72.13,
+          "Elder Crag Coyote"
+        ],
+        [
+          29.72,
+          64.11,
+          "Elder Crag Coyote"
+        ],
+        [
+          11.18,
+          63.12,
+          "Elder Crag Coyote"
+        ],
+        [
+          32.5,
+          57.84,
+          "Elder Crag Coyote"
+        ],
+        [
+          34.34,
+          70.24,
+          "Elder Crag Coyote"
+        ],
+        [
+          10.37,
+          67.05,
+          "Elder Crag Coyote"
+        ],
+        [
+          35,
+          64.29,
+          "Elder Crag Coyote"
+        ],
+        [
+          26.36,
+          53.02,
+          "Elder Crag Coyote"
+        ],
+        [
+          10.5,
+          63.7,
+          "Elder Crag Coyote"
+        ],
+        [
+          33.61,
+          71.12,
+          "Elder Crag Coyote"
+        ],
+        [
+          13.51,
+          63.77,
+          "Elder Crag Coyote"
+        ],
+        [
+          12.88,
+          67.37,
+          "Elder Crag Coyote"
+        ],
+        [
+          16.86,
+          65.69,
+          "Elder Crag Coyote"
+        ],
+        [
+          27.48,
+          60.4,
+          "Elder Crag Coyote"
+        ],
+        [
+          22.78,
+          58.17,
+          "Elder Crag Coyote"
+        ],
+        [
+          20.91,
+          56.85,
+          "Elder Crag Coyote"
+        ],
+        [
+          28.25,
+          47.6,
+          "Elder Crag Coyote"
+        ],
+        [
+          24.31,
+          58.57,
+          "Elder Crag Coyote"
+        ],
+        [
+          14.12,
+          68.11,
+          "Elder Crag Coyote"
+        ],
+        [
+          12.91,
+          65.83,
+          "Elder Crag Coyote"
+        ],
+        [
+          25.49,
+          56.03,
+          "Elder Crag Coyote"
+        ],
+        [
+          30.67,
+          62.31,
+          "Elder Crag Coyote"
+        ],
+        [
+          30.66,
+          74.21,
+          "Elder Crag Coyote"
+        ],
+        [
+          30.09,
+          63.84,
+          "Elder Crag Coyote"
+        ],
+        [
+          21.41,
+          56.33,
+          "Elder Crag Coyote"
+        ],
+        [
+          30.99,
+          70.91,
+          "Elder Crag Coyote"
+        ],
+        [
+          32.4,
+          66.18,
+          "Elder Crag Coyote"
+        ],
+        [
+          27.35,
+          62.23,
+          "Elder Crag Coyote"
+        ],
+        [
+          23.32,
+          51.59,
+          "Elder Crag Coyote"
+        ]
+      ]
+    },
+    "stranglethorn-687": {
+      "loop": [
+        [
+          31.55,
+          40.7,
+          "Jungle Stalker · Start"
+        ],
+        [
+          31.21,
+          44.64,
+          "Jungle Stalker · East"
+        ],
+        [
+          27.95,
+          47.22,
+          "Jungle Stalker · Southeast"
+        ],
+        [
+          26.14,
+          51.36,
+          "Jungle Stalker · Southwest"
+        ],
+        [
+          23.15,
+          51.5,
+          "Jungle Stalker · Southwest"
+        ],
+        [
+          23.35,
+          48.24,
+          "Jungle Stalker · West"
+        ],
+        [
+          28.88,
+          42.63,
+          "Jungle Stalker · Northeast"
+        ]
+      ],
+      "mobs": [
+        [
+          23.35,
+          48.24,
+          "Jungle Stalker"
+        ],
+        [
+          28.28,
+          46.47,
+          "Jungle Stalker"
+        ],
+        [
+          27.31,
+          43.38,
+          "Jungle Stalker"
+        ],
+        [
+          32.56,
+          37.21,
+          "Jungle Stalker"
+        ],
+        [
+          34.65,
+          38.92,
+          "Jungle Stalker"
+        ],
+        [
+          34.63,
+          40.15,
+          "Jungle Stalker"
+        ],
+        [
+          32.44,
+          41.72,
+          "Jungle Stalker"
+        ],
+        [
+          32,
+          42.36,
+          "Jungle Stalker"
+        ],
+        [
+          31.21,
+          44.64,
+          "Jungle Stalker"
+        ],
+        [
+          32.11,
+          43.06,
+          "Jungle Stalker"
+        ],
+        [
+          31.35,
+          41.96,
+          "Jungle Stalker"
+        ],
+        [
+          30.64,
+          44.1,
+          "Jungle Stalker"
+        ],
+        [
+          31.88,
+          40.79,
+          "Jungle Stalker"
+        ],
+        [
+          33.43,
+          37.21,
+          "Jungle Stalker"
+        ],
+        [
+          31.55,
+          40.7,
+          "Jungle Stalker"
+        ],
+        [
+          30.45,
+          41.83,
+          "Jungle Stalker"
+        ],
+        [
+          32.95,
+          36.54,
+          "Jungle Stalker"
+        ],
+        [
+          31.48,
+          43.36,
+          "Jungle Stalker"
+        ],
+        [
+          30.14,
+          43.56,
+          "Jungle Stalker"
+        ],
+        [
+          28.91,
+          44.16,
+          "Jungle Stalker"
+        ],
+        [
+          28.88,
+          42.63,
+          "Jungle Stalker"
+        ],
+        [
+          29.95,
+          44.07,
+          "Jungle Stalker"
+        ],
+        [
+          28.83,
+          45.6,
+          "Jungle Stalker"
+        ],
+        [
+          28.33,
+          43.49,
+          "Jungle Stalker"
+        ],
+        [
+          30.92,
+          42.54,
+          "Jungle Stalker"
+        ],
+        [
+          27.45,
+          48.11,
+          "Jungle Stalker"
+        ],
+        [
+          27.95,
+          47.22,
+          "Jungle Stalker"
+        ],
+        [
+          29.33,
+          43.56,
+          "Jungle Stalker"
+        ],
+        [
+          28.22,
+          44.96,
+          "Jungle Stalker"
+        ],
+        [
+          27.3,
+          49.72,
+          "Jungle Stalker"
+        ],
+        [
+          27.8,
+          48.93,
+          "Jungle Stalker"
+        ],
+        [
+          27.6,
+          50.28,
+          "Jungle Stalker"
+        ],
+        [
+          24.9,
+          51.2,
+          "Jungle Stalker"
+        ],
+        [
+          23.68,
+          48.93,
+          "Jungle Stalker"
+        ],
+        [
+          26.14,
+          51.36,
+          "Jungle Stalker"
+        ],
+        [
+          26.92,
+          48.69,
+          "Jungle Stalker"
+        ],
+        [
+          23.43,
+          50.3,
+          "Jungle Stalker"
+        ],
+        [
+          26.05,
+          49.89,
+          "Jungle Stalker"
+        ],
+        [
+          26.63,
+          50.53,
+          "Jungle Stalker"
+        ],
+        [
+          23,
+          49.68,
+          "Jungle Stalker"
+        ],
+        [
+          24.11,
+          49.64,
+          "Jungle Stalker"
+        ],
+        [
+          23.15,
+          51.5,
+          "Jungle Stalker"
+        ],
+        [
+          32.7,
+          39.17,
+          "Jungle Stalker"
+        ]
+      ]
+    },
+    "stranglethorn-1085": {
+      "loop": [
+        [
+          31.94,
+          16.08,
+          "Elder Stranglethorn Tiger · Start"
+        ],
+        [
+          34.02,
+          17.57,
+          "Elder Stranglethorn Tiger · Northeast"
+        ],
+        [
+          36.04,
+          18.86,
+          "Elder Stranglethorn Tiger · East"
+        ],
+        [
+          32.91,
+          19.02,
+          "Elder Stranglethorn Tiger · South"
+        ],
+        [
+          31.51,
+          20.14,
+          "Elder Stranglethorn Tiger · Southwest"
+        ],
+        [
+          31.31,
+          18.21,
+          "Elder Stranglethorn Tiger · West"
+        ]
+      ],
+      "mobs": [
+        [
+          33.97,
+          19.43,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          36.04,
+          18.86,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          35.52,
+          18.47,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          35.02,
+          19.2,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          35.46,
+          19.73,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          32.43,
+          18.44,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          31.31,
+          18.21,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          33.53,
+          18.31,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          34.02,
+          17.57,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          32.09,
+          18.99,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          32.91,
+          19.02,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          31.51,
+          20.14,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          31.29,
+          16.62,
+          "Elder Stranglethorn Tiger"
+        ],
+        [
+          31.94,
+          16.08,
+          "Elder Stranglethorn Tiger"
+        ]
+      ]
+    },
+    "hyjal-244525": {
+      "loop": [
+        [
+          69.63,
+          62.32,
+          "Hyjal Bear · Start"
+        ],
+        [
+          68.3,
+          67.5,
+          "Hyjal Bear · Southeast"
+        ],
+        [
+          67.9,
+          71,
+          "Hyjal Bear · South"
+        ],
+        [
+          62.7,
+          68.5,
+          "Hyjal Bear · West"
+        ],
+        [
+          66.3,
+          63.4,
+          "Hyjal Bear · North"
+        ]
+      ],
+      "mobs": [
+        [
+          35.1,
+          53.6,
+          "Hyjal Bear"
+        ],
+        [
+          41.5,
+          51.9,
+          "Hyjal Bear"
+        ],
+        [
+          43.8,
+          32.3,
+          "Hyjal Bear"
+        ],
+        [
+          42.7,
+          37.2,
+          "Hyjal Bear"
+        ],
+        [
+          41.8,
+          46.7,
+          "Hyjal Bear"
+        ],
+        [
+          44.3,
+          29,
+          "Hyjal Bear"
+        ],
+        [
+          45.6,
+          54.7,
+          "Hyjal Bear"
+        ],
+        [
+          49.1,
+          43.2,
+          "Hyjal Bear"
+        ],
+        [
+          51.2,
+          88.6,
+          "Hyjal Bear"
+        ],
+        [
+          50.4,
+          47.6,
+          "Hyjal Bear"
+        ],
+        [
+          57.7,
+          78.7,
+          "Hyjal Bear"
+        ],
+        [
+          59,
+          86.7,
+          "Hyjal Bear"
+        ],
+        [
+          59.3,
+          72.5,
+          "Hyjal Bear"
+        ],
+        [
+          62.7,
+          68.5,
+          "Hyjal Bear"
+        ],
+        [
+          61,
+          62.6,
+          "Hyjal Bear"
+        ],
+        [
+          62.7,
+          82.3,
+          "Hyjal Bear"
+        ],
+        [
+          62.51,
+          88.32,
+          "Hyjal Bear"
+        ],
+        [
+          66.9,
+          79.8,
+          "Hyjal Bear"
+        ],
+        [
+          66.3,
+          63.4,
+          "Hyjal Bear"
+        ],
+        [
+          67.9,
+          71,
+          "Hyjal Bear"
+        ],
+        [
+          71.4,
+          80.4,
+          "Hyjal Bear"
+        ],
+        [
+          68.3,
+          67.5,
+          "Hyjal Bear"
+        ],
+        [
+          69.63,
+          62.32,
+          "Hyjal Bear"
+        ],
+        [
+          72.3,
+          34.1,
+          "Hyjal Bear"
+        ],
+        [
+          73.5,
+          47.3,
+          "Hyjal Bear"
+        ],
+        [
+          74.1,
+          74.6,
+          "Hyjal Bear"
+        ],
+        [
+          75.9,
+          76.9,
+          "Hyjal Bear"
+        ],
+        [
+          74.6,
+          41.2,
+          "Hyjal Bear"
+        ],
+        [
+          76.4,
+          30.7,
+          "Hyjal Bear"
+        ],
+        [
+          76.1,
+          44.7,
+          "Hyjal Bear"
+        ],
+        [
+          79.9,
+          35,
+          "Hyjal Bear"
+        ],
+        [
+          79.4,
+          71.1,
+          "Hyjal Bear"
+        ],
+        [
+          79.7,
+          74.7,
+          "Hyjal Bear"
+        ],
+        [
+          81.2,
+          29.9,
+          "Hyjal Bear"
+        ],
+        [
+          81.7,
+          68,
+          "Hyjal Bear"
+        ],
+        [
+          81.9,
+          40.2,
+          "Hyjal Bear"
+        ],
+        [
+          84.7,
+          72.5,
+          "Hyjal Bear"
+        ],
+        [
+          84.5,
+          37,
+          "Hyjal Bear"
+        ],
+        [
+          84.69,
+          33.3,
+          "Hyjal Bear"
+        ]
+      ]
+    },
+    "hyjal-261914": {
+      "loop": [
+        [
+          76.76,
+          69,
+          "Tainted Hyjal Owl · Start"
+        ],
+        [
+          78.13,
+          75,
+          "Tainted Hyjal Owl · East"
+        ],
+        [
+          74.17,
+          77.35,
+          "Tainted Hyjal Owl · Southeast"
+        ],
+        [
+          73.55,
+          82.62,
+          "Tainted Hyjal Owl · South"
+        ],
+        [
+          69.7,
+          83.52,
+          "Tainted Hyjal Owl · Southwest"
+        ],
+        [
+          71.29,
+          79.02,
+          "Tainted Hyjal Owl · Southwest"
+        ],
+        [
+          70.46,
+          70.16,
+          "Tainted Hyjal Owl · Northwest"
+        ]
+      ],
+      "mobs": [
+        [
+          57.31,
+          75.3,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          58.74,
+          75.22,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          58.78,
+          75.85,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          58.9,
+          76.48,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          60.41,
+          79.61,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          64.19,
+          79.82,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          64.36,
+          80.5,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          64.82,
+          80.88,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          65.02,
+          80.12,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          66.26,
+          71.49,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          66.87,
+          71.01,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          67.19,
+          85.04,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          67.35,
+          84.47,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          68.02,
+          71.36,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          68.26,
+          81.72,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          68.93,
+          80.91,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          68.98,
+          79.79,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          69.17,
+          82.52,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          69.22,
+          82.01,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          69.7,
+          83.52,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          69.88,
+          81.54,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          70.21,
+          82.32,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          70.46,
+          70.16,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          70.57,
+          81.25,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          70.67,
+          82.7,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          70.76,
+          80.71,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          70.81,
+          82.03,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          71.06,
+          72.49,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          71.29,
+          79.02,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          71.61,
+          83.38,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          71.64,
+          79.67,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          71.8,
+          74.42,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          71.93,
+          81.57,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.04,
+          73.22,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.05,
+          80.6,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.15,
+          81.01,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.19,
+          74.06,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.23,
+          74.84,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.47,
+          82.41,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.54,
+          79.22,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.55,
+          78.5,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.69,
+          76.1,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.69,
+          80.36,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.86,
+          75.33,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.92,
+          76.6,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          72.99,
+          77.56,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.07,
+          80.68,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.16,
+          73.02,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.16,
+          78.55,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.27,
+          81.64,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.3,
+          76.16,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.3,
+          79.79,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.32,
+          76.85,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.49,
+          73.81,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.53,
+          74.73,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.53,
+          75.35,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          73.55,
+          82.62,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          74.05,
+          78.81,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          74.17,
+          77.35,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          74.32,
+          79.28,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          74.37,
+          77.88,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          74.39,
+          76.44,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          74.6,
+          78.54,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          74.84,
+          79.99,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          74.96,
+          76.26,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          75.19,
+          77.03,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          75.38,
+          75.78,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          76.08,
+          76.51,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          76.17,
+          74.75,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          76.23,
+          75.43,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          76.51,
+          78.05,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          76.75,
+          77.32,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          76.76,
+          69,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          76.81,
+          69.66,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          76.82,
+          73.77,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          76.88,
+          75.5,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          77.2,
+          76.38,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          77.21,
+          77.06,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          77.24,
+          74.15,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          77.32,
+          73.57,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          77.42,
+          72.3,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          77.46,
+          71.75,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          77.69,
+          75.67,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          77.97,
+          69.38,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.01,
+          72.72,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.04,
+          74.02,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.05,
+          76.93,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.06,
+          76.44,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.13,
+          75,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.26,
+          73.43,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.44,
+          68.54,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.46,
+          69.78,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.61,
+          71.85,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.75,
+          70.18,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          78.85,
+          72.59,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          79.01,
+          68.63,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          79.17,
+          72.24,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          79.23,
+          69.53,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          79.74,
+          72.91,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          79.82,
+          71.4,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          79.89,
+          71.87,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          80.36,
+          70.39,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          80.65,
+          71.28,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          80.66,
+          68.43,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          81.29,
+          71.54,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          81.58,
+          67.34,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          81.65,
+          70.55,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          82.05,
+          66.9,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          82.05,
+          68.02,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          82.14,
+          69.5,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          82.23,
+          71.72,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          82.26,
+          70,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          82.31,
+          68.57,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          82.59,
+          72.41,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          82.84,
+          72.75,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          82.87,
+          71.97,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          84.16,
+          73.72,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          84.66,
+          72.91,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          84.9,
+          74.13,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          85.15,
+          69.69,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          85.28,
+          72.79,
+          "Tainted Hyjal Owl"
+        ],
+        [
+          85.38,
+          71.35,
+          "Tainted Hyjal Owl"
+        ]
+      ]
+    },
+    "hyjal-249490": {
+      "loop": [
+        [
+          72.6,
+          31.6,
+          "Northwest ridge"
+        ],
+        [
+          77,
+          28.7,
+          "Northern turn"
+        ],
+        [
+          79.2,
+          32.6,
+          "East slope"
+        ],
+        [
+          79.2,
+          37.9,
+          "Lower ridge"
+        ],
+        [
+          72.1,
+          39.3,
+          "Western group"
+        ],
+        [
+          74,
+          35.9,
+          "Return trail"
+        ]
+      ],
+      "mobs": [
+        [
+          18.9,
+          60.4,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          19.3,
+          65.2,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          20.7,
+          70.6,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          22.9,
+          75.1,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          25.1,
+          57.3,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          27.6,
+          43.5,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          26.3,
+          77.4,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          26.8,
+          62.6,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          26.46,
+          59.97,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          27.6,
+          51.9,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          30.7,
+          48.4,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          36.2,
+          53.4,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          41.4,
+          52.1,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          39.9,
+          41.7,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          40.36,
+          36.19,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          42,
+          47.3,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          52.9,
+          46.2,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          57.5,
+          42.5,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          58.6,
+          47.1,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          57.06,
+          36.08,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          59.8,
+          28.2,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          57.24,
+          44.26,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          58.3,
+          25.9,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          59.9,
+          31.85,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          62.27,
+          25.77,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          64.5,
+          42,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          72.1,
+          39.3,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          70.3,
+          25.1,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          70.8,
+          47.4,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          70.4,
+          50.8,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          70.8,
+          21.5,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          72.6,
+          31.6,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          74,
+          35.9,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          77,
+          28.7,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          75.1,
+          44.3,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          79.2,
+          37.9,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          79.2,
+          32.6,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          80.4,
+          43.5,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          81.2,
+          27.5,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          83.1,
+          38.3,
+          "Wildbreath Chimaerok"
+        ],
+        [
+          84.4,
+          29.7,
+          "Wildbreath Chimaerok"
+        ]
+      ]
+    },
+    "hyjal-cradle": {
+      "loop": [
+        [
+          35.16,
+          41.81,
+          "Stag bank"
+        ],
+        [
+          36.89,
+          43.27,
+          "Northeast shore"
+        ],
+        [
+          37.75,
+          46.35,
+          "Eastern turtles"
+        ],
+        [
+          35.41,
+          47.97,
+          "South bank"
+        ],
+        [
+          31.87,
+          46,
+          "Western shore"
+        ],
+        [
+          32.22,
+          41.75,
+          "North bank"
+        ]
+      ],
+      "mobs": [
+        [
+          35.16,
+          41.81,
+          "Predatory Hyjal Stag"
+        ],
+        [
+          34,
+          44.6,
+          "Predatory Hyjal Stag"
+        ],
+        [
+          28.43,
+          43.57,
+          "Child of Tortolla"
+        ],
+        [
+          28.87,
+          43.36,
+          "Child of Tortolla"
+        ],
+        [
+          29.15,
+          46.22,
+          "Child of Tortolla"
+        ],
+        [
+          29.21,
+          44.53,
+          "Child of Tortolla"
+        ],
+        [
+          29.57,
+          43.27,
+          "Child of Tortolla"
+        ],
+        [
+          29.85,
+          43.9,
+          "Child of Tortolla"
+        ],
+        [
+          30.01,
+          42.91,
+          "Child of Tortolla"
+        ],
+        [
+          30.31,
+          46.93,
+          "Child of Tortolla"
+        ],
+        [
+          30.66,
+          42.46,
+          "Child of Tortolla"
+        ],
+        [
+          30.9,
+          47.53,
+          "Child of Tortolla"
+        ],
+        [
+          31.22,
+          42.91,
+          "Child of Tortolla"
+        ],
+        [
+          31.23,
+          48.05,
+          "Child of Tortolla"
+        ],
+        [
+          31.3,
+          42.16,
+          "Child of Tortolla"
+        ],
+        [
+          31.41,
+          44.31,
+          "Child of Tortolla"
+        ],
+        [
+          31.83,
+          48.71,
+          "Child of Tortolla"
+        ],
+        [
+          31.87,
+          46,
+          "Child of Tortolla"
+        ],
+        [
+          32,
+          49.15,
+          "Child of Tortolla"
+        ],
+        [
+          32.13,
+          42.72,
+          "Child of Tortolla"
+        ],
+        [
+          32.14,
+          43.24,
+          "Child of Tortolla"
+        ],
+        [
+          32.15,
+          43.88,
+          "Child of Tortolla"
+        ],
+        [
+          32.22,
+          41.75,
+          "Child of Tortolla"
+        ],
+        [
+          32.32,
+          44.5,
+          "Child of Tortolla"
+        ],
+        [
+          32.5,
+          50.56,
+          "Child of Tortolla"
+        ],
+        [
+          32.6,
+          45.17,
+          "Child of Tortolla"
+        ],
+        [
+          32.84,
+          46.15,
+          "Child of Tortolla"
+        ],
+        [
+          32.86,
+          42.61,
+          "Child of Tortolla"
+        ],
+        [
+          32.89,
+          44.11,
+          "Child of Tortolla"
+        ],
+        [
+          33.03,
+          47.57,
+          "Child of Tortolla"
+        ],
+        [
+          33.05,
+          46.76,
+          "Child of Tortolla"
+        ],
+        [
+          33.07,
+          43.37,
+          "Child of Tortolla"
+        ],
+        [
+          33.19,
+          45.54,
+          "Child of Tortolla"
+        ],
+        [
+          33.2,
+          41.99,
+          "Child of Tortolla"
+        ],
+        [
+          33.26,
+          41.31,
+          "Child of Tortolla"
+        ],
+        [
+          33.35,
+          44.63,
+          "Child of Tortolla"
+        ],
+        [
+          33.56,
+          43.4,
+          "Child of Tortolla"
+        ],
+        [
+          33.64,
+          42.91,
+          "Child of Tortolla"
+        ],
+        [
+          33.65,
+          44.12,
+          "Child of Tortolla"
+        ],
+        [
+          33.83,
+          46.2,
+          "Child of Tortolla"
+        ],
+        [
+          33.95,
+          44.9,
+          "Child of Tortolla"
+        ],
+        [
+          34.02,
+          47.11,
+          "Child of Tortolla"
+        ],
+        [
+          34.1,
+          41.79,
+          "Child of Tortolla"
+        ],
+        [
+          34.14,
+          42.6,
+          "Child of Tortolla"
+        ],
+        [
+          34.16,
+          45.62,
+          "Child of Tortolla"
+        ],
+        [
+          34.32,
+          47.53,
+          "Child of Tortolla"
+        ],
+        [
+          34.48,
+          44.38,
+          "Child of Tortolla"
+        ],
+        [
+          34.51,
+          43.07,
+          "Child of Tortolla"
+        ],
+        [
+          34.69,
+          41.56,
+          "Child of Tortolla"
+        ],
+        [
+          34.8,
+          42.54,
+          "Child of Tortolla"
+        ],
+        [
+          34.82,
+          43.58,
+          "Child of Tortolla"
+        ],
+        [
+          34.83,
+          46.81,
+          "Child of Tortolla"
+        ],
+        [
+          35.28,
+          43.22,
+          "Child of Tortolla"
+        ],
+        [
+          35.3,
+          48.73,
+          "Child of Tortolla"
+        ],
+        [
+          35.41,
+          47.97,
+          "Child of Tortolla"
+        ],
+        [
+          35.49,
+          45.27,
+          "Child of Tortolla"
+        ],
+        [
+          35.51,
+          47.3,
+          "Child of Tortolla"
+        ],
+        [
+          35.63,
+          42.66,
+          "Child of Tortolla"
+        ],
+        [
+          35.65,
+          44.64,
+          "Child of Tortolla"
+        ],
+        [
+          35.86,
+          45.69,
+          "Child of Tortolla"
+        ],
+        [
+          35.88,
+          49.2,
+          "Child of Tortolla"
+        ],
+        [
+          35.91,
+          46.16,
+          "Child of Tortolla"
+        ],
+        [
+          35.99,
+          41.81,
+          "Child of Tortolla"
+        ],
+        [
+          35.99,
+          48.71,
+          "Child of Tortolla"
+        ],
+        [
+          36,
+          43.4,
+          "Child of Tortolla"
+        ],
+        [
+          36.08,
+          45.22,
+          "Child of Tortolla"
+        ],
+        [
+          36.21,
+          48.02,
+          "Child of Tortolla"
+        ],
+        [
+          36.22,
+          40.92,
+          "Child of Tortolla"
+        ],
+        [
+          36.4,
+          47.35,
+          "Child of Tortolla"
+        ],
+        [
+          36.43,
+          46.44,
+          "Child of Tortolla"
+        ],
+        [
+          36.69,
+          42.08,
+          "Child of Tortolla"
+        ],
+        [
+          36.73,
+          41.46,
+          "Child of Tortolla"
+        ],
+        [
+          36.78,
+          42.71,
+          "Child of Tortolla"
+        ],
+        [
+          36.81,
+          45.36,
+          "Child of Tortolla"
+        ],
+        [
+          36.88,
+          48.55,
+          "Child of Tortolla"
+        ],
+        [
+          36.89,
+          43.27,
+          "Child of Tortolla"
+        ],
+        [
+          37.01,
+          47.98,
+          "Child of Tortolla"
+        ],
+        [
+          37.02,
+          51.79,
+          "Child of Tortolla"
+        ],
+        [
+          37.06,
+          43.84,
+          "Child of Tortolla"
+        ],
+        [
+          37.09,
+          47.31,
+          "Child of Tortolla"
+        ],
+        [
+          37.13,
+          40.93,
+          "Child of Tortolla"
+        ],
+        [
+          37.14,
+          45.97,
+          "Child of Tortolla"
+        ],
+        [
+          37.31,
+          44.29,
+          "Child of Tortolla"
+        ],
+        [
+          37.38,
+          44.86,
+          "Child of Tortolla"
+        ],
+        [
+          37.52,
+          45.32,
+          "Child of Tortolla"
+        ],
+        [
+          37.73,
+          47.56,
+          "Child of Tortolla"
+        ],
+        [
+          37.75,
+          46.35,
+          "Child of Tortolla"
+        ],
+        [
+          37.82,
+          52.03,
+          "Child of Tortolla"
+        ],
+        [
+          37.91,
+          47.98,
+          "Child of Tortolla"
+        ],
+        [
+          38.29,
+          46.72,
+          "Child of Tortolla"
+        ],
+        [
+          38.4,
+          47.68,
+          "Child of Tortolla"
+        ],
+        [
+          38.7,
+          47.02,
+          "Child of Tortolla"
+        ],
+        [
+          39.39,
+          46.96,
+          "Child of Tortolla"
+        ],
+        [
+          39.92,
+          46.47,
+          "Child of Tortolla"
+        ]
+      ]
+    }
+  }
+}

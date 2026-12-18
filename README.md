@@ -1,0 +1,71 @@
+# Goldtrail · WoW Forever
+
+A farming simulator with 47 routes across 15 zones. GitHub Pages serves the app and maps. A Cloudflare Worker fetches auction prices, keeps Blizzard OAuth credentials server-side, and returns prices and sale estimates. The existing ChatGPT Site is independent of this repository.
+
+## First deployment
+
+Use an empty GitHub repository, for example `goldtrail`. The GitHub Pages site and Worker endpoints will normally be public. Review the [GitHub Pages visibility guidance](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) before publishing. The app stores saved routes and settings in each visitor's browser. There is no account sign-in or migration of the current site's saved settings.
+
+1. In [Cloudflare Workers & Pages](https://dash.cloudflare.com/), set up a [workers.dev subdomain](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/) for the account. Copy its account ID. Create a [Workers deployment API token](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/) using the **Edit Cloudflare Workers** template scoped to that account.
+2. In GitHub, [create the repository](https://github.com/new) without a README, license, or .gitignore. Choose **Settings → Secrets and variables → Actions → New repository secret** and add the values below. Use the Secrets tab. Keep these out of source files and repository variables.
+3. Under **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source. If GitHub requires a first commit, push first, then select the source and rerun the workflow. Use HTTPS.
+4. From the repository root run the push commands below. The workflow deploys the API, checks its release and browser origin, inserts its public URL in the Pages build, then publishes only `dist/`. The API name is `goldtrail-api-<GitHub repository ID>`. No URL needs to be pasted into the source.
+5. Open **Actions → Goldtrail checks and deployment**. The package summary links to the health endpoint. The publish job links to the live app, usually `https://OWNER.github.io/goldtrail/`. Open the auction house selector and check its data source and timestamp.
+
+| GitHub Actions repository secret | Value |
+| --- | --- |
+| `CLOUDFLARE_ACCOUNT_ID` | Required. Cloudflare account ID |
+| `CLOUDFLARE_API_TOKEN` | Required. Account-scoped Workers deployment token |
+| `BLIZZARD_CLIENT_ID` | Blizzard developer OAuth client ID for direct pricing |
+| `BLIZZARD_CLIENT_SECRET` | Matching Blizzard developer client secret |
+
+For direct Blizzard pricing, set both Blizzard values. Use a fresh secret if a previous one was shared in chat. If you rotate credentials that another site uses, update that site too. The Worker uses the client credentials flow. It does not redirect players to sign in. With both Blizzard settings omitted on a fresh Worker, the public Umbral Market feed supplies prices. Providing just one setting fails deployment. Wrangler preserves existing Worker secrets when omitted. To remove direct access, remove the GitHub secrets and the matching Worker bindings in Cloudflare.
+
+### Push the repository
+
+If you opened the supplied local Git checkout, it already has a commit on `main`. If you downloaded the ZIP instead, extract it, open a terminal in the directory containing `package.json` and run this block once. Make sure the hidden `.github/workflows/deploy.yml` file is present.
+
+```sh
+git init -b main
+git add .
+git commit -m "Set up Goldtrail for Pages and Workers"
+```
+
+For either option, substitute your GitHub username and repository name below. Authenticate with GitHub when prompted.
+
+```sh
+git remote add origin https://github.com/OWNER/goldtrail.git
+git push -u origin main
+```
+
+## Updates and recovery
+
+- Push to `main` for automatic deployment. Pull requests targeting `main` only run checks. **Actions → Goldtrail checks and deployment → Run workflow** on `main` redeploys after a secret or domain change.
+- Protect `main` and review workflow changes. Only the API deployment step gets the four repository secrets. The deployment script passes Blizzard credentials to Wrangler through a temporary file outside the repository and deletes it after the command. Only the public Worker URL enters the browser build.
+- If the Worker health test fails, check the subdomain, token scope and Pages URL. It checks HTTPS, CORS and the release ID. It does not verify the upstream auction service. Inspect `/api/prices?market=US-PvP-Alliance` on the Worker for the current source. A direct connection reports `source` as `Blizzard` and `connection` as `direct`. The API permits reads from the configured Pages origin. CORS does not prevent direct non-browser requests.
+- API and Pages deploy in sequence. If Pages fails, the API may already be updated. Fix the failure and rerun, or revert the problem commit on `main` and push the revert to redeploy both.
+- One hour of in-memory caching per Worker instance and browser reduces upstream calls. A public feed can provide sale rates or fallback prices. If both services fail, the browser retains cached data or the dated US PvP Alliance snapshot. Drop samples and map pins are bundled reference data and change only when the repository is updated.
+
+## Local development
+
+Use Node.js 24 with npm. Run these commands in the repository root. Windows PowerShell users can substitute `npm.cmd` for `npm`.
+
+```sh
+npm ci
+npm run check
+npm run dev
+```
+
+Open [the local simulator](http://127.0.0.1:8787/). The development command builds once and serves the frontend and Worker together. Restart after editing. Optionally copy `.dev.vars.example` to `.dev.vars` to use local Blizzard credentials. Never commit that file.
+
+`npm run check` runs TypeScript checks, model and API tests, a browser build with asset checks, and a Wrangler dry run. Tests use simulated network responses. In production the workflow provides the HTTPS `API_ORIGIN` automatically. For a manual static build supply the Worker origin with no path or trailing slash, set `PAGES_BUILD=true`, and run `npm run build`. Configure the Worker’s `ALLOWED_ORIGIN` to match the URL scheme and hostname of the browser app, excluding its repository path.
+
+## Project layout
+
+- `app/` contains the React UI and map explorer.
+- `lib/` contains market definitions, farming calculations, routes and the offline snapshot.
+- `public/` contains the maps, art, icons and fonts. Keep the bundled font licenses.
+- `worker/` contains the read-only pricing and health endpoints.
+- `.github/workflows/deploy.yml` defines the [Pages workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages). The [Worker secrets documentation](https://developers.cloudflare.com/workers/configuration/secrets/) describes runtime credentials.
+
+Goldtrail is an independent fan project. In the app, open **Sources & method** and **Route guide** for market, map, loot and asset credits.

@@ -1,0 +1,30 @@
+{
+  "name": "goldtrail-forever",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test && npm run build && npm run check:worker",
+    "check:worker": "node scripts/deploy-api.mjs --dry-run",
+    "dev": "npm run build && wrangler dev --local --ip 127.0.0.1 --port 8787 --assets ./dist --var ALLOWED_ORIGIN:http://127.0.0.1:8787",
+    "deploy:api": "node scripts/deploy-api.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.31.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.28.0",
+    "typescript": "5.9.3",
+    "wrangler": "4.92.0"
+  }
+}

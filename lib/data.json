@@ -1,0 +1,2642 @@
+{
+  "itemFacts": [
+    [
+      15422,
+      500,
+      1050,
+      "Frostsaber_Leather"
+    ],
+    [
+      8170,
+      500,
+      1300,
+      "Rugged_Leather"
+    ],
+    [
+      4580,
+      787,
+      null,
+      "Sabertooth_Fang"
+    ],
+    [
+      1688,
+      806,
+      null,
+      "Long_Soft_Tail"
+    ],
+    [
+      12202,
+      87,
+      717,
+      "Tiger_Meat"
+    ],
+    [
+      8146,
+      500,
+      504,
+      "Wicked_Claw"
+    ],
+    [
+      14047,
+      400,
+      510,
+      "Runecloth_(item)"
+    ],
+    [
+      14256,
+      2000,
+      6199,
+      "Felcloth"
+    ],
+    [
+      13446,
+      1000,
+      3289,
+      "Major_Healing_Potion_(item)"
+    ],
+    [
+      15417,
+      500,
+      11500,
+      "Devilsaur_Leather"
+    ],
+    [
+      20015,
+      1658,
+      null,
+      "Elder_Raptor_Feathers"
+    ],
+    [
+      11018,
+      146,
+      358,
+      "Un%27Goro_Soil_(item)"
+    ],
+    [
+      8167,
+      100,
+      497,
+      "Turtle_Scale"
+    ],
+    [
+      4304,
+      300,
+      550,
+      "Thick_Leather"
+    ],
+    [
+      3712,
+      87,
+      370,
+      "Turtle_Meat"
+    ],
+    [
+      4556,
+      903,
+      null,
+      "Speckled_Shell_Fragment"
+    ],
+    [
+      7974,
+      50,
+      127,
+      "Zesty_Clam_Meat"
+    ],
+    [
+      12804,
+      2000,
+      5048,
+      "Powerful_Mojo"
+    ],
+    [
+      13444,
+      1500,
+      18000,
+      "Major_Mana_Potion_(item)"
+    ],
+    [
+      4480,
+      185,
+      385,
+      "Thundering_Charm"
+    ],
+    [
+      7069,
+      400,
+      8793,
+      "Elemental_Air"
+    ],
+    [
+      15416,
+      1000,
+      2900,
+      "Black_Dragonscale"
+    ],
+    [
+      8952,
+      200,
+      244,
+      "Roasted_Quail"
+    ],
+    [
+      8393,
+      0,
+      5099,
+      "Scorpok_Pincer"
+    ],
+    [
+      19934,
+      1400,
+      null,
+      "Large_Scorpid_Claw"
+    ],
+    [
+      12037,
+      87,
+      380,
+      "Mystery_Meat"
+    ],
+    [
+      8154,
+      250,
+      1150,
+      "Scorpid_Scale"
+    ],
+    [
+      10620,
+      250,
+      2078,
+      "Thorium_Ore"
+    ],
+    [
+      3858,
+      250,
+      1100,
+      "Mithril_Ore"
+    ],
+    [
+      2772,
+      150,
+      338,
+      "Iron_Ore"
+    ],
+    [
+      13467,
+      250,
+      1700,
+      "Icecap"
+    ],
+    [
+      13465,
+      150,
+      1597,
+      "Mountain_Silversage"
+    ],
+    [
+      8846,
+      250,
+      6750,
+      "Gromsblood"
+    ],
+    [
+      13463,
+      100,
+      7050,
+      "Dreamfoil"
+    ],
+    [
+      3820,
+      100,
+      195,
+      "Stranglekelp"
+    ],
+    [
+      4625,
+      250,
+      2150,
+      "Firebloom"
+    ],
+    [
+      13466,
+      250,
+      2196,
+      "Plaguebloom"
+    ],
+    [
+      3821,
+      150,
+      629,
+      "Goldthorn"
+    ],
+    [
+      10450,
+      396,
+      395,
+      "Undamaged_Hippogryph_Feather"
+    ],
+    [
+      4589,
+      530,
+      600,
+      "Long_Elegant_Feather"
+    ],
+    [
+      4590,
+      655,
+      null,
+      "Curved_Yellow_Bill"
+    ],
+    [
+      11408,
+      898,
+      null,
+      "Bear_Jaw"
+    ],
+    [
+      11409,
+      503,
+      null,
+      "Bear_Flank"
+    ],
+    [
+      11410,
+      578,
+      null,
+      "Savage_Bear_Claw"
+    ],
+    [
+      15419,
+      600,
+      999,
+      "Warbear_Leather"
+    ],
+    [
+      12204,
+      112,
+      639,
+      "Heavy_Kodo_Meat"
+    ],
+    [
+      5122,
+      287,
+      null,
+      "Thick_Kodo_Hair"
+    ],
+    [
+      5121,
+      162,
+      null,
+      "Dirty_Kodo_Scale"
+    ],
+    [
+      4234,
+      150,
+      253,
+      "Heavy_Leather"
+    ],
+    [
+      2319,
+      50,
+      100,
+      "Medium_Leather"
+    ],
+    [
+      4784,
+      360,
+      null,
+      "Lifeless_Stone"
+    ],
+    [
+      4553,
+      411,
+      null,
+      "Jagged_Piece_of_Stone"
+    ],
+    [
+      7912,
+      100,
+      190,
+      "Solid_Stone"
+    ],
+    [
+      8150,
+      250,
+      345,
+      "Deeprock_Salt"
+    ],
+    [
+      4552,
+      530,
+      null,
+      "Smooth_Stone_Chip"
+    ],
+    [
+      7067,
+      400,
+      8047,
+      "Elemental_Earth"
+    ],
+    [
+      1686,
+      733,
+      null,
+      "Bristly_Whisker"
+    ],
+    [
+      1687,
+      243,
+      null,
+      "Retractable_Claw"
+    ],
+    [
+      5637,
+      75,
+      117,
+      "Large_Fang"
+    ],
+    [
+      8838,
+      60,
+      2295,
+      "Sungrass"
+    ],
+    [
+      3369,
+      25,
+      630,
+      "Grave_Moss"
+    ],
+    [
+      3356,
+      30,
+      338,
+      "Kingsblood"
+    ],
+    [
+      5471,
+      30,
+      299,
+      "Stag_Meat"
+    ],
+    [
+      248825,
+      750,
+      1623,
+      "Fel_Leather"
+    ],
+    [
+      248824,
+      750,
+      19499,
+      "Fel_Hide"
+    ],
+    [
+      248821,
+      225,
+      12798,
+      "Demonsage"
+    ],
+    [
+      4232,
+      125,
+      625,
+      "Medium_Hide"
+    ],
+    [
+      4235,
+      200,
+      988,
+      "Heavy_Hide"
+    ],
+    [
+      4555,
+      155,
+      null,
+      "Thick_Scaly_Tail"
+    ],
+    [
+      4581,
+      862,
+      null,
+      "Patch_of_Fine_Fur"
+    ],
+    [
+      4587,
+      807,
+      null,
+      "Tribal_Raptor_Feathers"
+    ],
+    [
+      4588,
+      900,
+      null,
+      "Pristine_Raptor_Skull"
+    ],
+    [
+      4603,
+      4,
+      47,
+      "Raw_Spotted_Yellowtail"
+    ],
+    [
+      5117,
+      825,
+      825,
+      "Vibrant_Plume"
+    ],
+    [
+      5120,
+      193,
+      null,
+      "Long_Tail_Hair"
+    ],
+    [
+      5566,
+      105,
+      null,
+      "Broken_Antler"
+    ],
+    [
+      8165,
+      500,
+      477,
+      "Worn_Dragonscale"
+    ],
+    [
+      8169,
+      500,
+      508,
+      "Thick_Hide"
+    ],
+    [
+      8171,
+      500,
+      499,
+      "Rugged_Hide"
+    ],
+    [
+      8766,
+      200,
+      345,
+      "Morning_Glory_Dew"
+    ],
+    [
+      11417,
+      1204,
+      null,
+      "Feathery_Wing"
+    ],
+    [
+      19933,
+      1180,
+      1299,
+      "Glowing_Scorpid_Blood_(item)"
+    ],
+    [
+      19935,
+      830,
+      null,
+      "Empty_Venom_Sac"
+    ],
+    [
+      19936,
+      830,
+      null,
+      "Dried_Scorpid_Carapace"
+    ],
+    [
+      248823,
+      150,
+      10020,
+      "Marefoil"
+    ],
+    [
+      4791,
+      133,
+      133,
+      "Enchanted_Water"
+    ],
+    [
+      4481,
+      176,
+      1655,
+      "Cresting_Charm"
+    ],
+    [
+      7070,
+      400,
+      977,
+      "Elemental_Water"
+    ],
+    [
+      4787,
+      577,
+      null,
+      "Burning_Pitch"
+    ],
+    [
+      4479,
+      178,
+      746,
+      "Burning_Charm"
+    ],
+    [
+      3857,
+      125,
+      445,
+      "Coal"
+    ],
+    [
+      7068,
+      400,
+      2200,
+      "Elemental_Fire"
+    ],
+    [
+      4306,
+      150,
+      193,
+      "Silk_Cloth"
+    ],
+    [
+      2592,
+      33,
+      149,
+      "Wool_Cloth"
+    ],
+    [
+      3771,
+      50,
+      50,
+      "Wild_Hog_Shank"
+    ],
+    [
+      1708,
+      50,
+      474,
+      "Sweet_Nectar"
+    ],
+    [
+      1710,
+      125,
+      646,
+      "Greater_Healing_Potion"
+    ],
+    [
+      4338,
+      250,
+      419,
+      "Mageweave_Cloth"
+    ],
+    [
+      11402,
+      1205,
+      null,
+      "Sleek_Bat_Pelt"
+    ],
+    [
+      11395,
+      830,
+      null,
+      "Bat_Ear"
+    ],
+    [
+      11403,
+      1592,
+      null,
+      "Large_Bat_Fang"
+    ],
+    [
+      11404,
+      2080,
+      2085,
+      "Evil_Bat_Eye"
+    ],
+    [
+      12203,
+      87,
+      337,
+      "Red_Wolf_Meat"
+    ],
+    [
+      12208,
+      150,
+      253,
+      "Tender_Wolf_Meat"
+    ],
+    [
+      4583,
+      812,
+      null,
+      "Thick_Furry_Mane"
+    ],
+    [
+      4584,
+      937,
+      null,
+      "Large_Trophy_Paw"
+    ],
+    [
+      3403,
+      321,
+      null,
+      "Ivory_Boar_Tusk"
+    ],
+    [
+      8392,
+      0,
+      1775,
+      "Blasted_Boar_Lung"
+    ],
+    [
+      2295,
+      70,
+      null,
+      "Large_Boar_Tusk"
+    ],
+    [
+      1464,
+      71,
+      null,
+      "Buzzard_Talon"
+    ],
+    [
+      3404,
+      181,
+      336,
+      "Buzzard_Wing"
+    ],
+    [
+      5116,
+      303,
+      300,
+      "Long_Tail_Feather"
+    ],
+    [
+      11416,
+      328,
+      null,
+      "Delicate_Ribcage"
+    ],
+    [
+      11418,
+      604,
+      null,
+      "Hollow_Wing_Bone"
+    ],
+    [
+      4093,
+      713,
+      null,
+      "Large_Basilisk_Tail"
+    ],
+    [
+      11386,
+      676,
+      null,
+      "Squishy_Basilisk_Eye"
+    ],
+    [
+      11387,
+      1013,
+      null,
+      "Basilisk_Heart"
+    ],
+    [
+      4092,
+      1296,
+      null,
+      "Prismatic_Basilisk_Scale"
+    ],
+    [
+      12207,
+      150,
+      155,
+      "Giant_Egg"
+    ],
+    [
+      5829,
+      804,
+      null,
+      "Razor-sharp_Beak"
+    ],
+    [
+      8391,
+      0,
+      599,
+      "Snickerfang_Jowl"
+    ],
+    [
+      4461,
+      208,
+      206,
+      "Raptor_Hide"
+    ],
+    [
+      12184,
+      87,
+      310,
+      "Raptor_Flesh"
+    ],
+    [
+      4586,
+      713,
+      null,
+      "Smooth_Raptor_Skin"
+    ],
+    [
+      13443,
+      400,
+      7300,
+      "Superior_Mana_Potion"
+    ],
+    [
+      4460,
+      175,
+      null,
+      "Ripped_Wing_Webbing"
+    ],
+    [
+      4557,
+      225,
+      null,
+      "Fiery_Gland"
+    ],
+    [
+      7910,
+      5000,
+      6887,
+      "Star_Ruby"
+    ],
+    [
+      4554,
+      708,
+      null,
+      "Shiny_Polished_Stone"
+    ],
+    [
+      4599,
+      100,
+      190,
+      "Cured_Ham_Steak"
+    ],
+    [
+      1645,
+      100,
+      297,
+      "Moonberry_Juice"
+    ],
+    [
+      3928,
+      250,
+      333,
+      "Superior_Healing_Potion"
+    ],
+    [
+      8932,
+      200,
+      251,
+      "Alterac_Swiss"
+    ],
+    [
+      7972,
+      400,
+      398,
+      "Ichor_of_Undeath"
+    ],
+    [
+      8948,
+      200,
+      210,
+      "Dried_King_Bolete"
+    ],
+    [
+      4582,
+      745,
+      799,
+      "Soft_Bushy_Tail"
+    ],
+    [
+      10286,
+      400,
+      397,
+      "Heart_of_the_Wild"
+    ],
+    [
+      12803,
+      500,
+      44799,
+      "Living_Essence"
+    ],
+    [
+      5636,
+      75,
+      null,
+      "Delicate_Feather"
+    ],
+    [
+      15420,
+      100,
+      101,
+      "Ironfeather"
+    ],
+    [
+      11411,
+      1484,
+      null,
+      "Large_Bear_Bone"
+    ],
+    [
+      6826,
+      548,
+      null,
+      "Brilliant_Scale"
+    ],
+    [
+      6444,
+      228,
+      null,
+      "Forked_Tongue"
+    ],
+    [
+      5119,
+      118,
+      null,
+      "Fine_Loose_Hair"
+    ]
+  ],
+  "routes": [
+    {
+      "id": "winterspring",
+      "zone": "Winterspring",
+      "spot": "Frostsaber Rock",
+      "mob": "Frostsaber Stalker",
+      "level": "59–60",
+      "guide": "Ride north from Everlook to Frostsaber Rock. Loop around the slopes near 57, 17, skin the stalkers and sell fangs and tails to a merchant.",
+      "respawn": 6,
+      "spawns": 42,
+      "seconds": 27,
+      "coin": 0,
+      "notes": "The route models stalkers only. Cubs have different skinning yields. The 42 mapped points cover the whole area.",
+      "sources": [
+        [
+          "Forever drops · Frostsaber Stalker",
+          "https://www.wowhead.com/forever/npc=7432/frostsaber-stalker"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Frostsaber_Stalker/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/7432-frostsaber-stalker"
+        ],
+        [
+          "Farm guide",
+          "https://www.foreverwiki.net/gold/winterspring-frostsabers/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/winterspring/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/winterspring/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          4580,
+          "Sabertooth Fang",
+          38.41,
+          1.5
+        ],
+        [
+          1688,
+          "Long Soft Tail",
+          38.09,
+          1
+        ],
+        [
+          12202,
+          "Tiger Meat",
+          45.48,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          5.57,
+          1
+        ],
+        [
+          4581,
+          "Patch of Fine Fur",
+          11.85,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          8170,
+          "Rugged Leather",
+          47.87,
+          1
+        ],
+        [
+          15422,
+          "Frostsaber Leather",
+          37.84,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          6.27,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          5.76,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13467,
+          "Icecap",
+          2
+        ],
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4580,
+        1688,
+        12202,
+        8146,
+        4581
+      ],
+      "skinSample": 568
+    },
+    {
+      "id": "felwood",
+      "zone": "Felwood",
+      "spot": "Ruins of Constellas",
+      "mob": "Jadefire Shadowstalker",
+      "level": "51–52",
+      "guide": "Follow the western ruins around 32, 66. Clear Shadowstalkers in a loop, checking the edges of the camp for herbs on the way back.",
+      "respawn": 5,
+      "spawns": 11,
+      "seconds": 26,
+      "coin": 125,
+      "notes": "The route models Shadowstalkers. Runecloth stacks of one or two average 1.5 here. Soulbound Demonic Runes are excluded.",
+      "sources": [
+        [
+          "Forever drops · Jadefire Shadowstalker",
+          "https://www.wowhead.com/forever/npc=7110/jadefire-shadowstalker"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Jadefire_Shadowstalker/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/7110-jadefire-shadowstalker"
+        ],
+        [
+          "Farm guide",
+          "https://www.foreverwiki.net/gold/felcloth-and-runecloth/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/felwood/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/w/Mithril_Deposit_%28Felwood%29/"
+        ]
+      ],
+      "drops": [
+        [
+          14256,
+          "Felcloth",
+          3.68,
+          1
+        ],
+        [
+          14047,
+          "Runecloth",
+          24.21,
+          1.5
+        ],
+        [
+          13446,
+          "Major Healing Potion",
+          1.4,
+          1
+        ],
+        [
+          8952,
+          "Roasted Quail",
+          4.96,
+          1
+        ],
+        [
+          8766,
+          "Morning Glory Dew",
+          2.36,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          8846,
+          "Gromsblood",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        14256,
+        14047,
+        13446,
+        8952,
+        8766
+      ]
+    },
+    {
+      "id": "ungoro",
+      "zone": "Un'Goro Crater",
+      "spot": "Devilsaur patrols",
+      "mob": "Devilsaur",
+      "level": "54–56",
+      "guide": "From Marshal’s Refuge, head to 35, 22. Check both northern patrols before sweeping clockwise around Fire Plume Ridge. Skin each elite and watch for wandering devilsaurs between spawn points.",
+      "respawn": 11,
+      "spawns": 6,
+      "seconds": 115,
+      "coin": 0,
+      "notes": "Six patrols share this circuit. Three normal devilsaurs use the Classic assumption of one leather per skin. Two Tyrants and one Ironhide use Forever yields of 2.06 and 1.99 per skin, respectively. Equal catches across the six give about 1.52 leather per kill. Patrols take roughly 10 to 12 minutes to return.",
+      "sources": [
+        [
+          "Forever drops · Devilsaur",
+          "https://www.wowhead.com/forever/npc=6498/devilsaur"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Devilsaur/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/6498-devilsaur"
+        ],
+        [
+          "Farm guide",
+          "https://www.foreverwiki.net/gold/devilsaur-leather/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/ungoro-crater/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/ungoro-crater/"
+        ],
+        [
+          "Tyrant timer",
+          "https://forevergoblin.trade/mob/6500-tyrant-devilsaur"
+        ],
+        [
+          "Ironhide timer",
+          "https://forevergoblin.trade/mob/6499-ironhide-devilsaur"
+        ],
+        [
+          "Tyrant loot",
+          "https://www.foreverwiki.net/w/Tyrant_Devilsaur/"
+        ],
+        [
+          "Ironhide loot",
+          "https://www.foreverwiki.net/w/Ironhide_Devilsaur/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          20015,
+          "Elder Raptor Feathers",
+          30.11,
+          1
+        ],
+        [
+          11018,
+          "Un'Goro Soil",
+          22,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          8.4,
+          1
+        ],
+        [
+          4588,
+          "Pristine Raptor Skull",
+          21.2,
+          1
+        ],
+        [
+          4587,
+          "Tribal Raptor Feathers",
+          20,
+          1.5
+        ]
+      ],
+      "skinning": [
+        [
+          15417,
+          "Devilsaur Leather",
+          100,
+          1.52
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        20015
+      ]
+    },
+    {
+      "id": "tanaris",
+      "zone": "Tanaris",
+      "spot": "Eastern shoreline",
+      "mob": "Surf Glider",
+      "level": "48–50",
+      "guide": "Follow the waterline near 65, 65. Hunt turtles along the beach, then turn back through the shallows to collect Stranglekelp and open your clams.",
+      "respawn": 5,
+      "spawns": 39,
+      "seconds": 24,
+      "coin": 0,
+      "notes": "One Big-mouth Clam contributes one Zesty Clam Meat. Pearls are excluded. The route uses 39 potential spawns near the coast.",
+      "sources": [
+        [
+          "Forever drops · Surf Glider",
+          "https://www.wowhead.com/forever/npc=5431/surf-glider"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Surf_Glider/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/5431-surf-glider"
+        ],
+        [
+          "Farm guide",
+          "https://www.foreverwiki.net/gold/tanaris-surf-gliders/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/tanaris/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/tanaris/"
+        ],
+        [
+          "Clam contents",
+          "https://www.foreverwiki.net/w/Big-mouth_Clam/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          4556,
+          "Speckled Shell Fragment",
+          52.96,
+          1
+        ],
+        [
+          3712,
+          "Turtle Meat",
+          33.57,
+          1
+        ],
+        [
+          7974,
+          "Zesty Clam Meat",
+          30.5,
+          1
+        ],
+        [
+          8167,
+          "Turtle Scale",
+          5.47,
+          1
+        ],
+        [
+          4555,
+          "Thick Scaly Tail",
+          58.15,
+          1
+        ],
+        [
+          4603,
+          "Raw Spotted Yellowtail",
+          7.97,
+          1.5
+        ]
+      ],
+      "skinning": [
+        [
+          8167,
+          "Turtle Scale",
+          75.97,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          68.5,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          18,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          3.28,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3820,
+          "Stranglekelp",
+          2
+        ],
+        [
+          4625,
+          "Firebloom",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4556,
+        3712,
+        7974,
+        8167,
+        4555,
+        4603
+      ],
+      "skinSample": 2295
+    },
+    {
+      "id": "plaguelands",
+      "zone": "Eastern Plaguelands",
+      "spot": "Zul’Mashar",
+      "mob": "Mossflayer Cannibal",
+      "level": "57–59",
+      "guide": "Head northwest from Light’s Hope Chapel to the troll settlement around 57, 19. Sweep the camp for cannibals and check the nearby hills between pulls.",
+      "respawn": 6,
+      "spawns": 13,
+      "seconds": 30,
+      "coin": 136,
+      "notes": "The Forever sample includes 561 Runecloth drops and 86 Powerful Mojo drops in 1,505 kills.",
+      "sources": [
+        [
+          "Forever drops · Mossflayer Cannibal",
+          "https://www.wowhead.com/forever/npc=8562/mossflayer-cannibal"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Mossflayer_Cannibal/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/8562-mossflayer-cannibal"
+        ],
+        [
+          "Farm guide",
+          "https://www.foreverwiki.net/gold/zulmashar-trolls/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/eastern-plaguelands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/eastern-plaguelands/"
+        ]
+      ],
+      "drops": [
+        [
+          14047,
+          "Runecloth",
+          37.28,
+          2
+        ],
+        [
+          12804,
+          "Powerful Mojo",
+          5.71,
+          1
+        ],
+        [
+          13446,
+          "Major Healing Potion",
+          3,
+          1
+        ],
+        [
+          13444,
+          "Major Mana Potion",
+          1.3,
+          1
+        ],
+        [
+          8952,
+          "Roasted Quail",
+          4.98,
+          1
+        ],
+        [
+          8766,
+          "Morning Glory Dew",
+          2.13,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13466,
+          "Plaguebloom",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        14047,
+        12804,
+        8952,
+        8766
+      ]
+    },
+    {
+      "id": "arathi",
+      "zone": "Arathi Highlands",
+      "spot": "Circle of Outer Binding",
+      "mob": "Thundering Exile",
+      "level": "38–39",
+      "guide": "Start at the standing stones near 52, 49. Circle the perimeter for air elementals, then check the nearby slopes for ore during respawns.",
+      "respawn": 7,
+      "spawns": 12,
+      "seconds": 24,
+      "coin": 0,
+      "notes": "The route models air elementals only. The seven-minute respawn can limit this small camp even with fast kills.",
+      "sources": [
+        [
+          "Forever drops · Thundering Exile",
+          "https://www.wowhead.com/forever/npc=2762/thundering-exile"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Thundering_Exile/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/2762-thundering-exile"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/arathi-highlands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/arathi-highlands/"
+        ]
+      ],
+      "drops": [
+        [
+          7069,
+          "Elemental Air",
+          25.92,
+          1
+        ],
+        [
+          4480,
+          "Thundering Charm",
+          73.98,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ],
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3821,
+          "Goldthorn",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        7069,
+        4480
+      ]
+    },
+    {
+      "id": "burning",
+      "zone": "Burning Steppes",
+      "spot": "Blackrock Pass",
+      "mob": "Black Wyrmkin",
+      "level": "53–54",
+      "guide": "Start by Blackrock Pass and follow the dragonkin camps east toward Terror Wing Path. Pull elite wyrmkin individually and skin them before doubling back.",
+      "respawn": 8,
+      "spawns": 18,
+      "seconds": 45,
+      "coin": 363,
+      "notes": "This route targets elites. Scales can come from both looting and skinning.",
+      "sources": [
+        [
+          "Forever drops · Black Wyrmkin",
+          "https://www.wowhead.com/forever/npc=7041/black-wyrmkin"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Black_Wyrmkin/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/7041-black-wyrmkin"
+        ],
+        [
+          "Farm guide",
+          "https://www.foreverwiki.net/gold/black-dragonscale/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/burning-steppes/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/burning-steppes/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          13446,
+          "Major Healing Potion",
+          1.45,
+          1
+        ],
+        [
+          15416,
+          "Black Dragonscale",
+          4.7,
+          1
+        ],
+        [
+          8952,
+          "Roasted Quail",
+          4.9,
+          1
+        ],
+        [
+          8766,
+          "Morning Glory Dew",
+          2.16,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          8170,
+          "Rugged Leather",
+          59.56,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          39.2,
+          1
+        ],
+        [
+          15416,
+          "Black Dragonscale",
+          15.96,
+          1
+        ],
+        [
+          8165,
+          "Worn Dragonscale",
+          10.45,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          3.03,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          2.48,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ],
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        13446,
+        8952,
+        8766
+      ],
+      "skinSample": 1201
+    },
+    {
+      "id": "blasted",
+      "zone": "Blasted Lands",
+      "spot": "Nethergarde outskirts",
+      "mob": "Scorpok Stinger",
+      "level": "50–51",
+      "guide": "Ride west from Nethergarde Keep toward 43, 26 and sweep the open ground for scorpids. Keep the pincers for the repeatable buff quests and vendor the claws.",
+      "respawn": 5,
+      "spawns": 26,
+      "seconds": 28,
+      "coin": 0,
+      "notes": "The route assumes 26 active spawns across 90 potential positions. Pincers have no vendor value.",
+      "sources": [
+        [
+          "Forever drops · Scorpok Stinger",
+          "https://www.wowhead.com/forever/npc=5988/scorpok-stinger"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Scorpok_Stinger/"
+        ],
+        [
+          "Spawn timer",
+          "https://keldurn.com/en/classic/db/npc/5988-scorpok-stinger"
+        ],
+        [
+          "Farm guide",
+          "https://www.foreverwiki.net/gold/scorpids/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/blasted-lands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/blasted-lands/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          8393,
+          "Scorpok Pincer",
+          41.03,
+          1
+        ],
+        [
+          19934,
+          "Large Scorpid Claw",
+          24.95,
+          1
+        ],
+        [
+          12037,
+          "Mystery Meat",
+          46.91,
+          1
+        ],
+        [
+          19935,
+          "Empty Venom Sac",
+          19.45,
+          1
+        ],
+        [
+          19936,
+          "Dried Scorpid Carapace",
+          13.35,
+          1
+        ],
+        [
+          19933,
+          "Glowing Scorpid Blood",
+          9.18,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          8154,
+          "Scorpid Scale",
+          61.13,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          45.38,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          9.97,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          3.25,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          4625,
+          "Firebloom",
+          2
+        ],
+        [
+          8846,
+          "Gromsblood",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        8393,
+        19934,
+        12037,
+        19935,
+        19936,
+        19933
+      ],
+      "skinSample": 2382
+    },
+    {
+      "id": "azshara",
+      "zone": "Azshara",
+      "spot": "Western foothills",
+      "mob": "Thunderhead Hippogryph",
+      "level": "46–48",
+      "guide": "Start in the western foothills near 17, 52. Sweep east through the upper clearing, then follow the slopes south before returning along the west trail.",
+      "respawn": 6,
+      "spawns": 21,
+      "seconds": 27,
+      "coin": 0,
+      "notes": "Feather prices are sensitive to local demand. This route models hippogryphs only.",
+      "sources": [
+        [
+          "Forever drops · Thunderhead Hippogryph",
+          "https://www.wowhead.com/forever/npc=6375/thunderhead-hippogryph"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Thunderhead_Hippogryph/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/6375-thunderhead-hippogryph"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/azshara/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/azshara/"
+        ],
+        [
+          "Bill value",
+          "https://foreveranvil.com/item/4590-curved-yellow-bill"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          10450,
+          "Undamaged Hippogryph Feather",
+          51.7,
+          1
+        ],
+        [
+          4589,
+          "Long Elegant Feather",
+          37.41,
+          1
+        ],
+        [
+          4590,
+          "Curved Yellow Bill",
+          12.39,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          5.7,
+          1
+        ],
+        [
+          11417,
+          "Feathery Wing",
+          8.5,
+          1
+        ],
+        [
+          5117,
+          "Vibrant Plume",
+          7.26,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4304,
+          "Thick Leather",
+          75.39,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          19.72,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          3,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        10450,
+        4589,
+        4590,
+        8146,
+        5117
+      ],
+      "skinSample": 694
+    },
+    {
+      "id": "feralas",
+      "zone": "Feralas",
+      "spot": "The Twin Colossals",
+      "mob": "Ironfur Patriarch",
+      "level": "48–49",
+      "guide": "Look for patriarchs around 43, 24 in northern Feralas. Circle the clearings near the Twin Colossals, skinning each bear and checking the tree line for herbs.",
+      "respawn": 5,
+      "spawns": 28,
+      "seconds": 27,
+      "coin": 0,
+      "notes": "The route models Ironfur Patriarchs. Sell jaws, flanks and savage claws to a merchant. The quest-only Ironfur Liver is excluded.",
+      "sources": [
+        [
+          "Forever drops · Ironfur Patriarch",
+          "https://www.wowhead.com/forever/npc=5274/ironfur-patriarch"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Ironfur_Patriarch/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/5274-ironfur-patriarch"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/feralas/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/feralas/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          11408,
+          "Bear Jaw",
+          31.87,
+          1
+        ],
+        [
+          11409,
+          "Bear Flank",
+          29.56,
+          1
+        ],
+        [
+          11410,
+          "Savage Bear Claw",
+          22.51,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          7.39,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4304,
+          "Thick Leather",
+          76.39,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          19.53,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          2.15,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3821,
+          "Goldthorn",
+          2
+        ],
+        [
+          8838,
+          "Sungrass",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        11408,
+        11409,
+        11410,
+        8146
+      ],
+      "skinSample": 580
+    },
+    {
+      "id": "desolace",
+      "zone": "Desolace",
+      "spot": "Kodo Graveyard",
+      "mob": "Aged Kodo",
+      "level": "34–35",
+      "guide": "Check the graveyard around 53, 58. Loop between the herds and scan the bones for Grave Moss. Keep the meat and skin the kodos for leather.",
+      "respawn": 5,
+      "spawns": 7,
+      "seconds": 30,
+      "coin": 0,
+      "notes": "The route models Aged Kodos only. The herd includes other kodo types. The quest hide has no modeled resale value. The default cap uses 7 potential sites near the loop, excluding distant groups.",
+      "sources": [
+        [
+          "Forever drops · Aged Kodo",
+          "https://www.wowhead.com/forever/npc=4700/aged-kodo"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Aged_Kodo/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/4700-aged-kodo"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/desolace/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/desolace/"
+        ],
+        [
+          "Classic loot",
+          "https://classic.warcraftdb.com/data/npc/4700"
+        ],
+        [
+          "Hair value",
+          "https://keldurn.com/en/classic/db/item/5122-thick-kodo-hair"
+        ],
+        [
+          "Scale value",
+          "https://keldurn.com/en/classic/db/item/5121-dirty-kodo-scale"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          12204,
+          "Heavy Kodo Meat",
+          34.51,
+          1
+        ],
+        [
+          5122,
+          "Thick Kodo Hair",
+          32.04,
+          1
+        ],
+        [
+          5121,
+          "Dirty Kodo Scale",
+          10.35,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4234,
+          "Heavy Leather",
+          54.7,
+          1
+        ],
+        [
+          2319,
+          "Medium Leather",
+          36.95,
+          1
+        ],
+        [
+          4232,
+          "Medium Hide",
+          4.64,
+          1
+        ],
+        [
+          4235,
+          "Heavy Hide",
+          3.1,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3369,
+          "Grave Moss",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        12204,
+        5122,
+        5121
+      ],
+      "skinSample": 1498
+    },
+    {
+      "id": "western",
+      "zone": "Western Plaguelands",
+      "spot": "Eastern woodlands",
+      "mob": "Diseased Grizzly",
+      "level": "55–56",
+      "guide": "Work the eastern woods around 67, 48. Hunt grizzlies between the trees and skin each one for a chance at Warbear Leather.",
+      "respawn": 5,
+      "spawns": 38,
+      "seconds": 29,
+      "coin": 0,
+      "notes": "75 possible Classic locations are mapped. The simulation assumes 38 active spawns because some spots are shared.",
+      "sources": [
+        [
+          "Forever drops · Diseased Grizzly",
+          "https://www.wowhead.com/forever/npc=1816/diseased-grizzly"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Diseased_Grizzly/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/1816-diseased-grizzly"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/western-plaguelands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/western-plaguelands/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          11409,
+          "Bear Flank",
+          31.05,
+          1
+        ],
+        [
+          11408,
+          "Bear Jaw",
+          34.52,
+          1
+        ],
+        [
+          11410,
+          "Savage Bear Claw",
+          22.1,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          6.93,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          8170,
+          "Rugged Leather",
+          68.14,
+          1
+        ],
+        [
+          15419,
+          "Warbear Leather",
+          17.72,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          6.3,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          5.45,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13466,
+          "Plaguebloom",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        11409,
+        11408,
+        11410,
+        8146
+      ],
+      "skinSample": 1095
+    },
+    {
+      "id": "badlands",
+      "zone": "Badlands",
+      "spot": "Southern ridgeline",
+      "mob": "Rock Elemental",
+      "level": "39–40",
+      "guide": "Follow the southern ridge near 46, 81. Clear the rocky pockets of elementals and check the cliff bases for deposits on the way back.",
+      "respawn": 5,
+      "spawns": 23,
+      "seconds": 25,
+      "coin": 0,
+      "notes": "The route models level 39–40 Rock Elementals. Solid Stone drops in stacks of one to three, averaged to two here. Lesser and Greater Rock Elementals have different loot. The default cap uses 23 potential sites near the loop, excluding distant groups.",
+      "sources": [
+        [
+          "Forever drops · Rock Elemental",
+          "https://www.wowhead.com/forever/npc=92/rock-elemental"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Rock_Elemental/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/92-rock-elemental"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/badlands/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/badlands/"
+        ],
+        [
+          "Stone value",
+          "https://foreverdb.net/item/4784-lifeless-stone"
+        ]
+      ],
+      "drops": [
+        [
+          4784,
+          "Lifeless Stone",
+          57,
+          1
+        ],
+        [
+          4553,
+          "Jagged Piece of Stone",
+          35.66,
+          1
+        ],
+        [
+          7912,
+          "Solid Stone",
+          25.96,
+          2
+        ],
+        [
+          8150,
+          "Deeprock Salt",
+          20.17,
+          1
+        ],
+        [
+          4552,
+          "Smooth Stone Chip",
+          14.71,
+          1
+        ],
+        [
+          7067,
+          "Elemental Earth",
+          10.04,
+          1
+        ]
+      ],
+      "skinning": [],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ],
+        [
+          3858,
+          "Mithril Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          4625,
+          "Firebloom",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        4553,
+        7912,
+        8150,
+        4552,
+        7067
+      ]
+    },
+    {
+      "id": "stranglethorn",
+      "zone": "Stranglethorn Vale",
+      "spot": "Northwestern jungle",
+      "mob": "Stranglethorn Tiger",
+      "level": "32–33",
+      "guide": "Begin near 28, 10 and weave through the northwestern jungle. Follow the tiger spawns, skinning each kill and checking the ridges for Goldthorn.",
+      "respawn": 5,
+      "spawns": 19,
+      "seconds": 26,
+      "coin": 0,
+      "notes": "Classic spawn counts vary. Forever Wiki records 87 possible locations. Forever Goblin estimates 19 active spawns, used here. Young and Elder Tigers are excluded. This loop stays west of the river.",
+      "sources": [
+        [
+          "Forever drops · Stranglethorn Tiger",
+          "https://www.wowhead.com/forever/npc=682/stranglethorn-tiger"
+        ],
+        [
+          "Loot & locations",
+          "https://www.foreverwiki.net/w/Stranglethorn_Tiger/"
+        ],
+        [
+          "Spawn timer",
+          "https://forevergoblin.trade/mob/682-stranglethorn-tiger"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/stranglethorn-vale/"
+        ],
+        [
+          "Ore",
+          "https://www.foreverwiki.net/gold/mining/stranglethorn-vale/"
+        ],
+        [
+          "Claw value",
+          "https://keldurn.com/en/classic/db/item/1687-retractable-claw"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          12202,
+          "Tiger Meat",
+          53.37,
+          1
+        ],
+        [
+          1686,
+          "Bristly Whisker",
+          47,
+          1
+        ],
+        [
+          1687,
+          "Retractable Claw",
+          13.34,
+          1
+        ],
+        [
+          5637,
+          "Large Fang",
+          5.27,
+          1
+        ],
+        [
+          8146,
+          "Wicked Claw",
+          1.74,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          4234,
+          "Heavy Leather",
+          50.21,
+          1
+        ],
+        [
+          2319,
+          "Medium Leather",
+          41.47,
+          1
+        ],
+        [
+          4232,
+          "Medium Hide",
+          4.06,
+          1
+        ],
+        [
+          4235,
+          "Heavy Hide",
+          3.15,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          2772,
+          "Iron Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          3821,
+          "Goldthorn",
+          2
+        ],
+        [
+          3356,
+          "Kingsblood",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        12202,
+        1687,
+        5637,
+        8146
+      ],
+      "skinSample": 9395
+    },
+    {
+      "id": "hyjal",
+      "zone": "Mount Hyjal",
+      "spot": "Tainted Foothills",
+      "mob": "Hyjal Stag",
+      "level": "56–57",
+      "guide": "Enter through Darkwhisper Gorge in southern Winterspring. Start near the Tainted Foothills flight master at 55, 82. Head east through the stag herds, turn south at 66, 81 and follow the ridge west. Check the rocks for Heavy Thorium and the western bend for Demonsage before returning to the flight path.",
+      "respawn": 5,
+      "spawns": 6,
+      "seconds": 90,
+      "coin": 0,
+      "notes": "This circuit targets ordinary Hyjal Stags in the Tainted Foothills. Choose the mixed circuit for Predatory Hyjal Stags. Black Lotus is excluded from income.",
+      "sources": [
+        [
+          "Forever drops · Hyjal Stag",
+          "https://www.wowhead.com/forever/npc=248041/hyjal-stag"
+        ],
+        [
+          "Stag locations",
+          "https://www.foreverwiki.net/w/Hyjal_Stag/"
+        ],
+        [
+          "Herbs",
+          "https://www.foreverwiki.net/gold/herbs/mount-hyjal/"
+        ],
+        [
+          "Heavy Thorium",
+          "https://www.foreverwiki.net/w/Heavy_Thorium_Vein/"
+        ],
+        [
+          "Demonsage",
+          "https://www.foreverwiki.net/w/Demonsage_(object)/"
+        ],
+        [
+          "Marefoil",
+          "https://www.foreverwiki.net/w/Marefoil_(object)/"
+        ],
+        [
+          "Flight paths",
+          "https://senseos.gg/wiki/wow-forever/interactive-map/mount-hyjal/"
+        ],
+        [
+          "Zone map",
+          "https://www.foreverwiki.net/w/Mount_Hyjal/"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ]
+      ],
+      "drops": [
+        [
+          5471,
+          "Stag Meat",
+          49.28,
+          1
+        ],
+        [
+          5120,
+          "Long Tail Hair",
+          28.79,
+          1
+        ],
+        [
+          5566,
+          "Broken Antler",
+          19.15,
+          1
+        ],
+        [
+          5119,
+          "Fine Loose Hair",
+          9.68,
+          1
+        ]
+      ],
+      "skinning": [
+        [
+          248825,
+          "Fel Leather",
+          46.78,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          46.02,
+          1
+        ],
+        [
+          248824,
+          "Fel Hide",
+          3.41,
+          1
+        ],
+        [
+          8171,
+          "Rugged Hide",
+          2.05,
+          1
+        ]
+      ],
+      "mining": [
+        [
+          10620,
+          "Thorium Ore",
+          3
+        ]
+      ],
+      "herbalism": [
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          248821,
+          "Demonsage",
+          2
+        ],
+        [
+          248823,
+          "Marefoil",
+          2
+        ]
+      ],
+      "foreverDrops": [
+        5471,
+        5120,
+        5566,
+        5119
+      ],
+      "skinSample": 1877
+    }
+  ]
+}
