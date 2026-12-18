@@ -195,3 +195,13 @@ dialog summary{cursor:pointer;color:var(--gold);margin-bottom:10px}
 .market-gap{font-size:.81rem;line-height:1.45;color:var(--muted);margin:0 0 12px}
 .market-gap strong{color:#e3dccf;font-weight:500}
 .explain{line-height:1.6}
+
+.skill-checks{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.skill-checks label{display:flex!important;flex-direction:row!important;align-items:center;gap:6px;border:1px solid var(--edge);padding:8px;border-radius:7px;cursor:pointer;font-size:14px}
+.skill-checks label:has(:checked){color:#ffd589;border-color:#ce9d4d;background:#ce9d4d15}
+.skill-checks label:has(:disabled){opacity:.55}
+.skill-checks input[type=checkbox]{appearance:auto;width:16px;height:16px;accent-color:#ffc967;margin:0;padding:0}
+.pair-icons{display:flex;flex-shrink:0}
+.pair-icons img{border-radius:4px}
+.best:has(.pair-icons) strong{font-size:13px;flex-wrap:wrap;max-width:165px}
+.toolbar .skill-filter{padding:0 33px 0 39px;height:39px;border:1px solid var(--edge);border-radius:8px;white-space:nowrap}

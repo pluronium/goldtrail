@@ -28,7 +28,14 @@ for(const route of routes){
 export const vendors:Rates=Object.fromEntries(data.itemFacts.map(f=>[f[0],f[1]]))
 export const vendorOnly=new Set(data.itemFacts.filter(f=>!f[2]).map(f=>Number(f[0])))
 export const professions=['Skinning','Mining','Herbalism','None'] as const
-export type Profession=typeof professions[number]
+export const builds=[...professions,'Skinning + Mining','Skinning + Herbalism','Mining + Herbalism'] as const
+export type Profession=typeof builds[number]
+export const skills=(name:string)=>professions.filter(p=>p!=='None'&&name.includes(p))
+export function toggleSkill(name:string,p:string):Profession{
+ const next=skills(name)
+ const label=professions.filter(x=>x!=='None'&&(x===p?!name.includes(x):next.includes(x))).join(' + ')
+ return builds.find(b=>b===label)||'None'
+}
 export type Config={runKills:number,runMinutes:number,runProfession:Profession|'Auto',stagShare:number,seconds:number,respawn:number,spawns:number,competition:number,gather:number,fee:number,hours:number,profession:Profession|'Best',
  speed:number,terrain:number,availability:number,herbMinutes:number,oreMinutes:number,harvest:number,skin:number,demand:number,listing:boolean,units:Rates,rates:Record<string,number>}
 // Level 60 solo working assumptions. Movement and profession time are budgeted separately.
@@ -58,37 +65,40 @@ export function simulate(r:Route,input:Config,prices:Rates,sales:Sales={}){
  const yards=geo.yards*c.terrain/100
  const travel=yards/c.speed
  function scenario(name:Profession){
-  const nodes=name==='Mining'||name==='Herbalism'?geo[name]:null
-  const resource=name==='Skinning'?skins:name==='Mining'?r.mining:name==='Herbalism'?r.herbalism:[]
-  const capacity=(nodes?.count||0)*(c.gather>0?c.availability/100:0)
-  const refresh=60*(name==='Mining'?c.oreMinutes:c.herbMinutes)
-  const perKill=c.seconds+(name==='Skinning'?c.skin:0)
-  const perStop=c.harvest+(nodes?.detour||0)*c.terrain/100/c.speed
+  const skinning=name.includes('Skinning')
+  const perKill=c.seconds+(skinning?c.skin:0)
+  const groups=(['Mining','Herbalism'] as const).filter(p=>name.includes(p)).map(p=>{
+   const nodes=geo[p],resource=p==='Mining'?r.mining:r.herbalism
+   const capacity=nodes.count*(c.gather>0?c.availability/100:0)
+   const refresh=60*(p==='Mining'?c.oreMinutes:c.herbMinutes)
+   const detour=nodes.detour*c.terrain/100
+   const stops=(lap:number)=>Math.min(1,lap/refresh)*capacity*share
+   return {p,nodes,resource,capacity,detour,stops,time:c.harvest+detour/c.speed}
+  })
   // Solve a steady-state time budget. A lap can never harvest more than one
   // spawn per active site, or exceed either timer's replenishment rate.
   const fights=(lap:number)=>Math.min(1,lap/(60*c.respawn))*c.spawns*share
-  const stops=(lap:number)=>Math.min(1,lap/refresh)*capacity*share
-  let low=travel,high=travel+c.spawns*perKill+capacity*perStop
+  let low=travel,high=travel+c.spawns*perKill+groups.reduce((a,g)=>a+g.capacity*g.time,0)
   for(let i=0;i<42;i++){
    const t=(low+high)/2
-   if(travel+fights(t)*perKill+stops(t)*perStop>t)low=t
+   if(travel+fights(t)*perKill+groups.reduce((a,g)=>a+g.stops(t)*g.time,0)>t)low=t
    else high=t
   }
   // A timed kill count includes movement, player competition and any skinning.
   // It applies only to the recorded profession. Other scenarios remain simulated.
-  const timed=c.runProfession===name&&!nodes&&c.runMinutes>0
-  const lap=high,laps=3600/lap,kills=timed?c.runKills*60/c.runMinutes:fights(lap)*laps,harvests=stops(lap)*laps
-  function loot(drop:Drop|Gather,source:string){
+  const timed=c.runProfession===name&&!groups.length&&c.runMinutes>0
+  const lap=high,laps=3600/lap,kills=timed?c.runKills*60/c.runMinutes:fights(lap)*laps,harvests=groups.reduce((a,g)=>a+g.stops(lap)*laps,0)
+  function loot(drop:Drop|Gather,source:string,group?:typeof groups[number]){
    const [id,name,baseRate,stack]=drop
    const rate=stack===undefined?baseRate:c.rates[source+id]??baseRate
-   const sites=nodes?.counts[id]||0
+   const nodes=group?.nodes,sites=nodes?.counts[id]||0
    const units=c.units[id]??rate
-   const qty=stack!==undefined?kills*rate/100*stack:harvests*sites/(nodes?.count||1)*units*c.gather/100
+   const qty=stack!==undefined?kills*rate/100*stack:(group?.stops(lap)??0)*laps*sites/(nodes?.count||1)*units*c.gather/100
    const ah=prices[id]||0,merchant=vendors[id]||0
    const origin=c.rates[source+id]!=null?'Custom':source==='Drop'?(r.foreverDrops.includes(id)?'Forever':'Estimate'):source==='Skinning'?(r.skinSample?'Forever':'Estimate'):'Map'
    return {id,name,rate,stack,source,qty,sites,units,ah,merchant,origin}
   }
-  const raw=[...drops.map(d=>loot(d,'Drop')),...resource.map(d=>loot(d,name))]
+  const raw=[...drops.map(d=>loot(d,'Drop')),...(skinning?skins.map(d=>loot(d,'Skinning')):[]),...groups.flatMap(g=>g.resource.map(d=>loot(d,g.p,g)))]
   const volumes:Rates={}
   for(const row of raw)volumes[row.id]=(volumes[row.id]||0)+row.qty
   function valueAt(scale:number){
@@ -114,7 +124,7 @@ export function simulate(r:Route,input:Config,prices:Rates,sales:Sales={}){
   const cash=kills*r.coin/10000
   // Reapply the session-wide demand cap at each candidate pace.
   function paceForGoal(goal:number){
-   if(!kills||nodes)return null
+   if(!kills||groups.length)return null
    const projected=(n:number)=>valueAt(n/kills).reduce((sum,i)=>sum+i.gold,n*r.coin/10000)
    let a=0,b=3600
    if(projected(b)<goal)return null
@@ -129,10 +139,10 @@ export function simulate(r:Route,input:Config,prices:Rates,sales:Sales={}){
   const subtotal=base.reduce((a,b)=>a+b.gold,cash)
   const added=items.reduce((a,b)=>a+b.gold,0)
   const listedTotal=valued.reduce((a,b)=>a+b.listedGold,cash)
-  return {name,items,timed,paceForGoal,added,total:subtotal+added,base,cash,kills,lap,laps,harvests,listedTotal,sites:nodes?.count||0,
-    distance:yards+stops(lap)*(nodes?.detour||0)*c.terrain/100}
+  return {name,items,timed,paceForGoal,added,total:subtotal+added,base,cash,kills,lap,laps,harvests,listedTotal,sites:groups.reduce((a,g)=>a+g.nodes.count,0),
+    distance:yards+groups.reduce((a,g)=>a+g.stops(lap)*g.detour,0)}
  }
- const options=professions.map(scenario).filter(p=>p.name==='None'||p.items.length).sort((a,b)=>b.total-a.total)
+ const options=builds.filter(b=>skills(b).every(p=>p==='Mining'?r.mining.length:p==='Herbalism'?r.herbalism.length:skins.length)).map(scenario).sort((a,b)=>b.total-a.total)
  const current=options.find(p=>p.name===c.profession)||options[0]
  return {...current,r,c,options,profession:current.name,items:[...current.base,...current.items].sort((a,b)=>b.gold-a.gold)}
 }

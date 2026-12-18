@@ -59,6 +59,20 @@ for(const r of routes){
  assert.equal(simulate(r,{...c,competition:100},snap.values,snap.sales).total,0)
  assert.ok(simulate(r,{...c,competition:50},snap.values,snap.sales).total<=result.total)
  for(const p of result.options){
+  if(p.name.includes(' + ')){
+   const selected=simulate(r,{...c,profession:p.name,runProfession:'Skinning',runKills:999},snap.values,snap.sales)
+   assert.equal(selected.timed,false)
+   assert.equal(selected.total,p.total)
+   assert.equal(selected.items.filter(i=>i.source==='Drop').length,result.base.length)
+   const baseGold=selected.base.reduce((n,row)=>n+row.gold,selected.cash)
+   assert.ok(Math.abs(baseGold+selected.added-selected.total)<1e-8)
+   assert.ok(Math.abs(p.lap*p.laps-3600)<1e-7)
+   assert.ok(Math.abs(p.distance/c.speed*p.laps+p.kills*(c.seconds+(p.name.includes('Skinning')?c.skin:0))+p.harvests*c.harvest-3600)<1e-6)
+   for(const skill of p.name.split(' + ')){
+    assert.ok(p.items.some(i=>i.source===skill))
+    assert.ok(p.kills<=result.options.find(o=>o.name===skill).kills+1e-7)
+   }
+  }
   assert.ok(p.kills<=Math.min(3600/c.seconds,c.spawns*60/c.respawn)+1e-7)
   if(p.sites)assert.ok(p.harvests<=p.sites*c.availability/100*Math.min(p.laps,60/c.herbMinutes)+1e-7)
   for(const i of p.items)if(!i.stack)assert.ok(i.sites>0,r.id+' '+i.name)
@@ -94,7 +108,7 @@ const recorded=(r,kills,patch={})=>simulate(r,{...defaults(r),profession:'Skinni
 assert.equal(restoreSettings(hyjal,{seconds:53}).seconds,13)
 assert.equal(restoreSettings(hyjal,{seconds:17}).seconds,17)
 for(const r of [chimera,cradle]){
- const calc=simulate(r,defaults(r),snap.values,snap.sales)
+ const calc=simulate(r,{...defaults(r),profession:'Skinning'},snap.values,snap.sales)
  assert.equal(calc.profession,'Skinning')
  const threshold=calc.paceForGoal(30)
  assert.ok(recorded(r,threshold,{runMinutes:60}).total>=30)

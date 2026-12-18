@@ -1,10 +1,18 @@
 import {useState} from 'react'
 import {Bookmark,Info,MapPin,SlidersHorizontal,Swords,Timer,ChevronRight,ChevronDown,ExternalLink,Check,Coins,Skull} from 'lucide-react'
 import type {Config,Result,Profession} from '../lib/model'
-import {defaults,targets,routes,weightedLoot} from '../lib/model'
+import {skills,toggleSkill,professions,defaults,targets,routes,weightedLoot} from '../lib/model'
 import {art,continent,NumberGold} from './atlas'
 export function professionIcon(p:Profession){
+ if(p.includes(' + '))return <span className="pair-icons">{skills(p).map(x=><img key={x} width="22" height="22" alt="" src={'./icons/'+x.toLowerCase()+'.jpg'}/>)}</span>
  return <img className="item" width="30" height="30" alt="" src={'./icons/'+p.toLowerCase()+'.jpg'}/>
+}
+export function SkillPicker({value,select,available=professions}:{value:string,select:(v:Profession)=>void,available?:readonly Profession[]}){
+ const active=skills(value)
+ return <div className="skill-checks" role="group" aria-label="Gathering professions">
+ {professions.filter(p=>p!=='None'&&available.includes(p)).map(p=><label key={p}>
+ <input type="checkbox" checked={active.includes(p)} disabled={active.length>=2&&!active.includes(p)} onChange={()=>select(toggleSkill(value,p))}/>{p}</label>)}
+ </div>
 }
 function money(copper:number){
  const amount=Math.round(copper)
@@ -15,7 +23,7 @@ export function Detail({sim,seeRoutes,setListing,marked,save,open,change}:{sim:R
  const [tab,setTab]=useState("Loot table")
  const {r,c,items,cash,kills,total,profession,options,added}=sim
  const [expanded,setExpanded]=useState('')
- const goal=profession==='Skinning'&&(r.secondTarget||r.key==='hyjal-249490')?sim.paceForGoal(30):null
+ const goal=profession.includes('Skinning')&&(r.secondTarget||r.key==='hyjal-249490')?sim.paceForGoal(30):null
  const auction=items.reduce((sum,i)=>sum+i.sold*i.price*(1-c.fee/100)/10000,0)
  const slots=['Loot table','Professions','Route guide']
  return <aside id="detail" className="panel">
@@ -27,7 +35,7 @@ export function Detail({sim,seeRoutes,setListing,marked,save,open,change}:{sim:R
  <div className="estimate"><div>
  <button className="caption" onClick={()=>open('About the data')}>Estimated gold per hour <Info size={14}/></button>
  <div className="value" aria-live="polite"><span className="coin"/>{total.toFixed(2)}<small>g/hr</small></div></div>
- <button className="best" onClick={()=>setTab("Professions")}><span>{profession===options[0].name?'Best profession':'Profession'}</span><strong>{professionIcon(profession)}{profession==='None'?'No gathering':profession}<ChevronDown size={14}/></strong></button>
+ <button className="best" onClick={()=>setTab("Professions")}><span>{profession===options[0].name?'Best professions':'Professions'}</span><strong>{professionIcon(profession)}{profession==='None'?'No gathering':profession}<ChevronDown size={14}/></strong></button>
  </div>
  <div className="valuation" role="group" aria-label="Price model for all routes">
  <button aria-pressed={!c.listing} onClick={()=>setListing(false)}>Expected sales</button>
@@ -40,7 +48,7 @@ export function Detail({sim,seeRoutes,setListing,marked,save,open,change}:{sim:R
  <div className="metrics">
  <span className="target-list"><Skull/>{targets(r).join(' · ')}<button className="textlink" onClick={seeRoutes}>{routes.filter(x=>x.id===r.id).length} routes</button></span><span><Swords/>{kills.toFixed(1)} kills/hr</span><span><Timer/>{sim.timed?c.runMinutes+' min run':'~'+c.respawn+' min respawn'}</span>
  </div>
- {sim.timed?<p className="yield-note">Your pace · {c.runKills} kills in {c.runMinutes} min including travel{profession==='Skinning'?' and skinning':''}.</p>:<div className="pace"><span>{Math.round(sim.distance).toLocaleString('en-US')} yd / lap</span><span>{(sim.lap/60).toFixed(1)} min / lap</span><span>{sim.laps.toFixed(1)} laps/hr</span></div>}
+ {sim.timed?<p className="yield-note">Your pace · {c.runKills} kills in {c.runMinutes} min including travel{profession.includes('Skinning')?' and skinning':''}.</p>:<div className="pace"><span>{Math.round(sim.distance).toLocaleString('en-US')} yd / lap</span><span>{(sim.lap/60).toFixed(1)} min / lap</span><span>{sim.laps.toFixed(1)} laps/hr</span></div>}
  {goal&&<div className="benchmark"><strong>30g/hr</strong> takes about {goal} kills/hr at these prices{r.secondTarget?' with '+c.stagShare+'% stags':''}. <button className="textlink" onClick={()=>open('Adjust simulation')}>Set your pace</button></div>}
  <div className="pace proceeds"><span>Auctions {auction.toFixed(2)}g</span><span>Vendor {Math.max(0,total-auction-cash).toFixed(2)}g</span>{cash>0&&<span>Coin {cash.toFixed(2)}g</span>}<span>per hour</span></div>
  {sim.sites>0&&<p className="yield-note">{sim.sites} mapped stops · {sim.harvests.toFixed(1)} gathers/hr at {c.availability}% availability</p>}
@@ -66,13 +74,14 @@ export function Detail({sim,seeRoutes,setListing,marked,save,open,change}:{sim:R
  {total>0&&<><br/>{(i.gold/total*100).toFixed(0)}% of route income</>} <a href={'https://umbralmarket.com/forever/item/'+i.id} target="_blank" rel="noreferrer">{i.name} <ExternalLink size={12}/></a></div>}</div>
  })}
  {cash>0&&<div className="loot"><span><Coins/><span>Coin drops<small>Per kill</small></span></span><span className="net-unit">{money(r.coin)}</span><span className="gold">{cash.toFixed(2)}g</span></div>}
- <p className="yield-note">Profit each includes fees and vendor sales. {r.skinSample&&profession==='Skinning'?'Skinning shows average units per 100 skins. ':''}Est. marks a reference estimate. Select a row for details. Repairs and listing deposits are excluded.</p>
+ <p className="yield-note">Profit each includes fees and vendor sales. {r.skinSample&&profession.includes('Skinning')?'Skinning shows average units per 100 skins. ':''}Est. marks a reference estimate. Select a row for details. Repairs and listing deposits are excluded.</p>
  </div>:tab==="Professions"?<div className="alternatives">
- <p>Choose one profession for this loop. Travel, fighting and gathering share the same hour. Each total includes creature loot. {c.runProfession!=='Auto'&&<>Your recorded pace applies only to {c.runProfession==='None'?'no gathering':c.runProfession}. Other options use simulated laps.</>}</p>
+ <p>Select up to two professions. Clear both for creature loot only. Travel, fighting and gathering share the same hour. Each total includes creature loot. {c.runProfession!=='Auto'&&<>Your recorded pace applies only to {c.runProfession==='None'?'no gathering':c.runProfession}. Other options use simulated laps.</>}</p>
+ <SkillPicker value={profession} available={options.map(o=>o.name)} select={profession=>change({...c,profession})}/>
  {options.map(opt=><button key={opt.name} className={opt.name===profession?'chosen':''} onClick={()=>change({...c,profession:opt.name})}>
  {professionIcon(opt.name)}<span>{opt.name==='None'?'No gathering':opt.name}<small>{opt.timed?'Your pace · ':''}{opt.name==='None'?'Base loot':opt.added.toFixed(2)+'g from '+opt.name.toLowerCase()+' · '+opt.kills.toFixed(1)+' kills/hr'}</small></span>
  {opt.name===profession&&<Check size={16}/>}<NumberGold amount={opt.total} digits={2}/></button>)}
- <button className="textlink" onClick={()=>change({...c,profession:'Best'})}>Use most profitable profession</button>
+ <button className="textlink" onClick={()=>change({...c,profession:'Best'})}>Use most profitable setup</button>
  </div>:<div className="guide"><h3>{r.spot}</h3><p>{r.guide}</p>{sim.timed?<p>Your timed run sets the kill rate, including travel and all other stops.</p>:<p>{c.spawns} estimated spawns · {c.respawn} min respawn · {c.seconds}s per kill and loot, plus travel</p>}
  <p>Travel uses {c.speed} yd/s and {c.terrain}% of straight-line distance. Gathering assumes {c.availability}% of the mapped stops are active, {c.herbMinutes} min for herbs and {c.oreMinutes} min for ore to return. Change these estimates under Adjust simulation.</p>
  <p>{r.foreverDrops.length} of {r.drops.length+(r.secondTarget?.drops.length||0)} regular loot rates use Wowhead Forever samples. {r.skinSample?<>Skin yields use Farmboy’s sample of {r.skinSample.toLocaleString('en-US')} records. </>:null}Your settings override reference values.</p><p>{r.notes}</p><p>Follow the numbered stops in order, then return to the first. Pins show possible locations. Active spawns vary. The route connects camps directly, so allow for detours around terrain.</p><div className="links">{r.sources.map(([label,url])=><a key={url} href={url} target="_blank" rel="noreferrer">{label}<ExternalLink size={12}/></a>)}</div></div>}
@@ -107,7 +116,9 @@ export function Adjust({sim,apply}:{sim:Result,apply:(v:Config)=>void}){
  {control('fee','Auction fee (%)',0,100,.1)}{control('gather','Gathering yield (%)',0,500)}
  {control('demand','Daily sales share (%)',0,100,.1)}
  {control('hours','Session length (hr)',.25,24,.25)}
- <label>Profession<select value={v.profession} onChange={e=>set({...v,profession:e.target.value as Config['profession']})}>{['Best',...sim.options.map(o=>o.name)].map(o=><option key={o}>{o}</option>)}</select></label>
+ <div><p>Professions · up to two</p>
+ <SkillPicker value={v.profession==='Best'?sim.options[0].name:v.profession} available={sim.options.map(o=>o.name)} select={profession=>set({...v,profession})}/>
+ <button type="button" className="textlink" aria-pressed={v.profession==='Best'} onClick={()=>set({...v,profession:'Best'})}>{v.profession==='Best'?'✓ Automatic best setup':'Use best setup'}</button></div>
  </div>
  <p>Expected sales caps your entire session at this share of a typical day’s sales for each item. All listed ignores this limit.</p>
  <h3>Travel and gathering</h3>
