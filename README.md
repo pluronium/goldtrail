@@ -10,20 +10,20 @@ A farming simulator with 47 routes across 15 zones. GitHub Pages serves the app 
 
 Use an empty GitHub repository, for example `goldtrail`. The GitHub Pages site and Worker endpoints will normally be public. Review the [GitHub Pages visibility guidance](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) before publishing. The app stores saved routes and settings in each visitor's browser. There is no account sign-in or migration of the current site's saved settings.
 
-1. In [Cloudflare Workers & Pages](https://dash.cloudflare.com/), set up a [workers.dev subdomain](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/) for the account. Copy its account ID. Create a [Workers deployment API token](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/) using the **Edit Cloudflare Workers** template scoped to that account.
+1. In [Cloudflare Workers & Pages](https://dash.cloudflare.com/), create a Worker named `goldtrail-api-<GitHub repository ID>` with a workers.dev address. Use the numeric ID from `gh api repos/OWNER/REPO --jq .id`. For this repository the Worker already exists. Set the GitHub Actions repository **variable** `WORKER_ORIGIN` to the HTTPS workers.dev URL without a trailing slash. Give an [account token](https://developers.cloudflare.com/fundamentals/api/get-started/account-owned-tokens/) the Individual Workers Editor role for only this Worker. Record its expiry so you can rotate it.
 2. In GitHub, [create the repository](https://github.com/new) without a README, license, or .gitignore. Choose **Settings → Secrets and variables → Actions → New repository secret** and add the values below. Use the Secrets tab. Keep these out of source files and repository variables.
 3. Under **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source. If GitHub requires a first commit, push first, then select the source and rerun the workflow. Use HTTPS.
-4. From the repository root run the push commands below. The workflow deploys the API, checks its release and browser origin, inserts its public URL in the Pages build, then publishes only `dist/`. The API name is `goldtrail-api-<GitHub repository ID>`. No URL needs to be pasted into the source.
+4. From the repository root run the push commands below. The workflow deploys the API, checks its release and browser origin, inserts its public URL in the Pages build, then publishes only `dist/`. The API name is `goldtrail-api-<GitHub repository ID>`. The URL comes from the repository variable.
 5. Open **Actions → Goldtrail checks and deployment**. The package summary links to the health endpoint. The publish job links to the live app, usually `https://OWNER.github.io/goldtrail/`. Open the auction house selector and check its data source and timestamp.
 
 | GitHub Actions repository secret | Value |
 | --- | --- |
 | `CLOUDFLARE_ACCOUNT_ID` | Required for Worker deployment. Cloudflare account ID |
-| `CLOUDFLARE_API_TOKEN` | Required for Worker deployment. Account-scoped Workers deployment token |
+| `CLOUDFLARE_API_TOKEN` | Required for Worker deployment. Editor token for this Worker |
 | `BLIZZARD_CLIENT_ID` | Blizzard developer OAuth client ID for direct pricing |
 | `BLIZZARD_CLIENT_SECRET` | Matching Blizzard developer client secret |
 
-For direct Blizzard pricing, set both Blizzard values. Use a fresh secret if a previous one was shared in chat. If you rotate credentials that another site uses, update that site too. The Worker uses the client credentials flow. It does not redirect players to sign in. With both Blizzard settings omitted on a fresh Worker, the public Umbral Market feed supplies prices. Providing just one setting fails deployment. Wrangler preserves existing Worker secrets when omitted. To remove direct access, remove the GitHub secrets and the matching Worker bindings in Cloudflare.
+For direct Blizzard pricing, set both Blizzard values. Use a fresh secret if a previous one was shared in chat. If you rotate credentials that another site uses, update that site too. The Worker uses the client credentials flow. It does not redirect players to sign in. With both Blizzard settings omitted on a fresh Worker, the public Umbral Market feed supplies prices. Providing just one setting fails deployment. The upload preserves existing Worker secrets when both are omitted. To remove direct access, remove the GitHub secrets and the matching Worker bindings in Cloudflare.
 
 ### Push the repository
 
@@ -45,7 +45,7 @@ git push -u origin main
 ## Updates and recovery
 
 - Push to `main` for automatic deployment. Pull requests targeting `main` only run checks. **Actions → Goldtrail checks and deployment → Run workflow** on `main` redeploys after a secret or domain change.
-- Protect `main` and review workflow changes. Only the API deployment step gets the four repository secrets. The deployment script passes Blizzard credentials to Wrangler through a temporary file outside the repository and deletes it after the command. Only the public Worker URL enters the browser build.
+- Protect `main` and review workflow changes. Only the API deployment step gets the four repository secrets. Wrangler bundles the code without credentials. The workflow updates the existing Worker using the [Cloudflare upload API](https://developers.cloudflare.com/workers/configuration/multipart-upload-metadata/) with secret bindings in memory. Only the public Worker URL enters the browser build.
 - If the Worker health test fails, check the subdomain, token scope and Pages URL. It checks HTTPS, CORS and the release ID. It does not verify the upstream auction service. Inspect `/api/prices?market=US-PvP-Alliance` on the Worker for the current source. A direct connection reports `source` as `Blizzard` and `connection` as `direct`. The API permits reads from the configured Pages origin. CORS does not prevent direct non-browser requests.
 - API and Pages deploy in sequence. If Pages fails, the API may already be updated. Fix the failure and rerun, or revert the problem commit on `main` and push the revert to redeploy both.
 - One hour of in-memory caching per Worker instance and browser reduces upstream calls. A public feed can provide sale rates or fallback prices. If both services fail, the browser retains cached data or the dated US PvP Alliance snapshot. Drop samples and map pins are bundled reference data and change only when the repository is updated.

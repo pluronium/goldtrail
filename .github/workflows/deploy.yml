@@ -59,6 +59,7 @@ jobs:
         run: node scripts/deploy-api.mjs
         env:
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
+          WORKER_ORIGIN: ${{ vars.WORKER_ORIGIN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
