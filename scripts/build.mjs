@@ -20,7 +20,7 @@ const js = await build({
   define:{ API_ORIGIN:JSON.stringify(api), 'process.env.NODE_ENV':'"production"' }
 })
 const css = await build({
-  stdin:{contents:'@import "./globals.css";@import "./mobile.css";@import "./zone.css";',resolveDir:'app',loader:'css'},
+  stdin:{contents:'@import "./globals.css";@import "./mobile.css";@import "./zone.css";@import "./dungeons.css";',resolveDir:'app',loader:'css'},
   bundle:true, write:false, minify:true, external:['*.woff2','*.webp','*.jpg','*.svg']
 })
 let html=await readFile('app/index.html','utf8')

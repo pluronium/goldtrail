@@ -4,7 +4,15 @@
 
 The app can also run before Cloudflare is configured. When both Cloudflare secrets are absent, Pages reads the [Umbral Market public API](https://umbralmarket.com/forever/developers) directly. Set both Cloudflare secrets and rerun the workflow to deploy the Worker. If only one is provided, the workflow stops to flag the incomplete configuration.
 
-A farming simulator with 50 routes across 16 zones. GitHub Pages serves the app and maps. A Cloudflare Worker fetches auction prices, keeps Blizzard OAuth credentials server-side, and returns prices and sale estimates. The existing ChatGPT Site is independent of this repository.
+A farming simulator with 50 routes across 16 zones and 35 dungeon runs across 28 dungeons. GitHub Pages serves the app and maps. A Cloudflare Worker fetches auction prices, keeps Blizzard OAuth credentials server-side, and returns prices and sale estimates. The existing ChatGPT Site is independent of this repository.
+
+## Dungeon estimates
+
+Open [Dungeons](https://pluronium.github.io/goldtrail/#dungeons) to compare personal gold per clear and per hour. Each selectable wing has a stable link such as [Dire Maul East](https://pluronium.github.io/goldtrail/#dungeons/dire-maul-east). The log averages actual net gold by wing and auction house on the device. Plans and favorites are saved separately from open-world settings.
+
+The [Forever Wiki directory](https://www.foreverwiki.net/dungeons/) and [MaxDPS](https://maxdps.com/forever/dungeons) supply the dungeon roster. The app links each dungeon to its MaxDPS map and published loot tables. Dungeon map and header art come from MaxDPS. Vendor values for gear use [Wowhead Forever](https://www.wowhead.com/forever) tooltips in copper. [QuestieDB](https://github.com/Questie/QuestieDB/tree/master/data/Forever) provides reference gathering objects. World pins are schematic. The maps, encounter tables and vendor values are static data. Only tradable materials follow the hourly market refresh.
+
+The simulator divides coin, common loot and expected vendor value of boss equipment among players. It assumes one gear drop at most per included encounter and assigns no gear income where data is missing. Each gear contribution is vendor copper times the published percentage divided by the larger of 100 and the sum of published percentages. Sample enemies inform the editable kill and copper assumptions. Clear times, quantities and yields are illustrative. Change them under Adjust and record real net results with Log run. Gathering income defaults to the gatherer and can be shared. Costs apply to the individual. Time includes resets and gathering. Hourly estimates cap runs at [five per hour](https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-18-2026).
 
 ## First deployment
 

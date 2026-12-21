@@ -1,4 +1,4 @@
-import {useState,useRef,type CSSProperties} from 'react'
+import {useState,useRef,type CSSProperties,type ReactNode} from 'react'
 import {PawPrint,Skull,Flame,Wind,Mountain,Bird,TreeDeciduous,Bone,Trees,Cat,Shell,TreePine,Bug,Plus,Minus,Scan,Maximize,Minimize,MountainSnow} from 'lucide-react'
 import type {Result} from '../lib/model'
 export const areas=['Kalimdor','Eastern Kingdoms']
@@ -20,6 +20,13 @@ export function NumberGold({amount,digits=1}:{amount:number,digits?:number}){
  return <span className="gold">{amount.toFixed(digits)}<span className="unit">g</span><span className="hour">/hr</span></span>
 }
 export function Atlas({list,current,choose,area}:{list:Result[],current:string,choose:(id:string)=>void,area:string}){
+ return <WorldMap focus={[places[current][0],places[current][1]]} empty={!list.length?"No matching zones in "+area+".":""} render={(moved,close)=>list.map(({r,total})=>{
+ const [x,y,,Symbol]=places[r.id]
+ return <button key={r.id} data-zone={r.id} className={'marker '+(current===r.id?'selected':'')} style={{left:x+'%',top:y+'%'}} aria-pressed={current===r.id} onClick={e=>{if(!moved.current||!e.detail){choose(r.id);close()}}}>
+ <span className="medallion"><Symbol size={19} strokeWidth={2.2}/></span>
+ <span className="flag"><span>{r.zone}</span><NumberGold amount={total}/></span></button>})}/>
+}
+export function WorldMap({focus,empty,render}:{focus:number[],empty:string,render:(moved:{current:boolean},close:()=>void)=>ReactNode}){
  const [view,setView]=useState({x:0,y:0,s:1})
  const [large,setLarge]=useState(false)
  const drag=useRef<{x:number,y:number,prev:typeof view}|null>(null)
@@ -28,7 +35,7 @@ export function Atlas({list,current,choose,area}:{list:Result[],current:string,c
  function bound(x:number,m:number){return Math.max(-m,Math.min(x,m))}
  function zoom(s2:number){
   const next=Math.min(3,Math.max(1,s2)),m=(next-1)*50
-  const [x,y]=places[current]
+  const [x,y]=focus
   setView({s:next,x:bound(s===1?(50-x)*next:view.x*next/s,m),y:bound(s===1?(50-y)*next:view.y*next/s,m)})
  }
  return <div className={'atlas'+(large?' enlarged':'')} onKeyDown={e=>{if(e.key==='Escape')setLarge(false)}}>
@@ -44,16 +51,12 @@ export function Atlas({list,current,choose,area}:{list:Result[],current:string,c
  <div className={s===1?"world overview":"world"} style={{width:s*100+'%',height:s*100+'%',left:(50-s*50+view.x)+'%',top:(50-s*50+view.y)+'%'}}>
  <span className="land west">Kalimdor</span><span className="land east">Eastern Kingdoms</span>
  <span className="sea">The Great Sea</span>
- {list.map(({r,total})=>{
- const [x,y,,Symbol]=places[r.id]
- return <button key={r.id} data-zone={r.id} className={'marker '+(current===r.id?'selected':'')} style={{left:x+'%',top:y+'%'}} aria-pressed={current===r.id} onClick={e=>{if(!moved.current||!e.detail){choose(r.id);setLarge(false)}}}>
- <span className="medallion"><Symbol size={19} strokeWidth={2.2}/></span>
- <span className="flag"><span>{r.zone}</span><NumberGold amount={total}/></span></button>})}
+ {render(moved,()=>setLarge(false))}
  </div></div>
  <div className="zoombar"><button disabled={s>=3} aria-label="Zoom in" onClick={()=>zoom(s+.5)}><Plus/></button><button aria-label="Zoom out" disabled={s===1} onClick={()=>zoom(s-.5)}><Minus/></button></div>
  <button className="expand" aria-label={large?'Exit full screen':'Expand map'} onClick={()=>setLarge(!large)}>{large?<Minimize/>:<Maximize/>}</button>
  {s>1&&<button className="fit" onClick={()=>zoom(1)} aria-label="Reset zoom"><Scan/></button>}
  <div className="rose"><span>N</span><img width={55} height={55} alt="" src="./favicon.svg"/></div>
- {list.length===0&&<div className="empty-map">No matching zones in {area}.</div>}
+ {empty&&<div className="empty-map">{empty}</div>}
  </div>
 }

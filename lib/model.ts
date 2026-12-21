@@ -109,14 +109,8 @@ export function simulate(r:Route,input:Config,prices:Rates,sales:Sales={}){
    const {id,ah,merchant}=row
    const history=sales[id],unpriced=!ah&&!vendorOnly.has(id)
    const ask=vendorOnly.has(id)?0:ah
-   const price=c.listing?ask:Math.min(ask,history?.avg??history?.median??ask)
-   const net=price*(1-c.fee/100)
-   const vendor=net<=merchant
-   const cap=history?.daily==null?Infinity:history.daily*c.demand/100
-   const fraction=c.listing?1:Math.min(history?.rate??0.5,cap/((volumes[id]*scale||1)*c.hours))
-   const soldFraction=vendor?0:fraction
+   const {price,vendor,each,soldFraction}=saleValue(ask,merchant,history,(volumes[id]*scale||1)*c.hours,c)
    const sold=qty*soldFraction
-   const each=soldFraction*net+(1-soldFraction)*merchant
    const gold=qty*each/10000
    const listedGold=qty*Math.max(merchant,ask*(1-c.fee/100))/10000
    return {...row,qty,each,perDrop:row.stack===undefined?null:each*row.stack,price:vendor?merchant:price,history,unpriced,vendor,sold,gold,listedGold}
@@ -150,3 +144,14 @@ export function simulate(r:Route,input:Config,prices:Rates,sales:Sales={}){
  return {...current,r,c,options,profession:current.name,items:[...current.base,...current.items].sort((a,b)=>b.gold-a.gold)}
 }
 export type Result=ReturnType<typeof simulate>
+
+export function saleValue(ask:number,merchant:number,history:Sales[number]|undefined,volume:number,c:Pick<Config,"listing"|"fee"|"demand">){
+   const price=c.listing?ask:Math.min(ask,history?.avg??history?.median??ask)
+   const net=price*(1-c.fee/100)
+   const vendor=net<=merchant
+   const cap=history?.daily==null?Infinity:history.daily*c.demand/100
+   const fraction=c.listing?1:Math.min(history?.rate??0.5,cap/(volume||1))
+   const soldFraction=vendor?0:fraction
+   const each=soldFraction*net+(1-soldFraction)*merchant
+   return {price,vendor,each,soldFraction}
+}
