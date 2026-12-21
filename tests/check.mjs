@@ -18,10 +18,10 @@ for(const m of markets){
  assert.equal(pvp.house,m.faction==='horde'?113:110)
 }
 import {mapFor} from "../lib/path.ts"
-assert.equal(routes.length,47)
-assert.equal(new Set(routes.map(r=>r.key)).size,47)
+assert.equal(routes.length,50)
+assert.equal(new Set(routes.map(r=>r.key)).size,50)
 const zones=new Set(routes.map(r=>r.id))
-assert.equal(zones.size,15)
+assert.equal(zones.size,16)
 for(const id of zones){
  const group=routes.filter(r=>r.id===id)
  const count=id==="hyjal"?5:3
@@ -103,6 +103,18 @@ for(const r of routes){
   for(const [id,,rate] of group)assert.ok(rate>=0&&rate<=100&&fs.existsSync('public/icons/'+id+'.jpg'))
  }
 }
+const silithus=routes.filter(r=>r.id==='silithus')
+assert.deepEqual(silithus.map(r=>r.mob),['Stonelash Scorpid','Dust Stormer','Twilight Avenger'])
+for(const route of silithus){
+ const sim=simulate(route,defaults(route),snap.values,snap.sales)
+ assert.ok(sim.options.some(o=>o.name==='Mining + Herbalism'&&o.veins>0&&o.harvests>o.veins))
+ assert.equal(sim.options.some(o=>o.name==='Skinning + Mining'),route.mob==='Stonelash Scorpid')
+ for(const [id] of [...route.drops,...route.skinning,...route.mining,...route.herbalism]){
+  if(traded.includes(id))assert.ok(snap.values[id]>0)
+ }
+}
+assert.equal(silithus[0].skinSample,2511)
+assert.ok(!geo.silithus.ore.some(p=>p[2].includes('Ooze Covered')))
 const chimera=routes.find(r=>r.key==='hyjal-249490')
 const cradle=routes.find(r=>r.key==='hyjal-cradle')
 // A whole Heavy Thorium vein is one stop even when it produces several items.

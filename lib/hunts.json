@@ -3524,6 +3524,167 @@
         12207,
         8146
       ]
+    },
+    {
+      "id": "silithus",
+      "zone": "Silithus",
+      "respawn": 5,
+      "coin": 0,
+      "skinning": [],
+      "herbalism": [
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          13464,
+          "Golden Sansam",
+          2
+        ],
+        [
+          8838,
+          "Sungrass",
+          2
+        ]
+      ],
+      "mining": [],
+      "key": "silithus-11744",
+      "spot": "The Crystal Vale · 23, 27",
+      "mob": "Dust Stormer",
+      "level": "55–57",
+      "spawns": 12,
+      "seconds": 13,
+      "guide": "Begin at 23, 27 on the eastern side of the vale. Move north to the ridge, follow the western wall south, then swing back east above the Twilight tents. Stay on the surface.",
+      "notes": "The Wowhead Forever table has 1,131 records. Empty kills may be undercounted, so these rates could overstate income. The loop assumes 12 available targets. Adjust rates to match your kills.",
+      "sources": [
+        [
+          "Forever loot · Dust Stormer",
+          "https://www.wowhead.com/forever/npc=11744/dust-stormer"
+        ],
+        [
+          "Locations · Dust Stormer",
+          "https://www.foreverwiki.net/w/Dust_Stormer/"
+        ],
+        [
+          "Forever spawn data",
+          "https://github.com/Questie/QuestieDB/tree/master/data/Forever"
+        ],
+        [
+          "Silithus farming guide",
+          "https://wowgoldfarms.com/guides/forever/silithus-farming-wow-forever/"
+        ]
+      ],
+      "drops": [
+        [
+          7069,
+          "Elemental Air",
+          38.02,
+          1
+        ],
+        [
+          7081,
+          "Breath of Wind",
+          36.52,
+          1
+        ],
+        [
+          7082,
+          "Essence of Air",
+          23.08,
+          1
+        ]
+      ],
+      "foreverDrops": [
+        7069,
+        7081,
+        7082
+      ]
+    },
+    {
+      "id": "silithus",
+      "zone": "Silithus",
+      "respawn": 5,
+      "coin": 156,
+      "skinning": [],
+      "herbalism": [
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          13464,
+          "Golden Sansam",
+          2
+        ],
+        [
+          8838,
+          "Sungrass",
+          2
+        ]
+      ],
+      "mining": [],
+      "key": "silithus-11880",
+      "spot": "Western Twilight camp · 28, 31",
+      "mob": "Twilight Avenger",
+      "level": "58–59",
+      "spawns": 8,
+      "seconds": 16,
+      "guide": "Approach from the east at 28, 31. Pull Avengers along the north side of the tents, follow the outer western edge south, then pass the southern tents and return northeast. Avoid nearby casters.",
+      "notes": "Runecloth and text rates use 5,311 Wowhead Forever records, averaging two cloth per successful drop. Coin and potion rates are Classic estimates. The model assumes eight available Avengers and excludes cultist gear and other mobs.",
+      "sources": [
+        [
+          "Forever loot · Twilight Avenger",
+          "https://www.wowhead.com/forever/npc=11880/twilight-avenger"
+        ],
+        [
+          "Locations · Twilight Avenger",
+          "https://www.foreverwiki.net/w/Twilight_Avenger/"
+        ],
+        [
+          "Forever spawn data",
+          "https://github.com/Questie/QuestieDB/tree/master/data/Forever"
+        ],
+        [
+          "Silithus farming guide",
+          "https://wowgoldfarms.com/guides/forever/silithus-farming-wow-forever/"
+        ]
+      ],
+      "drops": [
+        [
+          14047,
+          "Runecloth",
+          36.6,
+          2
+        ],
+        [
+          20404,
+          "Encrypted Twilight Text",
+          23.14,
+          1
+        ],
+        [
+          13446,
+          "Major Healing Potion",
+          2.7,
+          1
+        ]
+      ],
+      "foreverDrops": [
+        14047,
+        20404
+      ]
     }
   ],
   "maps": {
@@ -10226,6 +10387,623 @@
           39.92,
           46.47,
           "Child of Tortolla"
+        ]
+      ]
+    },
+    "silithus-11744": {
+      "loop": [
+        [
+          23.4,
+          27.4,
+          "East approach"
+        ],
+        [
+          22.4,
+          23,
+          "Inner ridge"
+        ],
+        [
+          20,
+          18.3,
+          "Northern bend"
+        ],
+        [
+          18,
+          23.9,
+          "Western wall"
+        ],
+        [
+          17.5,
+          27.1,
+          "Rock outcrop"
+        ],
+        [
+          19.8,
+          30.4,
+          "Southern bend"
+        ],
+        [
+          21.4,
+          28.3,
+          "Return sweep"
+        ]
+      ],
+      "mobs": [
+        [
+          27.49,
+          18.13,
+          "Dust Stormer"
+        ],
+        [
+          28.47,
+          19.96,
+          "Dust Stormer"
+        ],
+        [
+          30.17,
+          13.88,
+          "Dust Stormer"
+        ],
+        [
+          30.37,
+          16.82,
+          "Dust Stormer"
+        ],
+        [
+          29.25,
+          15.28,
+          "Dust Stormer"
+        ],
+        [
+          32.1,
+          14.26,
+          "Dust Stormer"
+        ],
+        [
+          32.05,
+          16.82,
+          "Dust Stormer"
+        ],
+        [
+          31.22,
+          16.03,
+          "Dust Stormer"
+        ],
+        [
+          31.19,
+          18.16,
+          "Dust Stormer"
+        ],
+        [
+          33.25,
+          12.89,
+          "Dust Stormer"
+        ],
+        [
+          32.95,
+          15.27,
+          "Dust Stormer"
+        ],
+        [
+          34.21,
+          13.5,
+          "Dust Stormer"
+        ],
+        [
+          34.71,
+          12.45,
+          "Dust Stormer"
+        ],
+        [
+          28.53,
+          22.51,
+          "Dust Stormer"
+        ],
+        [
+          29.51,
+          21.45,
+          "Dust Stormer"
+        ],
+        [
+          29.39,
+          18.51,
+          "Dust Stormer"
+        ],
+        [
+          30.16,
+          20.12,
+          "Dust Stormer"
+        ],
+        [
+          28.41,
+          17.51,
+          "Dust Stormer"
+        ],
+        [
+          34.73,
+          25.49,
+          "Dust Stormer"
+        ],
+        [
+          61.89,
+          16.98,
+          "Dust Stormer"
+        ],
+        [
+          67.38,
+          21.05,
+          "Dust Stormer"
+        ],
+        [
+          41.4,
+          37.14,
+          "Dust Stormer"
+        ],
+        [
+          22.78,
+          28.24,
+          "Dust Stormer"
+        ],
+        [
+          19.68,
+          27.37,
+          "Dust Stormer"
+        ],
+        [
+          18.57,
+          25.46,
+          "Dust Stormer"
+        ],
+        [
+          52.21,
+          33.65,
+          "Dust Stormer"
+        ],
+        [
+          62.73,
+          31.26,
+          "Dust Stormer"
+        ],
+        [
+          56.06,
+          23.51,
+          "Dust Stormer"
+        ],
+        [
+          23.65,
+          27.15,
+          "Dust Stormer"
+        ],
+        [
+          18.97,
+          22.24,
+          "Dust Stormer"
+        ],
+        [
+          19.59,
+          21.27,
+          "Dust Stormer"
+        ],
+        [
+          18.73,
+          19.9,
+          "Dust Stormer"
+        ],
+        [
+          17.62,
+          23.56,
+          "Dust Stormer"
+        ],
+        [
+          17.61,
+          26.59,
+          "Dust Stormer"
+        ],
+        [
+          17.04,
+          24.91,
+          "Dust Stormer"
+        ],
+        [
+          18.7,
+          28.5,
+          "Dust Stormer"
+        ],
+        [
+          17.09,
+          26.72,
+          "Dust Stormer"
+        ],
+        [
+          18.01,
+          29.51,
+          "Dust Stormer"
+        ],
+        [
+          19.98,
+          29.55,
+          "Dust Stormer"
+        ],
+        [
+          22.63,
+          25.15,
+          "Dust Stormer"
+        ],
+        [
+          19.9,
+          18.2,
+          "Dust Stormer"
+        ],
+        [
+          21.71,
+          24.19,
+          "Dust Stormer"
+        ],
+        [
+          22.46,
+          22.77,
+          "Dust Stormer"
+        ],
+        [
+          21.81,
+          21.27,
+          "Dust Stormer"
+        ],
+        [
+          20.48,
+          23.06,
+          "Dust Stormer"
+        ],
+        [
+          21.81,
+          26.95,
+          "Dust Stormer"
+        ],
+        [
+          20.75,
+          25.49,
+          "Dust Stormer"
+        ],
+        [
+          21.55,
+          30.04,
+          "Dust Stormer"
+        ],
+        [
+          20.37,
+          31.18,
+          "Dust Stormer"
+        ],
+        [
+          19.86,
+          32,
+          "Dust Stormer"
+        ],
+        [
+          20.59,
+          28.25,
+          "Dust Stormer"
+        ],
+        [
+          18.11,
+          32.46,
+          "Dust Stormer"
+        ],
+        [
+          68.67,
+          32.58,
+          "Dust Stormer"
+        ]
+      ]
+    },
+    "silithus-11880": {
+      "loop": [
+        [
+          28.4,
+          31,
+          "East approach"
+        ],
+        [
+          25.4,
+          31.5,
+          "North tents"
+        ],
+        [
+          24.6,
+          32.7,
+          "West path"
+        ],
+        [
+          23.7,
+          35.5,
+          "Outer tents"
+        ],
+        [
+          25.4,
+          36.7,
+          "Southern edge"
+        ],
+        [
+          26.5,
+          35.4,
+          "Eastern tents"
+        ],
+        [
+          25.6,
+          33.1,
+          "Camp exit"
+        ]
+      ],
+      "mobs": [
+        [
+          67.65,
+          18.44,
+          "Twilight Avenger"
+        ],
+        [
+          67.72,
+          15.4,
+          "Twilight Avenger"
+        ],
+        [
+          26.38,
+          31.12,
+          "Twilight Avenger"
+        ],
+        [
+          37.81,
+          44.38,
+          "Twilight Avenger"
+        ],
+        [
+          38.09,
+          43.6,
+          "Twilight Avenger"
+        ],
+        [
+          40.63,
+          45.28,
+          "Twilight Avenger"
+        ],
+        [
+          39.93,
+          44.92,
+          "Twilight Avenger"
+        ],
+        [
+          40.69,
+          44.35,
+          "Twilight Avenger"
+        ],
+        [
+          37.35,
+          44.19,
+          "Twilight Avenger"
+        ],
+        [
+          65.05,
+          19.79,
+          "Twilight Avenger"
+        ],
+        [
+          27.35,
+          31.3,
+          "Twilight Avenger"
+        ],
+        [
+          39.72,
+          40.81,
+          "Twilight Avenger"
+        ],
+        [
+          18.66,
+          87.31,
+          "Twilight Avenger"
+        ],
+        [
+          17.5,
+          81.68,
+          "Twilight Avenger"
+        ],
+        [
+          18.04,
+          80.06,
+          "Twilight Avenger"
+        ],
+        [
+          19.61,
+          81.97,
+          "Twilight Avenger"
+        ],
+        [
+          16.76,
+          85.47,
+          "Twilight Avenger"
+        ],
+        [
+          16.97,
+          83.05,
+          "Twilight Avenger"
+        ],
+        [
+          18.13,
+          84.52,
+          "Twilight Avenger"
+        ],
+        [
+          16.73,
+          86.92,
+          "Twilight Avenger"
+        ],
+        [
+          20.01,
+          83.21,
+          "Twilight Avenger"
+        ],
+        [
+          20.67,
+          84.28,
+          "Twilight Avenger"
+        ],
+        [
+          19.63,
+          88.72,
+          "Twilight Avenger"
+        ],
+        [
+          42.03,
+          43.64,
+          "Twilight Avenger"
+        ],
+        [
+          25.06,
+          33.99,
+          "Twilight Avenger"
+        ],
+        [
+          24.58,
+          32.72,
+          "Twilight Avenger"
+        ],
+        [
+          24.75,
+          34.35,
+          "Twilight Avenger"
+        ],
+        [
+          25.37,
+          31.48,
+          "Twilight Avenger"
+        ],
+        [
+          23.7,
+          35.48,
+          "Twilight Avenger"
+        ],
+        [
+          25.62,
+          33.11,
+          "Twilight Avenger"
+        ],
+        [
+          25.37,
+          35.45,
+          "Twilight Avenger"
+        ],
+        [
+          25.4,
+          36.68,
+          "Twilight Avenger"
+        ],
+        [
+          24.78,
+          37,
+          "Twilight Avenger"
+        ],
+        [
+          26.31,
+          37.02,
+          "Twilight Avenger"
+        ],
+        [
+          26.45,
+          35.43,
+          "Twilight Avenger"
+        ],
+        [
+          28.38,
+          30.99,
+          "Twilight Avenger"
+        ],
+        [
+          67.28,
+          20.72,
+          "Twilight Avenger"
+        ],
+        [
+          66.99,
+          20.44,
+          "Twilight Avenger"
+        ],
+        [
+          66.58,
+          19.71,
+          "Twilight Avenger"
+        ],
+        [
+          39.49,
+          45.98,
+          "Twilight Avenger"
+        ],
+        [
+          38.83,
+          46.29,
+          "Twilight Avenger"
+        ],
+        [
+          38.76,
+          47.12,
+          "Twilight Avenger"
+        ],
+        [
+          38.02,
+          45.47,
+          "Twilight Avenger"
+        ],
+        [
+          38.94,
+          45.8,
+          "Twilight Avenger"
+        ],
+        [
+          39.81,
+          46.55,
+          "Twilight Avenger"
+        ],
+        [
+          37.38,
+          47.12,
+          "Twilight Avenger"
+        ],
+        [
+          40.46,
+          42.89,
+          "Twilight Avenger"
+        ],
+        [
+          41.84,
+          44.13,
+          "Twilight Avenger"
+        ],
+        [
+          40.93,
+          46.99,
+          "Twilight Avenger"
+        ],
+        [
+          40.81,
+          43.48,
+          "Twilight Avenger"
+        ],
+        [
+          22.82,
+          68.62,
+          "Twilight Avenger"
+        ],
+        [
+          22.79,
+          68.72,
+          "Twilight Avenger"
+        ],
+        [
+          18.03,
+          31.18,
+          "Twilight Avenger"
+        ],
+        [
+          18.16,
+          31.36,
+          "Twilight Avenger"
         ]
       ]
     }

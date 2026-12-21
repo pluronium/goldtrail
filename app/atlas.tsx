@@ -4,13 +4,14 @@ import type {Result} from '../lib/model'
 export const areas=['Kalimdor','Eastern Kingdoms']
 const places:Record<string,[number,number,number,typeof Skull]>={
  winterspring:[34,10,1,MountainSnow],felwood:[15,11,2,TreePine],ungoro:[24,68,0,PawPrint],tanaris:[37,82,3,Shell],
- hyjal:[23,28,14,Mountain],azshara:[41,35,8,Bird],desolace:[12,40,10,Bone],feralas:[12,55,9,TreeDeciduous],
+ silithus:[15,82,15,Bug],hyjal:[23,28,14,Mountain],azshara:[41,35,8,Bird],desolace:[12,40,10,Bone],feralas:[12,55,9,TreeDeciduous],
  western:[63,9,11,Trees],badlands:[85,44,12,Mountain],stranglethorn:[66,81,13,Cat],
  plaguelands:[86,11,4,Skull],arathi:[69,27,5,Wind],burning:[68,54,6,Flame],blasted:[86,65,7,Bug]
 }
 export function continent(id:string){const p=places[id][2];return areas[+((p>=4&&p<8)||(p>=11&&p<=13))]}
 export function art(id:string):CSSProperties{
  const pos=places[id][2]
+ if(id==='silithus')return {backgroundImage:'url(./zones/silithus.jpg)',backgroundSize:'cover',backgroundPosition:'center 34%'}
  if(id==='hyjal')return {backgroundImage:'url(./hyjal.webp)',backgroundSize:'cover',backgroundPosition:'center 42%'}
  if(pos>=8)return {backgroundImage:'url(./art3.webp)',backgroundPosition:'center '+((pos-8)*20)+'%',backgroundSize:'auto 603%'}
  return {backgroundImage:'url(./art'+(pos<4?1:2)+'.webp)',backgroundPosition:'center '+(pos%4*100/3)+'%'}

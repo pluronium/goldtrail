@@ -4,7 +4,7 @@
 
 The app can also run before Cloudflare is configured. When both Cloudflare secrets are absent, Pages reads the [Umbral Market public API](https://umbralmarket.com/forever/developers) directly. Set both Cloudflare secrets and rerun the workflow to deploy the Worker. If only one is provided, the workflow stops to flag the incomplete configuration.
 
-A farming simulator with 47 routes across 15 zones. GitHub Pages serves the app and maps. A Cloudflare Worker fetches auction prices, keeps Blizzard OAuth credentials server-side, and returns prices and sale estimates. The existing ChatGPT Site is independent of this repository.
+A farming simulator with 50 routes across 16 zones. GitHub Pages serves the app and maps. A Cloudflare Worker fetches auction prices, keeps Blizzard OAuth credentials server-side, and returns prices and sale estimates. The existing ChatGPT Site is independent of this repository.
 
 ## First deployment
 
@@ -69,6 +69,14 @@ Open [the local simulator](http://127.0.0.1:8787/). The development command buil
 The simulation shares one hour between movement, fighting, skinning and mining. Each mapped vein counts as one stop. Nearby alternative types share that stop's weight. The total includes ore, stones, gems and other materials from the [Farmboy Forever mining samples](https://farmboy.evyl.net/farms/ore) collected December 18, 2026 in `lib/gathers.json`. Vendor prices come from [Forever Wiki](https://www.foreverwiki.net/). Rates are mean units per recorded gather. The default of three successful taps per whole vein is an adjustable assumption, independent of the time set for a whole node. Manual unit overrides are per eligible whole vein. The Hyjal map covers Heavy Thorium only.
 
 For calibration, select **Adjust simulation → Kill rate → Timed Skinning + Mining**. Record total kills, whole veins mined and elapsed minutes for the same session. These counts replace modeled kill and node rates only for that pairing. The forecast still uses average loot and auction sales. The crystal-free total shows the effect of missing rare crystals.
+
+## Silithus
+
+Three suggested circuits follow [QuestieDB Forever](https://github.com/Questie/QuestieDB/tree/master/data/Forever) spawn coordinates. Mining counts surface veins, excluding underground hive deposits. Rare Black Lotus locations are excluded. Spawn capacity and five-minute respawns are adjustable estimates.
+
+- Stonelash Scorpids use [69 looted corpses](https://foreverdroprate.com/mobs/11735) and [2,511 skinning records](https://farmboy.evyl.net/skinning?region=us).
+- [Dust Stormer](https://www.wowhead.com/forever/npc=11744/dust-stormer) rates use 1,131 records. If empty kills are missing from the sample, the estimate runs high.
+- [Twilight Avengers](https://www.wowhead.com/forever/npc=11880/twilight-avenger) use 5,311 records for Runecloth and Encrypted Twilight Text. Coin and potion rates use [Classic estimates](https://www.foreverwiki.net/w/Twilight_Avenger/).
 
 ## Project layout
 

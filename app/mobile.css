@@ -93,6 +93,8 @@
  .marker:is([data-zone=winterspring],[data-zone=plaguelands]){margin-top:-3%;margin-left:-1%}
  .marker:is([data-zone=felwood],[data-zone=arathi]){margin-top:3%}
  .marker[data-zone=ungoro]{margin-top:-6%;margin-left:-1%}
+ .overview .marker[data-zone=silithus]{margin-left:7%}
+ .overview .marker[data-zone=tanaris]{margin-left:7%}
  .marker[data-zone=tanaris]{margin-top:-3%}
  .medallion{width:29px;height:29px}
  .medallion svg{width:15px}

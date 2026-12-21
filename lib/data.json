@@ -971,6 +971,60 @@
       3000,
       148000,
       "Fel_Crystal"
+    ],
+    [
+      7081,
+      400,
+      1400,
+      "Breath_of_Wind"
+    ],
+    [
+      7082,
+      400,
+      6500,
+      "Essence_of_Air"
+    ],
+    [
+      20404,
+      0,
+      2558,
+      "Encrypted_Twilight_Text"
+    ],
+    [
+      15408,
+      500,
+      1469,
+      "Heavy_Scorpid_Scale"
+    ],
+    [
+      249429,
+      375,
+      12999,
+      "Pristine_Scale"
+    ],
+    [
+      19441,
+      1500,
+      1574,
+      "Huge_Venom_Sac"
+    ],
+    [
+      13464,
+      100,
+      821,
+      "Golden_Sansam"
+    ],
+    [
+      2776,
+      500,
+      1290,
+      "Gold_Ore"
+    ],
+    [
+      7911,
+      500,
+      1700,
+      "Truesilver_Ore"
     ]
   ],
   "routes": [
@@ -2745,6 +2799,133 @@
         5119
       ],
       "skinSample": 1877
+    },
+    {
+      "id": "silithus",
+      "zone": "Silithus",
+      "respawn": 5,
+      "coin": 0,
+      "skinning": [
+        [
+          15408,
+          "Heavy Scorpid Scale",
+          63.55,
+          1
+        ],
+        [
+          8170,
+          "Rugged Leather",
+          42.39,
+          1
+        ],
+        [
+          4304,
+          "Thick Leather",
+          8.81,
+          1
+        ],
+        [
+          8169,
+          "Thick Hide",
+          5.4,
+          1
+        ],
+        [
+          249429,
+          "Pristine Scale",
+          3.6,
+          1
+        ]
+      ],
+      "herbalism": [
+        [
+          13465,
+          "Mountain Silversage",
+          2
+        ],
+        [
+          13463,
+          "Dreamfoil",
+          2
+        ],
+        [
+          13464,
+          "Golden Sansam",
+          2
+        ],
+        [
+          8838,
+          "Sungrass",
+          2
+        ]
+      ],
+      "mining": [],
+      "spot": "North of Cenarion Hold · 60, 26",
+      "mob": "Stonelash Scorpid",
+      "level": "54–55",
+      "spawns": 14,
+      "seconds": 10,
+      "guide": "Start north of Cenarion Hold near 60, 26. Skin scorpids as you sweep west, climb to the northern ridge, then follow the rocks east. Turn south before the Twilight camp and return past the road.",
+      "notes": "The estimate uses 69 looted scorpids and excludes quest items. The loop assumes 14 available targets. Silithus mining estimates cover surface veins only.",
+      "sources": [
+        [
+          "Scorpid loot sample",
+          "https://foreverdroprate.com/mobs/11735"
+        ],
+        [
+          "Forever skin yields",
+          "https://farmboy.evyl.net/skinning?region=us"
+        ],
+        [
+          "Forever loot · Stonelash Scorpid",
+          "https://www.wowhead.com/forever/npc=11735/stonelash-scorpid"
+        ],
+        [
+          "Locations · Stonelash Scorpid",
+          "https://www.foreverwiki.net/w/Stonelash_Scorpid/"
+        ],
+        [
+          "Forever spawn data",
+          "https://github.com/Questie/QuestieDB/tree/master/data/Forever"
+        ],
+        [
+          "Silithus farming guide",
+          "https://wowgoldfarms.com/guides/forever/silithus-farming-wow-forever/"
+        ]
+      ],
+      "drops": [
+        [
+          19934,
+          "Large Scorpid Claw",
+          47.8,
+          1
+        ],
+        [
+          12037,
+          "Mystery Meat",
+          37.7,
+          1
+        ],
+        [
+          19933,
+          "Glowing Scorpid Blood",
+          5.8,
+          1
+        ],
+        [
+          19441,
+          "Huge Venom Sac",
+          4.3,
+          1
+        ]
+      ],
+      "foreverDrops": [
+        19934,
+        12037,
+        19933,
+        19441
+      ],
+      "skinSample": 2511
     }
   ]
 }
